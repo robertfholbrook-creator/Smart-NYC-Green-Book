@@ -22,14 +22,14 @@ const place = {features: [{geometry: {coordinates: [-74.010542, 40.708233]}, pro
     const t = run(...args).finally(() => running.splice(running.indexOf(t), 1)); running.push(t);
   }
   async function run(name, opts, url, fn) {
-    const {search = place, ...ctxOpts} = opts;
+    const {search = place, ready = "html[data-ready]", ...ctxOpts} = opts;
     const ctx = await browser.newContext({viewport: {width: 1280, height: 800}, ...ctxOpts}), page = await ctx.newPage(), errors = [];
     page.on("pageerror", e => errors.push(String(e)));
     page.on("response", r => { if (r.url().startsWith(base) && r.status() >= 400) errors.push(r.status() + " " + r.url()); });
     await page.route("https://geosearch.planninglabs.nyc/**", r => search ? r.fulfill({json: search, headers: {"access-control-allow-origin": "*"}}) : r.abort());
     await page.route("https://tiles.openfreemap.org/**", r => r.abort());
     try {
-      await page.goto(base + url); await page.waitForSelector("html[data-ready]", {timeout: 20000});
+      await page.goto(base + url); await page.waitForSelector(ready, {timeout: 20000});
       await fn(page); assert.deepStrictEqual(errors, []); console.log("pass  " + name);
     } catch (e) { failed++; console.log("FAIL  " + name + "\n      " + String(e.message).split("\n").slice(0, 6).join("\n      ")); }
     await ctx.close();
@@ -85,6 +85,17 @@ const place = {features: [{geometry: {coordinates: [-74.010542, 40.708233]}, pro
     await has(p, "#status", "Copied");
     assert.strictEqual(await p.evaluate(() => navigator.clipboard.readText()), "My location (40.67820, -73.94420)");
   });
+  await test("every telephone number is a call link", pixel, "?locate=1", async p => {
+    await p.waitForSelector("#here .name"); await p.click("#tab-city");
+    const bad = await p.evaluate(() => { const out = [], w = document.createTreeWalker(document.getElementById("panel"), NodeFilter.SHOW_TEXT);
+      for (let n; (n = w.nextNode());) if (/\d{3}-\d{3}-\d{4}/.test(n.data) && !/^tel:\+1\d{10}$/.test(n.parentElement.closest("a")?.getAttribute("href") || "")) out.push(n.data); return out; });
+    assert.deepStrictEqual(bad, []); assert((await p.locator('#panel a[href^="tel:"]').count()) > 60);
+  });
+  const called = /^tel:\+1(\d{10})$/, digits = n => n.replace(/\D/g, "");
+  await test("the call page offers the official's number", {...pixel, ready: "#dial:not([hidden])"}, "call.html?office=council&district=36&dial=1", async p => {
+    assert.strictEqual((await p.getAttribute("#dial", "href")).match(called)[1], digits(D.council[36].phone)); await has(p, "#name", D.council[36].name); assert(!p.url().includes("dial="), p.url());
+  });
+  await test("the call page ignores a number in the link", {...pixel, ready: "main.call"}, "call.html?office=constructor&district=1&phone=9005551212", async p => { await has(p, "#name", "No telephone number"); assert(await p.isHidden("#dial")); });
   await test("on a phone outside the city, a message says so", {...pixel, geolocation: {latitude: 42.65, longitude: -73.75}}, "?locate=1", async p => has(p, "#status", "outside New York City"));
   await test("a computer does not show the widget button", {}, "?lat=40.708233&lng=-74.010542", async p => { await p.waitForSelector("#here .name"); assert.strictEqual(await p.locator(".send").count(), 0); });
   await test("a refused location gives a message", {...pixel, permissions: []}, "?locate=1", async p => has(p, "#status", "Location permission was not granted"));

@@ -89,3 +89,10 @@ summary{cursor:pointer;padding:6px 0;color:var(--accent);font-weight:600;font-si
  #layers label[for=layer]{position:absolute;clip-path:inset(50%)}#layers select+label+select{margin:0}#layers details{grid-column:1/-1;margin:0}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* telephone links */
+a[href^="tel:"]{font-weight:600;white-space:nowrap}
+@media (pointer:coarse){.person a[href^="tel:"]{display:inline-block;padding:8px 24px 8px 0}}
+main.call{display:block;width:100%;max-width:520px;padding:32px 20px}
+.call .where{margin:0}.call h2{font-size:28px;font-weight:500;letter-spacing:-.02em;margin:4px 0 24px}
+.call .dial{display:block;padding:18px;background:var(--flame);color:var(--ink);border:1px solid var(--strong);font-size:20px;text-align:center;text-decoration:none;margin-bottom:20px}

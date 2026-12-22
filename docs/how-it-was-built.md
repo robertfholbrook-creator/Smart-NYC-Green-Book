@@ -13,7 +13,7 @@ Build Upstream Solutions built this tool in December 2026 with Claude Code, an A
 | `tests/` | Tests of the update script and the page |
 | `.github/workflows/` | The scheduled update and the publication of the website |
 
-The website is a set of static files and has no server or database. The map is drawn by MapLibre GL JS, which is included in the repository. The browser determines which district contains a point from the boundary files, so the page does not send a visitor's location to any service. On Android, the "Copy location for widget" button places the selected point on the clipboard. An earlier version used the Android share menu, which did not update the widget when tested on a phone. An address typed in the search field is sent to the City's GeoSearch service.
+The website is a set of static files and has no server or database. The map is drawn by MapLibre GL JS, which is included in the repository. The browser determines which district contains a point from the boundary files, so the page does not send a visitor's location to any service. On Android, the "Copy location for widget" button places the selected point on the clipboard. An earlier version used the Android share menu, which did not update the widget when tested on a phone. Every telephone number on the website is a call link. The widget's call buttons open `site/call.html`, because Claude widgets can open web addresses only. That page takes the office and district from the link and the number from the website's own data. An address typed in the search field is sent to the City's GeoSearch service.
 
 ## Boundary research
 
@@ -39,4 +39,4 @@ The page uses the Build Upstream Solutions design system: its color palette, the
 
 As of December 22, 2026, 16 browser tests and 5 data tests pass. The browser tests select all 221 districts and boroughs and confirm the official shown for each. They also test address search, location, refused permission, failed services and an Android-size screen.
 
-The Android widget passed the platform's automated checks. It has been installed on an Android phone. Pasting a copied location has not yet been tested there.
+The Android widget passed the platform's automated checks. It has been installed on an Android phone. Pasting a copied location and calling from the widget have not yet been tested there.

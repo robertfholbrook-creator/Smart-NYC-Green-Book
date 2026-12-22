@@ -66,17 +66,22 @@ widget = {
     const W = ctx.width, H = ctx.height, E = edge(ctx), s = ctx.state, small = ctx.size === "small", flat = H < 160, narrow = W < 250, tight = H < 190, rows = s.rows;
     const here = openUrl(SITE + "?locate=1"), of = r => openUrl(SITE + "?layer=" + r.kind + "&lat=" + s.pt[1] + "&lng=" + s.pt[0]);
     const search = size => disc("search", "Find an address", action("find"), K.accent, K.onAccent, M, size), locate = size => disc("location", "Use my location on the map", here, K.track, K.ink, M, size);
+    // Widgets open web addresses only. This page of the website hands the number to the phone app.
+    const dial = r => openUrl(SITE + "call.html?office=" + r.kind + "&district=" + s.ids?.[r.kind] + "&dial=1"), says = r => "Call " + r.name + (r.phone ? ", " + r.phone : "");
+    const call = (r, size) => (r.phone && s.ids ? disc("phone", says(r), dial(r), K.track, K.accent, M, size) : null);
+    const number = r => (r.phone && s.ids ? Column(M.heightIn({ min: 40 }).clickable(dial(r)).padding({ start: 8 }).semantics({ contentDescription: says(r) }), { horizontalAlignment: Alignment.End, verticalArrangement: gap(4, Alignment.CenterVertically) },
+      Icon("phone", M.size(20), { tint: K.accent, bold: true }), say(r.phone, 13, SemiBold, K.accent, M, { fontFeatureSettings: "tnum" })) : null);
     const back = size => (s.prev ? disc("arrowBendUpLeft", "Back to " + s.prev.place, action("back"), K.track, K.ink, M, size) : null);
     const tile = (r, first, d) => Box(M.size(d * (d < 30 ? 1.25 : 1), d).background(first ? K.accent : K.track, RoundedCornerShape(d < 30 ? 8 : 12)), { contentAlignment: Alignment.Center }, say(r.tag, d < 30 ? 13 : 15, Bold, first ? K.onAccent : K.ink));
 
     const wide = (r, i) => Row(M.fillMaxWidth(), { horizontalArrangement: gap(12), verticalAlignment: mid }, tile(r, !i, 40),
-      Column(M.weight(1), { verticalArrangement: gap(4) }, say(r.name, W < 340 ? 13 : 15, SemiBold, K.ink, M, { maxLines: W < 340 ? 2 : 1 }), say(W >= 330 && r.phone ? r.office + ", " + r.phone : W >= 280 ? r.office : r.short, 15, Normal, K.soft)));
+      Column(M.weight(1), { verticalArrangement: gap(4) }, say(r.name, W < 400 ? 13 : 15, SemiBold, K.ink, M, { maxLines: W < 340 ? 2 : 1 }), say(W >= 330 ? r.office : r.short, 15, Normal, K.soft)), W >= 330 ? number(r) : call(r, 32));
     const plain = r => Column(M.fillMaxWidth(), { verticalArrangement: gap(4) }, say(r.name, 13, SemiBold, K.ink, M, { maxLines: 2 }), say(r.short + " " + r.tag, 13, Normal, K.soft));
     const stacked = (r, i) => Column(M.fillMaxWidth(), { verticalArrangement: gap(tight ? 2 : 4) },
-      Row({ horizontalArrangement: gap(8), verticalAlignment: mid }, tile(r, !i, 24), say(r.short, 13, Normal, K.soft, M.weight(1))), say(r.name, W < 150 || tight ? 13 : 15, SemiBold, K.ink, M, { maxLines: 2 }));
+      Row({ horizontalArrangement: gap(8), verticalAlignment: mid }, tile(r, !i, 24), say(r.short, 13, Normal, K.soft, M.weight(1)), W >= 160 && !tight ? call(r, 32) : null), say(r.name, W < 150 || tight ? 13 : 15, SemiBold, K.ink, M, { maxLines: 2 }));
 
     const btn = (tight && narrow) || W < 176 || (flat && W < 340) ? 32 : 40, headH = flat ? 0 : tight && narrow ? 22 : narrow ? 28 : 52, footH = narrow ? btn + 8 : 0;
-    const room = H - (flat ? 16 : 2 * E - 4) - headH - footH, k = Math.min(rows.length || 1, fits(room, narrow ? 72 : 50, ctx));
+    const room = H - (flat ? 16 : 2 * E - 4) - headH - footH, k = Math.min(rows.length || 1, fits(room, narrow ? 76 : 50, ctx));
     const list = m => LazyColumn(m, itemsIndexed(rows, { key: (i, r) => r.kind }, (i, r) =>
       Box(M.fillMaxWidth().fillParentMaxHeight(1 / k).clickable(of(r)), { contentAlignment: Alignment.CenterStart }, narrow ? stacked(r, i) : flat && W < 340 ? plain(r) : wide(r, i))));
     const wait = m => Box(m, { contentAlignment: Alignment.CenterStart }, say(ctx.loadError ? "No officials now" : "Finding officials", 15, SemiBold, K.soft, M, { maxLines: 2 }));

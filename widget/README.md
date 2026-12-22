@@ -38,6 +38,12 @@ The widget keeps that place until another address or location is entered. It doe
 
 The map can also be placed on the home screen as an app. Open the website in Chrome, open the menu and select "Add to Home screen". That icon opens the map at the phone's location.
 
+### Call an official
+
+Select the telephone number or the phone icon beside an official. Claude widgets can open web addresses only, so the button opens a call page on the website. That page opens the phone app with the number entered, or shows a "Call" button if the browser requires a tap. No call is placed until the caller confirms it in the phone app.
+
+The smallest widget sizes have no room for the phone icon. Select the official's name there to open the map, where the telephone number is a call link.
+
 ## iPhone
 
 **Disclaimer: Build Upstream Solutions has not tested these iPhone instructions.** The project was developed for and tested against Android tools. The steps follow the published capabilities of Claude widgets on iPhone, and the result may require correction.
