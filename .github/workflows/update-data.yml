@@ -22,8 +22,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with: { python-version: "3.12" }
       - run: pip install -r scripts/requirements.txt
 
@@ -36,6 +36,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site/data site/photos update-report.md
           git commit -m "Update officials and boundaries, $(TZ=America/New_York date +%F)" || exit 0
+          git pull --rebase   # keeps any change pushed while the data was being retrieved
           git push
 
       - name: Start the website deployment
