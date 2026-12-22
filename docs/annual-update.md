@@ -31,7 +31,7 @@ If all checks pass, the workflow saves the data and publishes the website. If on
 
 An official's website can show the previous officeholder's portrait for a period after a change. The script compares each new image with the previous one. When the name has changed and the image has not, the map omits the portrait.
 
-Portraits of citywide and borough officials are listed by name in `scripts/config.json`. After an election for one of those offices, a person must add the new image address there. Until then the map shows the new official's initials.
+Portraits of citywide and borough officials are listed by name in `scripts/config.json`. After an election for one of those offices, a person may add the address of the new official portrait there. Use an image from the official's own government website only. If none is available, leave the entry out, and the map shows the official's initials.
 
 ## Run or correct an update by hand
 

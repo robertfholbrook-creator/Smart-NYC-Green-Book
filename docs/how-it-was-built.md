@@ -23,7 +23,7 @@ The service returns separate islands as if they were holes in one shape. Without
 
 ## Official records
 
-Each legislature is read from its own website or, for Congress, from a public-domain directory. Portraits come from those same sources or from an official's own government website. News, campaign and stock photographs are excluded.
+Each legislature is read from its own website or, for Congress, from a public-domain directory. Portraits come from those same sources or from an official's own government website. News, campaign and stock photographs are excluded. Where no official portrait is available, the map shows the official's initials.
 
 The script identifies itself and follows each website's published limits, including the City Council's 10-second interval between pages. The State Senate website rejects the script's own identification. For that website the script uses the standard `curl` program under curl's own name. The Senate's published rules for automated visitors permit these pages.
 

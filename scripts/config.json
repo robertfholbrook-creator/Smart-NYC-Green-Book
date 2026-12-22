@@ -8,7 +8,7 @@
     "congress":  {"service": "NYC_Congressional_Districts",  "expected": 13}
   },
   "portraits": {
-    "_note": "Official-site portraits for citywide and borough officials. 'name' must match the current officeholder or the portrait is not used. 'crop' is left, top, right, bottom as fractions of the image.",
+    "_note": "Official-site portraits for citywide and borough officials. If no official portrait is available, leave the entry out: the map then shows initials. Do not substitute another source. 'name' must match the current officeholder or the portrait is not used. 'crop' is left, top, right, bottom as fractions of the image.",
     "mayor":        {"name": "Mamdani",       "page": "https://www.nyc.gov/mayors-office", "image": "https://www.nyc.gov/adobe/dynamicmedia/deliver/dm-aid--2c8489a5-e4eb-4ff5-8c50-00507eec5fc0/zohran-mamdani.jpg?preferwebp=false&quality=85", "crop": [0.30, 0.02, 0.72, 0.85]},
     "comptroller":  {"name": "Levine",        "page": "https://comptroller.nyc.gov/about/about-mark-levine/", "image": "https://comptroller.nyc.gov/wp-content/uploads/2025/12/Comptroller-Mark-Levine.jpg", "crop": [0.12, 0.05, 0.88, 1.0]},
     "bp-1":         {"name": "Hoylman-Sigal", "page": "https://www.manhattanbp.nyc.gov/about-mbpo/", "image": "https://www.manhattanbp.nyc.gov/wp-content/uploads/2026/01/BHS-Headshot-scaled.jpeg", "crop": [0.27, 0.03, 0.73, 0.89]},

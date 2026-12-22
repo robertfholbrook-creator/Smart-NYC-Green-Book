@@ -30,7 +30,9 @@ A phone widget shows the same results on a home screen. Instructions for Android
 
 ## Known gaps
 
-No official portrait was found that the update script could retrieve for four officials. They are the Public Advocate, the Bronx and Staten Island Borough Presidents, and the Brooklyn District Attorney. The map shows their initials and a link to the official website.
+The map uses portraits from official government sources only. Where no official portrait is available, the pop-up and the side panel show the official's initials, and no other source is substituted.
+
+As of December 22, 2026, four officials are shown by initials. They are the Public Advocate, the Bronx and Staten Island Borough Presidents, and the Brooklyn District Attorney.
 
 Chiefs of staff appear only where an official source names them. The State Assembly and the congressional directory do not publish them. Six City Council members and four State Senators listed one as of December 22, 2026.
 
