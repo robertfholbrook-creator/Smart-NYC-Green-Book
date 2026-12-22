@@ -43,13 +43,15 @@ widget = {
   },
   actions: {
     async find(ctx, a) {
-      const r = await json("https://geosearch.planninglabs.nyc/v2/search?size=1&text=" + encodeURIComponent(String(a.text).slice(0, 120)));
+      // The map's "Send to widget" button shares a name and a point: "My location (40.67820, -73.94420)".
+      const text = String(a.text), sent = text.match(/^(.*?)\s*\(?(4\d\.\d+),\s*(-7\d\.\d+)\)?/s);
+      const r = sent ? { features: [{ geometry: { coordinates: [+sent[3], +sent[2]] }, properties: { name: sent[1].slice(0, 60) || "Sent location" } }] } : await json("https://geosearch.planninglabs.nyc/v2/search?size=1&text=" + encodeURIComponent(text.slice(0, 120)));
       const hit = r.features?.[0], pt = hit?.geometry?.coordinates;
       if (!pt) throw new Error("no address found");
       const ids = await districts(pt);
       if (ids.borough == null) throw new Error("outside New York City");
-      const was = ctx.state, place = tidy(String(hit.properties?.name || a.text));
-      if (place !== was.place) was.prev = { place: was.place, pt: was.pt, ids: was.ids };
+      const was = ctx.state, place = sent ? hit.properties.name : tidy(String(hit.properties?.name || text));
+      if (place !== was.place || +pt[0] !== was.pt[0] || +pt[1] !== was.pt[1]) was.prev = { place: was.place, pt: was.pt, ids: was.ids };
       Object.assign(ctx.state, { place, pt: [+pt[0], +pt[1]], ids });
       await widget.load(ctx);
     },

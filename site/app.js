@@ -166,6 +166,15 @@ function show(layer) {
 }
 
 /* ---------- selecting a place ---------- */
+/** On Android, passes the place to the home screen widget through the share menu. The widget reads the point in brackets. */
+function sendButton(pt, label) {
+  if (!/Android/i.test(navigator.userAgent) || !navigator.share) return "";
+  const name = label === "Your location" ? "My location" : label ? label.split(",")[0] : "Selected point";
+  return el("button", {type: "button", className: "send", onclick: async () => {
+    try { await navigator.share({text: `${name} (${pt[1].toFixed(5)}, ${pt[0].toFixed(5)})`}); $("status").textContent = ""; }
+    catch (e) { if (e.name !== "AbortError") $("status").textContent = "The share menu did not open. Enter the address in the widget instead."; }
+  }}, "Send to widget");
+}
 function choose(pt, label, opts = {}) {
   const found = Object.fromEntries(Object.keys(LAYERS).map(k => [k, at(k, pt)]));
   if (found.borough == null) { $("status").textContent = `${label || "That point"} is outside New York City.`; return false; }
@@ -177,6 +186,7 @@ function choose(pt, label, opts = {}) {
   const order = ["council", "community", "assembly", "senate", "congress", "borough"];
   $("here").replaceChildren(el("h2", {}, label || "Selected point in " + data.boroughs[found.borough].name),
     ...order.flatMap(k => found[k] == null ? [el("p", {className: "intro"}, `No ${LAYERS[k].one} covers this point. It may be a park, airport or open water.`)] : cards(k, found[k], true)));
+  $("send").replaceChildren(sendButton(pt, label));
   tab("here");
   if (map) {
     marker.setLngLat(pt).addTo(map);

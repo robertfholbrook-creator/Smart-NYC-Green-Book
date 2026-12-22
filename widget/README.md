@@ -5,7 +5,7 @@ The widget shows who represents a New York City location. It is built by the Cla
 | | Android | iPhone |
 |---|---|---|
 | Status | Passed automated checks | **Not tested** |
-| Phone location | Opens the map, which reads the location | Read by the widget |
+| Phone location | Read by the map, which can send it to the widget | Read by the widget |
 | Address entry | In the widget | On the map |
 | Requirement | Android 12 or later and the current Claude app | iOS 26.4 or later and the current Claude app |
 
@@ -29,7 +29,11 @@ Claude widgets on Android cannot read the phone's location. The widget therefore
 ### Use the phone's location
 
 1. Select the arrow button and approve the link.
-2. When the browser asks, allow the website to use the location.
+2. When the browser asks, allow the website to use the location. The map lists the representatives.
+3. To show the same place in the widget, select "Send to widget" on the map.
+4. In the Android share menu, choose the NYC Green Book widget.
+
+The widget keeps that place until another address or location is sent. It does not follow the phone as it moves.
 
 The map can also be placed on the home screen as an app. Open the website in Chrome, open the menu and select "Add to Home screen". That icon opens the map at the phone's location.
 

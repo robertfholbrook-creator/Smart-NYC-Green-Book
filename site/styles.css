@@ -40,6 +40,7 @@ button{min-height:44px;padding:0 18px;border:1px solid transparent;font-size:14p
 .tabs button{flex:1;background:none;border:0;border-bottom:3px solid transparent;color:var(--muted)}
 .tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--accent)}
 [role=tabpanel]{padding:4px 20px 12px}#city{padding-top:18px}
+.send{height:44px;width:100%;margin-top:10px;background:var(--flame);border:1px solid var(--strong);font-weight:600}
 .intro{color:var(--muted);margin:18px 0}
 h2{font-size:18px;line-height:1.3;font-weight:600;margin:26px 0 4px}
 .person{display:grid;grid-template-columns:84px minmax(0,1fr);gap:4px 16px;padding:18px 0;border-top:1px solid var(--hairline)}

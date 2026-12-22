@@ -80,7 +80,13 @@ const place = {features: [{geometry: {coordinates: [-74.010542, 40.708233]}, pro
     await has(p, "#here h2", "Your location"); assert((await p.locator("#here .name").count()) >= 7);
     assert(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), "the page is wider than the phone");
   });
+  await test("on an Android phone, the location can be sent to the widget", pixel, "", async p => {
+    await p.evaluate(() => { navigator.share = async d => { window.sent = d; }; });
+    await p.click("#locate"); await p.click(".send");
+    assert.deepStrictEqual(await p.evaluate(() => window.sent), {text: "My location (40.67820, -73.94420)"});
+  });
   await test("on a phone outside the city, a message says so", {...pixel, geolocation: {latitude: 42.65, longitude: -73.75}}, "?locate=1", async p => has(p, "#status", "outside New York City"));
+  await test("a computer does not show the widget button", {}, "?lat=40.708233&lng=-74.010542", async p => { await p.waitForSelector("#here .name"); assert.strictEqual(await p.locator(".send").count(), 0); });
   await test("a refused location gives a message", {...pixel, permissions: []}, "?locate=1", async p => has(p, "#status", "Location permission was not granted"));
   await Promise.all(running); await browser.close(); server.close();
   console.log(failed ? `${failed} failed` : "all passed"); process.exit(failed ? 1 : 0);
