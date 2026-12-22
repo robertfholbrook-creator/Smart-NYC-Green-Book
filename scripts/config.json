@@ -1,0 +1,45 @@
+{
+  "boundaries": {
+    "borough":   {"service": "NYC_Borough_Boundary",         "expected": 5},
+    "council":   {"service": "NYC_City_Council_Districts",   "expected": 51},
+    "community": {"service": "NYC_Community_Districts",      "expected": 59},
+    "assembly":  {"service": "NYC_State_Assembly_Districts", "expected": 65},
+    "senate":    {"service": "NYC_State_Senate_Districts",   "expected": 28},
+    "congress":  {"service": "NYC_Congressional_Districts",  "expected": 13}
+  },
+  "portraits": {
+    "_note": "Official-site portraits for citywide and borough officials. 'name' must match the current officeholder or the portrait is not used. 'crop' is left, top, right, bottom as fractions of the image.",
+    "mayor":        {"name": "Mamdani",       "page": "https://www.nyc.gov/mayors-office", "image": "https://www.nyc.gov/adobe/dynamicmedia/deliver/dm-aid--2c8489a5-e4eb-4ff5-8c50-00507eec5fc0/zohran-mamdani.jpg?preferwebp=false&quality=85", "crop": [0.30, 0.02, 0.72, 0.85]},
+    "comptroller":  {"name": "Levine",        "page": "https://comptroller.nyc.gov/about/about-mark-levine/", "image": "https://comptroller.nyc.gov/wp-content/uploads/2025/12/Comptroller-Mark-Levine.jpg", "crop": [0.12, 0.05, 0.88, 1.0]},
+    "bp-1":         {"name": "Hoylman-Sigal", "page": "https://www.manhattanbp.nyc.gov/about-mbpo/", "image": "https://www.manhattanbp.nyc.gov/wp-content/uploads/2026/01/BHS-Headshot-scaled.jpeg", "crop": [0.27, 0.03, 0.73, 0.89]},
+    "bp-3":         {"name": "Reynoso",       "page": "https://www.brooklynbp.nyc.gov/about-bkbpreynoso/", "image": "https://www.brooklynbp.nyc.gov/wp-content/uploads/2025/02/AntonioReynoso-TheRotunda_04-427-1024x683.jpg", "crop": [0.37, 0.08, 0.73, 0.755]},
+    "bp-4":         {"name": "Richards",      "page": "https://www.queensbp.nyc.gov/about/", "image": "https://www.queensbp.nyc.gov/wp-content/uploads/2025/09/donovan-richards-1.jpg", "crop": [0.08, 0.0, 0.92, 0.975]},
+    "da-1":         {"name": "Bragg",         "page": "https://manhattanda.org/meet-alvin-bragg/", "image": "https://manhattanda.org/wp-content/uploads/2023/12/RMM0291.jpg"},
+    "da-2":         {"name": "Clark",         "page": "https://www.bronxda.nyc.gov/html/home/home.shtml", "image": "https://www.bronxda.nyc.gov/img/2025/BXDA_D_Clark_Headshot(Purple)_website.jpg"},
+    "da-4":         {"name": "Katz",          "page": "https://queensda.org/", "image": "https://queensda.org/wp-content/uploads/2024/09/melinda-home-photo.png", "crop": [0.34, 0.0, 0.68, 1.0]},
+    "da-5":         {"name": "McMahon",       "page": "https://www.statenislandda.org/about-michael-mcmahon/", "image": "https://www.statenislandda.org/wp-content/uploads/2017/09/da-pic-1.png"}
+  },
+  "official_pages": {
+    "mayor": "https://www.nyc.gov/mayors-office",
+    "advocate": "https://advocate.nyc.gov/about/the-public-advocate",
+    "comptroller": "https://comptroller.nyc.gov/about/about-mark-levine/",
+    "bp-1": "https://www.manhattanbp.nyc.gov/", "bp-2": "https://bronxboropres.nyc.gov/", "bp-3": "https://www.brooklynbp.nyc.gov/", "bp-4": "https://www.queensbp.nyc.gov/", "bp-5": "https://www.statenislandusa.com/",
+    "da-1": "https://manhattanda.org/", "da-2": "https://www.bronxda.nyc.gov/", "da-3": "https://www.brooklynda.org/", "da-4": "https://queensda.org/", "da-5": "https://www.statenislandda.org/"
+  },
+  "control_points": {
+    "120 Broadway, Manhattan": {"point": [-74.01054, 40.70823], "borough": 1, "community": 101},
+    "Bronx County Courthouse": {"point": [-73.92390, 40.82620], "borough": 2, "community": 204},
+    "Brooklyn Borough Hall": {"point": [-73.99030, 40.69280], "borough": 3, "community": 302},
+    "Queens Borough Hall": {"point": [-73.82840, 40.71370], "borough": 4, "community": 409},
+    "Staten Island Borough Hall": {"point": [-74.07650, 40.64250], "borough": 5, "community": 501},
+    "Far Rockaway, Queens": {"point": [-73.75500, 40.60400], "borough": 4, "community": 414},
+    "Roosevelt Island, Manhattan": {"point": [-73.95050, 40.76200], "borough": 1, "community": 108}
+  },
+  "limits": {
+    "max_vacancies_per_layer": 4,
+    "min_portrait_share": {"council": 0.94, "senate": 0.9, "assembly": 0.94, "congress": 0.6},
+    "min_contact_share": 0.95,
+    "max_changed_share": 0.75,
+    "min_agencies": 50
+  }
+}

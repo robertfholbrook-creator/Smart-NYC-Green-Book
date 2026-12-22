@@ -1,0 +1,7 @@
+__pycache__/
+node_modules/
+.DS_Store
+# working files of the widget checker
+widget/android/*
+!widget/android/widget.js
+!widget/android/widget.json

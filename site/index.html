@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart NYC Green Book</title>
+<meta name="description" content="Find the elected representatives, community board and City officials for any New York City address.">
+<meta property="og:title" content="Smart NYC Green Book">
+<meta property="og:description" content="Find the elected representatives, community board and City officials for any New York City address.">
+<meta property="og:image" content="https://robertfholbrook-creator.github.io/Smart-NYC-Green-Book/assets/linkedin-banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1B2632">
+<link rel="icon" href="assets/mark-ink.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="fonts/InstrumentSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#panel">Skip to officials</a>
+<header>
+  <a class="brand" href="https://www.buildupstreamsolutions.com" aria-label="Build Upstream Solutions">
+    <img src="assets/mark-palladian.svg" alt="" width="46" height="46">
+    <span aria-hidden="true">Build<br>Upstream<br>Solutions</span>
+  </a>
+  <h1>Smart NYC Green Book</h1>
+  <p class="year"><span>Information year</span><strong id="year">&nbsp;</strong></p>
+</header>
+<main>
+  <section id="panel" aria-label="Officials" tabindex="-1">
+    <form id="search" role="search" autocomplete="off">
+      <label for="address">Find an address</label>
+      <div class="row">
+        <input id="address" type="text" placeholder="120 Broadway, Manhattan" role="combobox" aria-expanded="false" aria-controls="suggestions" aria-autocomplete="list">
+        <button type="submit" class="primary">Search</button>
+      </div>
+      <ul id="suggestions" role="listbox" aria-label="Matching addresses" hidden></ul>
+      <button type="button" id="locate" class="outline">Use my location</button>
+      <p id="status" role="status"></p>
+    </form>
+    <div class="tabs" role="tablist" aria-label="Officials">
+      <button role="tab" id="tab-here" aria-controls="here" aria-selected="true">Representatives</button>
+      <button role="tab" id="tab-city" aria-controls="city" aria-selected="false" tabindex="-1">City officials</button>
+    </div>
+    <div id="here" role="tabpanel" aria-labelledby="tab-here"></div>
+    <div id="city" role="tabpanel" aria-labelledby="tab-city" hidden>
+      <label for="filter">Search officials</label>
+      <input id="filter" type="search" placeholder="Name, title or agency">
+      <div id="directory"></div>
+    </div>
+    <footer>
+      <p id="dates"></p>
+      <p>Sources: NYC Department of City Planning, NYC Green Book, New York City Council, New York State Senate, New York State Assembly and the U.S. Congress legislators directory. Community board managers come from NYC Open Data and may change between updates.</p>
+      <p>Address searches go to the City's GeoSearch service. This page does not store addresses or locations.</p>
+      <p><a href="https://github.com/robertfholbrook-creator/Smart-NYC-Green-Book">Source code and methods</a></p>
+      <p>Prepared by Build Upstream Solutions. This is not an official City of New York website.</p>
+    </footer>
+  </section>
+  <section id="mapwrap" aria-label="Map of political and administrative boundaries">
+    <div id="map"></div>
+    <div id="layers">
+      <label for="layer">Boundaries</label>
+      <select id="layer"></select>
+      <label for="district" class="hide">District</label>
+      <select id="district"></select>
+      <details>
+        <summary>Add outlines</summary>
+        <div id="outlines"></div>
+      </details>
+    </div>
+  </section>
+</main>
+<noscript><p>This map requires JavaScript.</p></noscript>
+<script src="vendor/maplibre-gl.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

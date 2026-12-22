@@ -1,0 +1,3 @@
+{"name": "Smart NYC Green Book", "short_name": "Green Book", "start_url": "./?locate=1", "scope": "./", "display": "standalone",
+ "background_color": "#EEE9DF", "theme_color": "#1B2632",
+ "icons": [{"src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}

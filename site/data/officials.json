@@ -1,0 +1,5774 @@
+{
+ "year": 2026,
+ "checked": "2026-12-22",
+ "source_dates": {
+  "greenbook": "2026-12-21",
+  "community_boards": "2025-12-26"
+ },
+ "districts": {
+  "council": {
+   "1": {
+    "name": "Christopher Marte",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-1/",
+    "email": "District1@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "65 East Broadway, New York, NY 10002",
+      "phone": "212-587-3159"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1749, New York, NY 10007",
+      "phone": "212-587-3159"
+     }
+    ],
+    "phone": "212-587-3159",
+    "chief": {
+     "name": "Caitlin Kelmar",
+     "email": "ckelmar@council.nyc.gov"
+    },
+    "photo": "photos/council-1.jpg",
+    "photo_hash": "7b747416762b2f54",
+    "photo_source": "https://council.nyc.gov/district-1/"
+   },
+   "2": {
+    "name": "Harvey Epstein",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-2/",
+    "email": "Harvey@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "55 Avenue C, New York, NY 10009",
+      "phone": "212-677-1077"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1820, New York, NY 10007",
+      "phone": "212-788-7366"
+     }
+    ],
+    "phone": "212-677-1077",
+    "chief": null,
+    "photo": "photos/council-2.jpg",
+    "photo_hash": "af19662c370e9940",
+    "photo_source": "https://council.nyc.gov/district-2/"
+   },
+   "3": {
+    "name": "Carl Wilson",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-3/",
+    "email": "District3@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "224 West 30th St, Suite 1206, New York, NY 10001",
+      "phone": "212-564-7757"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1776, New York, NY 10007",
+      "phone": "212-788-6979"
+     }
+    ],
+    "phone": "212-564-7757",
+    "chief": null,
+    "photo": "photos/council-3.jpg",
+    "photo_hash": "d51aab64ec8f6e9c",
+    "photo_source": "https://council.nyc.gov/district-3/"
+   },
+   "4": {
+    "name": "Virginia Maloney",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-4/",
+    "email": "District4@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "420 Lexington Ave, Suite 650, New York, NY 10170",
+      "phone": "212-818-0580"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1789, New York, NY 10007",
+      "phone": "212-788-7393"
+     }
+    ],
+    "phone": "212-818-0580",
+    "chief": null,
+    "photo": "photos/council-4.jpg",
+    "photo_hash": "c48900786dcdac6a",
+    "photo_source": "https://council.nyc.gov/district-4/"
+   },
+   "5": {
+    "name": "Julie Menin",
+    "title": "Council Member, Speaker",
+    "url": "https://council.nyc.gov/district-5/",
+    "email": "SpeakerMenin@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "444 East 75th Street, Unit 1B, New York, NY 10021",
+      "phone": "212-860-1950"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "City Hall, New York, NY 10007",
+      "phone": "212-788-7210"
+     }
+    ],
+    "phone": "212-860-1950",
+    "chief": null,
+    "photo": "photos/council-5.jpg",
+    "photo_hash": "bed0d0c347387208",
+    "photo_source": "https://council.nyc.gov/district-5/"
+   },
+   "6": {
+    "name": "Gale A. Brewer",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-6/",
+    "email": "District6@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "563 Columbus Ave, New York, NY 10024",
+      "phone": "212-873-0282"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1770, New York, NY 10007",
+      "phone": "212-788-6975"
+     }
+    ],
+    "phone": "212-873-0282",
+    "chief": null,
+    "photo": "photos/council-6.jpg",
+    "photo_hash": "6be21fcc4795c544",
+    "photo_source": "https://council.nyc.gov/district-6/"
+   },
+   "7": {
+    "name": "Shaun Abreu",
+    "title": "Council Member, Majority Leader",
+    "url": "https://council.nyc.gov/district-7/",
+    "email": "District7@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "1677 Amsterdam Ave, New York, NY 10031",
+      "phone": "212-928-6814"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1833, New York, NY 10007",
+      "phone": "212-788-7007"
+     }
+    ],
+    "phone": "212-928-6814",
+    "chief": null,
+    "photo": "photos/council-7.jpg",
+    "photo_hash": "ced8e8d5e001ff7f",
+    "photo_source": "https://council.nyc.gov/district-7/"
+   },
+   "8": {
+    "name": "Elsie Encarnacion",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-8/",
+    "email": "District8@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "105 East 116th Street, New York, NY 10029",
+      "phone": "212-828-9800"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1734, New York, NY 10007",
+      "phone": "212-788-6960"
+     }
+    ],
+    "phone": "212-828-9800",
+    "chief": null,
+    "photo": "photos/council-8.jpg",
+    "photo_hash": "6abd3f265a4f36a9",
+    "photo_source": "https://council.nyc.gov/district-8/"
+   },
+   "9": {
+    "name": "Yusef Salaam",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-9/",
+    "email": "district9@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "163 W. 125th Street, 2nd Floor, New York, NY 10027",
+      "phone": "212-678-4505"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1776, New York, NY 10007",
+      "phone": "212-788-7397"
+     }
+    ],
+    "phone": "212-678-4505",
+    "chief": null,
+    "photo": "photos/council-9.jpg",
+    "photo_hash": "337ced762204d4b6",
+    "photo_source": "https://council.nyc.gov/district-9/"
+   },
+   "10": {
+    "name": "Carmen De La Rosa",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-10/",
+    "email": "District10@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "618 W. 177th Street, Ground Floor, New York, NY 10033",
+      "phone": "917-521-2616"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1880, New York, NY 10007",
+      "phone": "212-788-7053"
+     }
+    ],
+    "phone": "917-521-2616",
+    "chief": null,
+    "photo": "photos/council-10.jpg",
+    "photo_hash": "697932bd47141241",
+    "photo_source": "https://council.nyc.gov/district-10/"
+   },
+   "11": {
+    "name": "Eric Dinowitz",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-11/",
+    "email": "dinowitz@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "277 West 231st Street, Bronx, NY 10463",
+      "phone": "718-549-7300"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1868, New York, NY 10007",
+      "phone": "212-788-7080"
+     }
+    ],
+    "phone": "718-549-7300",
+    "chief": null,
+    "photo": "photos/council-11.jpg",
+    "photo_hash": "b79a589ab648cd2d",
+    "photo_source": "https://council.nyc.gov/district-11/"
+   },
+   "12": {
+    "name": "Kevin C. Riley",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-12/",
+    "email": "District12@council.nyc.gov",
+    "offices": [
+     {
+      "label": "Gun Hill Road District Office",
+      "address": "940 East Gun Hill Road, Bronx, NY 10469",
+      "phone": "718-684-5509"
+     },
+     {
+      "label": "Co-op City District Office",
+      "address": "135 Einstein Loop, Room 44, Bronx, NY 10475",
+      "phone": "347-326-8652"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Room 1875, New York, NY 10007",
+      "phone": "212-788-6873"
+     }
+    ],
+    "phone": "718-684-5509",
+    "chief": {
+     "name": "Jahmal Yapp",
+     "email": "JYapp@council.nyc.gov"
+    },
+    "photo": "photos/council-12.jpg",
+    "photo_hash": "153eaa4490f7a657",
+    "photo_source": "https://council.nyc.gov/district-12/"
+   },
+   "13": {
+    "name": "Shirley Aldebol",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-13/",
+    "email": "District13@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "1925 Williamsbridge Rd, 2nd Floor, Bronx, NY 10461",
+      "phone": "718-931-1721"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1731, New York, NY 10007",
+      "phone": "212-788-7375"
+     }
+    ],
+    "phone": "718-931-1721",
+    "chief": null,
+    "photo": "photos/council-13.jpg",
+    "photo_hash": "31575f7f0a1a74c3",
+    "photo_source": "https://council.nyc.gov/district-13/"
+   },
+   "14": {
+    "name": "Pierina Ana Sanchez",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-14/",
+    "email": "District14@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "2065 Morris Ave, Bronx, New York 10453",
+      "phone": "347-590-2874"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1725, New York, NY 10007",
+      "phone": "212-788-7074"
+     }
+    ],
+    "phone": "347-590-2874",
+    "chief": null,
+    "photo": "photos/council-14.jpg",
+    "photo_hash": "2a46102cbb9edbb7",
+    "photo_source": "https://council.nyc.gov/district-14/"
+   },
+   "15": {
+    "name": "Oswald Feliz",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-15/",
+    "email": "District15@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "573 East Fordham Road, (Entrance on Hoffman Street), Bronx, NY 10458",
+      "phone": "718-842-8100"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1759, New York, NY 10007",
+      "phone": "212-788-6966"
+     }
+    ],
+    "phone": "718-842-8100",
+    "chief": null,
+    "photo": "photos/council-15.jpg",
+    "photo_hash": "695b69fa62dc4873",
+    "photo_source": "https://council.nyc.gov/district-15/"
+   },
+   "16": {
+    "name": "Althea Stevens",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-16/",
+    "email": "District16@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "1377 Jerome Avenue, Bronx, NY 10452",
+      "phone": "718-588-7500"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1766, New York, NY 10007",
+      "phone": "212-788-6856"
+     }
+    ],
+    "phone": "718-588-7500",
+    "chief": null,
+    "photo": "photos/council-16.jpg",
+    "photo_hash": "1cfd7fcb2578652a",
+    "photo_source": "https://council.nyc.gov/district-16/"
+   },
+   "17": {
+    "name": "Justin Sanchez",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-17/",
+    "email": "District17@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "1307 Southern Blvd, Bronx, NY 10459",
+      "phone": "718-402-6130"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1810, New York, NY 10007",
+      "phone": "212-788-7384"
+     }
+    ],
+    "phone": "718-402-6130",
+    "chief": null,
+    "photo": "photos/council-17.jpg",
+    "photo_hash": "297dc8795c259d53",
+    "photo_source": "https://council.nyc.gov/district-17/"
+   },
+   "18": {
+    "name": "Amanda Farías",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-18/",
+    "email": "District18@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "778 Castle Hill Avenue (Temporarily Closed), Bronx, NY 10473",
+      "phone": "718-792-1140"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1880, New York, NY 10007",
+      "phone": "212-788-6853"
+     }
+    ],
+    "phone": "718-792-1140",
+    "chief": null,
+    "photo": "photos/council-18.jpg",
+    "photo_hash": "46b89f7162cf2e6c",
+    "photo_source": "https://council.nyc.gov/district-18/"
+   },
+   "19": {
+    "name": "Vickie Paladino",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-19/",
+    "email": "District19@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "20-15 Francis Lewis Blvd, Whitestone, NY 11357",
+      "phone": "718-619-8611"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1551, New York, NY 10007",
+      "phone": "212-788-7250"
+     }
+    ],
+    "phone": "718-619-8611",
+    "chief": null,
+    "photo": "photos/council-19.jpg",
+    "photo_hash": "adbeb147eb057233",
+    "photo_source": "https://council.nyc.gov/district-19/"
+   },
+   "20": {
+    "name": "Sandra Ung",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-20/",
+    "email": "district20@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "136-21 Latimer Place, 1D, Flushing, NY 11354",
+      "phone": "718-888-8747"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1808, New York, NY 10007",
+      "phone": null
+     }
+    ],
+    "phone": "718-888-8747",
+    "chief": {
+     "name": "Alexander Hart",
+     "email": "AHart@council.nyc.gov"
+    },
+    "photo": "photos/council-20.jpg",
+    "photo_hash": "7ddf65bd474be45d",
+    "photo_source": "https://council.nyc.gov/district-20/"
+   },
+   "21": {
+    "name": "Shanel Thomas-Henry",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-21/",
+    "email": "District21@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "106-01 Corona Avenue, Corona, NY 11368",
+      "phone": "718-651-1917"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1768, New York, New York 10007",
+      "phone": "212-788-6862"
+     }
+    ],
+    "phone": "718-651-1917",
+    "chief": null,
+    "photo": "photos/council-21.jpg",
+    "photo_hash": "f2aac2af9c339bfc",
+    "photo_source": "https://council.nyc.gov/district-21/"
+   },
+   "22": {
+    "name": "Tiffany Cabán",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-22/",
+    "email": "District22@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "30-83 31st St., Astoria, NY 11102",
+      "phone": "718-274-4500"
+     },
+     {
+      "label": "Astoria Houses Satellite Office",
+      "address": "HANAC Community Center, 4-05 Astoria Blvd., Astoria, NY 11102",
+      "phone": null
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1778, New York, NY 10007",
+      "phone": null
+     }
+    ],
+    "phone": "718-274-4500",
+    "chief": null,
+    "photo": "photos/council-22.jpg",
+    "photo_hash": "f662a6efc057e895",
+    "photo_source": "https://council.nyc.gov/district-22/"
+   },
+   "23": {
+    "name": "Linda Lee",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-23/",
+    "email": "District23@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "73-03 Bell Boulevard, Oakland Gardens, NY 11364",
+      "phone": "718-468-0137"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1744, New York, NY 10007",
+      "phone": "212-788-7075"
+     }
+    ],
+    "phone": "718-468-0137",
+    "chief": null,
+    "photo": "photos/council-23.jpg",
+    "photo_hash": "32f7f32fb6b87cd2",
+    "photo_source": "https://council.nyc.gov/district-23/"
+   },
+   "24": {
+    "name": "James F. Gennaro",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-24/",
+    "email": "District24@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "83-15 Parsons Boulevard, Suite C, Jamaica, NY 11432",
+      "phone": "718-217-4969"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway Suite 1773, New York, NY 10007",
+      "phone": "212-788-6956"
+     }
+    ],
+    "phone": "718-217-4969",
+    "chief": null,
+    "photo": "photos/council-24.jpg",
+    "photo_hash": "d59a5fd5e09309e1",
+    "photo_source": "https://council.nyc.gov/district-24/"
+   },
+   "25": {
+    "name": "Shekar Krishnan",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-25/",
+    "email": "District25@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "37-32 75th Street, 1st Floor, Jackson Heights, NY 11372",
+      "phone": "718-803-6373"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1816, New York, NY 10007",
+      "phone": "212-788-7066"
+     }
+    ],
+    "phone": "718-803-6373",
+    "chief": null,
+    "photo": "photos/council-25.jpg",
+    "photo_hash": "131463447708fb1b",
+    "photo_source": "https://council.nyc.gov/district-25/"
+   },
+   "26": {
+    "name": "Julie Won",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-26/",
+    "email": "district26@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "37-04 Queens Boulevard, Suite 205, Long Island City, NY 11101",
+      "phone": "718-383-9566"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1749, New York, NY 10007",
+      "phone": null
+     }
+    ],
+    "phone": "718-383-9566",
+    "chief": null,
+    "photo": "photos/council-26.jpg",
+    "photo_hash": "f4f4eb25975ee3b1",
+    "photo_source": "https://council.nyc.gov/district-26/"
+   },
+   "27": {
+    "name": "Nantasha Williams",
+    "title": "Council Member, Deputy Speaker",
+    "url": "https://council.nyc.gov/district-27/",
+    "email": "District27@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "172-12 Linden Boulevard, St. Albans, NY 11434",
+      "phone": "718-776-3700"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway Suite 1826, New York, NY 10007",
+      "phone": "212-788-7084"
+     }
+    ],
+    "phone": "718-776-3700",
+    "chief": null,
+    "photo": "photos/council-27.jpg",
+    "photo_hash": "93f60a4434a23228",
+    "photo_source": "https://council.nyc.gov/district-27/"
+   },
+   "28": {
+    "name": "Ty Hankerson",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-28/",
+    "email": "District28@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "Rochdale Village/South Jamaica Office (East), 165-38A Baisley Blvd., 2nd Floor, Jamaica, NY 11434",
+      "phone": "718-206-2068"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1805, New York, NY 10007",
+      "phone": "212-482-5928"
+     }
+    ],
+    "phone": "718-206-2068",
+    "chief": null,
+    "photo": "photos/council-28.jpg",
+    "photo_hash": "6af1f7202305351f",
+    "photo_source": "https://council.nyc.gov/district-28/"
+   },
+   "29": {
+    "name": "Lynn Schulman",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-29/",
+    "email": "District29@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "118-35 Queens Boulevard, Suite 900, Forest Hills, NY 11375",
+      "phone": "718-544-8800"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway Suite 1872, New York, NY 10007",
+      "phone": "212-788-6981"
+     }
+    ],
+    "phone": "718-544-8800",
+    "chief": null,
+    "photo": "photos/council-29.jpg",
+    "photo_hash": "4a273bb85a6ea201",
+    "photo_source": "https://council.nyc.gov/district-29/"
+   },
+   "30": {
+    "name": "Phil Wong",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-30/",
+    "email": "District30@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "58-38 69th Street, Maspeth, NY 11378",
+      "phone": "718-366-3900"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1781, New York, NY 10007",
+      "phone": "212-788-7381"
+     }
+    ],
+    "phone": "718-366-3900",
+    "chief": {
+     "name": "Daniel Kurzyna",
+     "email": "dkurzyna@council.nyc.gov"
+    },
+    "photo": "photos/council-30.jpg",
+    "photo_hash": "739d623f302ed91e",
+    "photo_source": "https://council.nyc.gov/district-30/"
+   },
+   "31": {
+    "name": "Selvena N. Brooks-Powers",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-31/",
+    "email": "District31@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "1931 Mott Avenue, Suite 410, Far Rockaway, NY 11691",
+      "phone": "718-471-7014"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1807, New York, NY 10007",
+      "phone": "212-788-7216"
+     }
+    ],
+    "phone": "718-471-7014",
+    "chief": null,
+    "photo": "photos/council-31.jpg",
+    "photo_hash": "e03beae456d2fcba",
+    "photo_source": "https://council.nyc.gov/district-31/"
+   },
+   "32": {
+    "name": "Joann Ariola",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-32/",
+    "email": "District32@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "162-38 Cross Bay Boulevard, Howard Beach, NY 11414",
+      "phone": "718-738-1083"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway Suite 1555, New York, NY 10007",
+      "phone": "212-788-7069"
+     }
+    ],
+    "phone": "718-738-1083",
+    "chief": null,
+    "photo": "photos/council-32.jpg",
+    "photo_hash": "aac172b375c05858",
+    "photo_source": "https://council.nyc.gov/district-32/"
+   },
+   "33": {
+    "name": "Lincoln Restler",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-33/",
+    "email": "District33@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "410 Atlantic Avenue, Brooklyn, NY 11217",
+      "phone": "718-875-5200"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, 1883, New York, NY 10007",
+      "phone": null
+     }
+    ],
+    "phone": "718-875-5200",
+    "chief": null,
+    "photo": "photos/council-33.jpg",
+    "photo_hash": "e1157692905af811",
+    "photo_source": "https://council.nyc.gov/district-33/"
+   },
+   "34": {
+    "name": "Jennifer Gutiérrez",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-34/",
+    "email": "District34@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "244 Union Avenue, Brooklyn, NY 11211",
+      "phone": "718-963-3141"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1740, New York, NY 10007",
+      "phone": "212-788-7095"
+     }
+    ],
+    "phone": "718-963-3141",
+    "chief": null,
+    "photo": "photos/council-34.jpg",
+    "photo_hash": "98cd3e028efa214a",
+    "photo_source": "https://council.nyc.gov/district-34/"
+   },
+   "35": {
+    "name": "Crystal Hudson",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-35/",
+    "email": "District35@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "55 Hanson Place, Suite 778, Brooklyn, NY 11217",
+      "phone": "718-260-9191"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1762, New York, NY 10007",
+      "phone": null
+     }
+    ],
+    "phone": "718-260-9191",
+    "chief": {
+     "name": "Andrew Wright",
+     "email": "anwright@council.nyc.gov"
+    },
+    "photo": "photos/council-35.jpg",
+    "photo_hash": "bfe1249469d4ca9f",
+    "photo_source": "https://council.nyc.gov/district-35/"
+   },
+   "36": {
+    "name": "Chi Ossé",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-36/",
+    "email": "District36@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "1360 Fulton Street, Suite 500, Brooklyn, NY 11216",
+      "phone": "718-919-0740"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1743, New York, NY 10007",
+      "phone": "212-788-7354"
+     }
+    ],
+    "phone": "718-919-0740",
+    "chief": null,
+    "photo": "photos/council-36.jpg",
+    "photo_hash": "966046b772d8c822",
+    "photo_source": "https://council.nyc.gov/district-36/"
+   },
+   "37": {
+    "name": "Sandy Nurse",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-37/",
+    "email": "District37@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "56 Pennsylvania Ave, Brooklyn, NY 11207",
+      "phone": "718-642-8664"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1823, New York, NY 10007",
+      "phone": "212-788-7284"
+     }
+    ],
+    "phone": "718-642-8664",
+    "chief": null,
+    "photo": "photos/council-37.jpg",
+    "photo_hash": "d8b4d9421aef3959",
+    "photo_source": "https://council.nyc.gov/district-37/"
+   },
+   "38": {
+    "name": "Alexa Avilés",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-38/",
+    "email": "District38@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "4417 4th Avenue, Ground Floor, Brooklyn, NY 11220",
+      "phone": "718-439-9012"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1728, New York, NY 10007",
+      "phone": null
+     }
+    ],
+    "phone": "718-439-9012",
+    "chief": {
+     "name": "Edward Cerna",
+     "email": "ecerna@council.nyc.gov"
+    },
+    "photo": "photos/council-38.jpg",
+    "photo_hash": "fad1befbe0f424b1",
+    "photo_source": "https://council.nyc.gov/district-38/"
+   },
+   "39": {
+    "name": "Shahana Hanif",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-39/",
+    "email": "District39@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "197 Bond Street, 1st Floor, Brooklyn, NY 11217",
+      "phone": "718-499-1090"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1841, New York, NY 10007",
+      "phone": "212-788-6969"
+     }
+    ],
+    "phone": "718-499-1090",
+    "chief": null,
+    "photo": "photos/council-39.jpg",
+    "photo_hash": "9b267004d36a3acc",
+    "photo_source": "https://council.nyc.gov/district-39/"
+   },
+   "40": {
+    "name": "Rita C. Joseph",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-40/",
+    "email": "District40@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "885 Rogers Avenue Brooklyn, NY 11226",
+      "phone": "718-287-8762"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1752, New York, NY 10007",
+      "phone": "212-788-7352"
+     }
+    ],
+    "phone": "718-287-8762",
+    "chief": null,
+    "photo": "photos/council-40.jpg",
+    "photo_hash": "5a0208115bcbebbc",
+    "photo_source": "https://council.nyc.gov/district-40/"
+   },
+   "41": {
+    "name": "Darlene Mealy",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-41/",
+    "email": "District41@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "400 Rockaway Avenue, Brooklyn, NY 11212",
+      "phone": "718-953-3097"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1754, New York, NY 10007",
+      "phone": "212-788-7387"
+     }
+    ],
+    "phone": "718-953-3097",
+    "chief": null,
+    "photo": "photos/council-41.jpg",
+    "photo_hash": "82726918a27448f7",
+    "photo_source": "https://council.nyc.gov/district-41/"
+   },
+   "42": {
+    "name": "Chris Banks",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-42/",
+    "email": "District42@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "1199 Elton Street, Brooklyn, NY 11239",
+      "phone": "718-649-9495"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1774, New York, NY 10007",
+      "phone": "212-788-6957"
+     }
+    ],
+    "phone": "718-649-9495",
+    "chief": null,
+    "photo": "photos/council-42.jpg",
+    "photo_hash": "9791e6e3f3aceb12",
+    "photo_source": "https://council.nyc.gov/district-42/"
+   },
+   "43": {
+    "name": "Susan Zhuang",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-43/",
+    "email": "District43@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "6514 20th Avenue, Brooklyn 11204",
+      "phone": "718-307-7151"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1804, New York, NY 10007",
+      "phone": null
+     }
+    ],
+    "phone": "718-307-7151",
+    "chief": null,
+    "photo": "photos/council-43.jpg",
+    "photo_hash": "9d0d6e8186871f8d",
+    "photo_source": "https://council.nyc.gov/district-43/"
+   },
+   "44": {
+    "name": "Simcha Felder",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-44/",
+    "email": "AskSimcha@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "1514 60th Street, Brooklyn, NY 11219",
+      "phone": "718-853-2704"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway Room 1738, New York, NY 10007",
+      "phone": "212-788-7357"
+     }
+    ],
+    "phone": "718-853-2704",
+    "chief": null,
+    "photo": "photos/council-44.jpg",
+    "photo_hash": "23d2608866f18415",
+    "photo_source": "https://council.nyc.gov/district-44/"
+   },
+   "45": {
+    "name": "Farah N. Louis",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-45/",
+    "email": "District45@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "2253 Nostrand Avenue, Brooklyn, NY 11210",
+      "phone": "718-629-2900"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1714, New York, NY 10007",
+      "phone": "212-788-6859"
+     }
+    ],
+    "phone": "718-629-2900",
+    "chief": null,
+    "photo": "photos/council-45.jpg",
+    "photo_hash": "096d2b7eec90c219",
+    "photo_source": "https://council.nyc.gov/district-45/"
+   },
+   "46": {
+    "name": "Mercedes Narcisse",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-46/",
+    "email": "District46@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "5827 Flatlands Avenue, Brooklyn, NY 11234",
+      "phone": "718-241-9330"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1792, New York, NY 10007",
+      "phone": "212-788-7286"
+     }
+    ],
+    "phone": "718-241-9330",
+    "chief": null,
+    "photo": "photos/council-46.jpg",
+    "photo_hash": "ae4a882a48197f8a",
+    "photo_source": "https://council.nyc.gov/district-46/"
+   },
+   "47": {
+    "name": "Kayla Santosuosso",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-47/",
+    "email": "heykayla@council.nyc.gov",
+    "offices": [
+     {
+      "label": "Bay Ridge District Office",
+      "address": "8203 3rd Avenue, Brooklyn, NY 11209",
+      "phone": "718-748-5200"
+     },
+     {
+      "label": "Coney Island District Office",
+      "address": "1915 Mermaid Avenue, Brooklyn, NY 11224",
+      "phone": "718-373-0954"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1826, New York, NY 10007",
+      "phone": "212-788-7363"
+     }
+    ],
+    "phone": "718-748-5200",
+    "chief": null,
+    "photo": "photos/council-47.jpg",
+    "photo_hash": "e098e0fe0cac52fa",
+    "photo_source": "https://council.nyc.gov/district-47/"
+   },
+   "48": {
+    "name": "Inna Vernikov",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-48/",
+    "email": "District48@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "2555 Ocean Avenue, Suite 206, Brooklyn, NY 11229",
+      "phone": "718-368-9176"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Floor 14, New York, NY 10007",
+      "phone": "212-788-7360"
+     }
+    ],
+    "phone": "718-368-9176",
+    "chief": null,
+    "photo": "photos/council-48.jpg",
+    "photo_hash": "597dd5571ece329f",
+    "photo_source": "https://council.nyc.gov/district-48/"
+   },
+   "49": {
+    "name": "Kamillah M. Hanks",
+    "title": "Council Member, Majority Whip",
+    "url": "https://council.nyc.gov/district-49/",
+    "email": "District49@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "130 Stuyvesant Place 6th Floor, Room 602, Staten Island, NY 10301",
+      "phone": "718-556-7370"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, Suite 1763, New York, NY 10007",
+      "phone": "212-788-6972"
+     }
+    ],
+    "phone": "718-556-7370",
+    "chief": null,
+    "photo": "photos/council-49.jpg",
+    "photo_hash": "60568d7f4ee82804",
+    "photo_source": "https://council.nyc.gov/district-49/"
+   },
+   "50": {
+    "name": "David Carr",
+    "title": "Council Member, Minority Leader",
+    "url": "https://council.nyc.gov/district-50/",
+    "email": "DCarr@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "900 South Avenue, Suite 403, Staten Island, NY 10314",
+      "phone": "718-980-1017"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway Suite 1538, New York, NY 10007",
+      "phone": "212-788-7390"
+     }
+    ],
+    "phone": "718-980-1017",
+    "chief": null,
+    "photo": "photos/council-50.jpg",
+    "photo_hash": "11b0587aae38fcef",
+    "photo_source": "https://council.nyc.gov/district-50/"
+   },
+   "51": {
+    "name": "Frank Morano",
+    "title": "Council Member",
+    "url": "https://council.nyc.gov/district-51/",
+    "email": "Morano@council.nyc.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "2955 Veterans Road West, Suite 2E, Staten Island, NY 10309",
+      "phone": "718-984-5151"
+     },
+     {
+      "label": "Legislative Office",
+      "address": "250 Broadway, 1551, New York, NY 10007",
+      "phone": null
+     }
+    ],
+    "phone": "718-984-5151",
+    "chief": null,
+    "photo": "photos/council-51.jpg",
+    "photo_hash": "c6ed25d937c4c70d",
+    "photo_source": "https://council.nyc.gov/district-51/"
+   }
+  },
+  "senate": {
+   "10": {
+    "name": "James Sanders Jr.",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/james-sanders-jr",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "142-01 Rockaway Boulevard South Ozone Park, NY 11436",
+      "phone": "718-523-3069"
+     },
+     {
+      "label": "Satellite Office",
+      "address": "1931 Mott Avenue, Suite 305 Far Rockaway, NY 11691",
+      "phone": "718-327-7017"
+     },
+     {
+      "label": "Albany Office",
+      "address": "Legislative Office Building, Room 711 Albany, NY 12247",
+      "phone": "518-455-3531"
+     }
+    ],
+    "phone": "718-523-3069",
+    "email": "sanders@nysenate.gov",
+    "chief": null,
+    "photo": "photos/senate-10.jpg",
+    "photo_hash": "dfbbde378e3bed78",
+    "photo_source": "https://www.nysenate.gov/senators/james-sanders-jr"
+   },
+   "11": {
+    "name": "Toby Ann Stavisky",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/toby-ann-stavisky",
+    "offices": [
+     {
+      "label": "Albany Office",
+      "address": "172 State Street, Capitol Building Room 430 CAP. Albany, NY 12247",
+      "phone": "518-455-3461"
+     },
+     {
+      "label": "District Office",
+      "address": "134-01 20th Avenue, 2nd Floor College Point, NY 11356",
+      "phone": "718-445-0004"
+     }
+    ],
+    "phone": "718-445-0004",
+    "email": "stavisky@nysenate.gov",
+    "chief": null,
+    "photo": "photos/senate-11.jpg",
+    "photo_hash": "4cc519527ed399b3",
+    "photo_source": "https://www.nysenate.gov/senators/toby-ann-stavisky"
+   },
+   "12": {
+    "name": "Aber Kawas",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/aber-kawas",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "37-18 Northern Blvd Suite 525 Long Island City, NY 11101",
+      "phone": "718-728-0960"
+     }
+    ],
+    "phone": "718-728-0960",
+    "email": "kawas@nysenate.gov",
+    "chief": null,
+    "photo": "photos/senate-12.jpg",
+    "photo_hash": "33b984aa89e106a5",
+    "photo_source": "https://www.nysenate.gov/senators/aber-kawas"
+   },
+   "13": {
+    "name": "Jessica Ramos",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/jessica-ramos",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "74-09 37th Ave Suite 302 Jackson Heights, NY 11372",
+      "phone": "718-205-3881"
+     },
+     {
+      "label": "Albany Office",
+      "address": "Legislative Office Bldg. Room 307 Albany, NY 12247",
+      "phone": "518-455-2529"
+     }
+    ],
+    "phone": "718-205-3881",
+    "email": "ramos@nysenate.gov",
+    "chief": {
+     "name": "Mirna L. Velasquez",
+     "email": "velasque@nysenate.gov",
+     "phone": "718-205-3881"
+    },
+    "photo": "photos/senate-13.jpg",
+    "photo_hash": "01562a1b68bf1d12",
+    "photo_source": "https://www.nysenate.gov/senators/jessica-ramos"
+   },
+   "14": {
+    "name": "Leroy Comrie",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/leroy-comrie",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "113-43 Farmers Boulevard St. Albans, NY 11412",
+      "phone": "718-765-6359"
+     },
+     {
+      "label": "Albany Office",
+      "address": "Legislative Office Building, Room 913 Albany, NY 12247",
+      "phone": "518-455-2701"
+     }
+    ],
+    "phone": "718-765-6359",
+    "email": "comrie@nysenate.gov",
+    "chief": null,
+    "photo": "photos/senate-14.jpg",
+    "photo_hash": "812d71cadb0312bc",
+    "photo_source": "https://www.nysenate.gov/senators/leroy-comrie"
+   },
+   "15": {
+    "name": "Joseph P. Addabbo Jr.",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/joseph-p-addabbo-jr",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "84-16 Jamaica Avenue Woodhaven, NY 11421",
+      "phone": "718-738-1111"
+     },
+     {
+      "label": "Albany Office",
+      "address": "188 State Street Room 811, Legislative Office Building Albany, NY 12247",
+      "phone": "518-455-2322"
+     },
+     {
+      "label": "Satellite Office",
+      "address": "66-85 73rd Place Middle Village, NY 11379",
+      "phone": "718-497-1630"
+     }
+    ],
+    "phone": "718-738-1111",
+    "email": "addabbo@nysenate.gov",
+    "chief": {
+     "name": "Raimondo Graziano",
+     "email": "rgrazian@nysenate.gov",
+     "phone": "718-738-1111"
+    },
+    "photo": "photos/senate-15.jpg",
+    "photo_hash": "b5cb2019674b30fd",
+    "photo_source": "https://www.nysenate.gov/senators/joseph-p-addabbo-jr"
+   },
+   "16": {
+    "name": "John C. Liu",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/john-c-liu",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "38-50 Bell Boulevard Suite C Bayside, NY 11361",
+      "phone": "718-765-6675"
+     },
+     {
+      "label": "Albany Office",
+      "address": "Legislative Office Bldg. Room 915 Albany, NY 12247",
+      "phone": "518-455-2210"
+     }
+    ],
+    "phone": "718-765-6675",
+    "email": "liu@nysenate.gov",
+    "chief": null,
+    "photo": "photos/senate-16.jpg",
+    "photo_hash": "ebc0cb81eab042bd",
+    "photo_source": "https://www.nysenate.gov/senators/john-c-liu"
+   },
+   "17": {
+    "name": "Stephen T. Chan",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/stephen-t-chan",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "6605 Fort Hamilton Parkway Brooklyn, NY 11219",
+      "phone": "718-333-0311"
+     },
+     {
+      "label": "Albany Office",
+      "address": "Legislative Office Building, Room 615 Albany, NY 12247",
+      "phone": "518-455-3401"
+     }
+    ],
+    "phone": "718-333-0311",
+    "email": "chan@nysenate.gov",
+    "chief": null,
+    "photo": "photos/senate-17.jpg",
+    "photo_hash": "7860e7caab521a86",
+    "photo_source": "https://www.nysenate.gov/senators/stephen-t-chan"
+   },
+   "18": {
+    "name": "Julia Salazar",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/julia-salazar",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "212 Evergreen Avenue Brooklyn, NY 11221",
+      "phone": "718-573-1726"
+     },
+     {
+      "label": "Albany Office",
+      "address": "172 State Street., State Capitol Building, Room 514 Albany, NY 12247",
+      "phone": "518-455-2177"
+     }
+    ],
+    "phone": "718-573-1726",
+    "email": "salazar@nysenate.gov",
+    "chief": {
+     "name": "Andrew Block",
+     "email": "block@nysenate.gov",
+     "phone": null
+    },
+    "photo": "photos/senate-18.jpg",
+    "photo_hash": "e783d4a8d0f7cc6e",
+    "photo_source": "https://www.nysenate.gov/senators/julia-salazar"
+   },
+   "19": {
+    "name": "Roxanne J. Persaud",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/roxanne-j-persaud",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "1222 East 96th Street Brooklyn, NY 11236",
+      "phone": "718-649-7653"
+     },
+     {
+      "label": "Albany Office",
+      "address": "409 Legislative Office Building Albany, NY 12247",
+      "phone": "518-455-2788"
+     }
+    ],
+    "phone": "718-649-7653",
+    "email": "Persaud@nysenate.gov",
+    "chief": null,
+    "photo": "photos/senate-19.jpg",
+    "photo_hash": "15123678c2bcf2de",
+    "photo_source": "https://www.nysenate.gov/senators/roxanne-j-persaud"
+   },
+   "20": {
+    "name": "Zellnor Myrie",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/zellnor-myrie",
+    "offices": [
+     {
+      "label": "Albany Office",
+      "address": "188 State Street., Legislative Office Bldg. Room806 Albany, NY 12247",
+      "phone": "518-455-2410"
+     },
+     {
+      "label": "District Office",
+      "address": "1077 Nostrand Ave. Ground Floor Brooklyn, NY 11225",
+      "phone": "718-284-4700"
+     }
+    ],
+    "phone": "718-284-4700",
+    "email": "myrie@nysenate.gov",
+    "chief": null,
+    "photo": "photos/senate-20.jpg",
+    "photo_hash": "a197281650df0d23",
+    "photo_source": "https://www.nysenate.gov/senators/zellnor-myrie"
+   },
+   "21": {
+    "name": "Kevin S. Parker",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/kevin-s-parker",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "3021 Tilden Ave., 1st floor & Basement Brooklyn, NY 11226-5107",
+      "phone": "718-629-6401"
+     },
+     {
+      "label": "Albany Office",
+      "address": "172 State Street Room 504, Capitol Building Room 504C Albany, NY 12247",
+      "phone": "518-455-2580"
+     }
+    ],
+    "phone": "718-629-6401",
+    "email": "parker@nysenate.gov",
+    "chief": null,
+    "photo": "photos/senate-21.jpg",
+    "photo_hash": "e6211135966fc3d9",
+    "photo_source": "https://www.nysenate.gov/senators/kevin-s-parker"
+   },
+   "22": {
+    "name": "Sam Sutton",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/sam-sutton",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "1412 Avenue J, Suite 2E Brooklyn, NY 11230",
+      "phone": "718-253-2015"
+     },
+     {
+      "label": "Albany Office",
+      "address": "809 Legislative Office Building Albany, NY 12247",
+      "phone": "518-455-2754"
+     }
+    ],
+    "phone": "718-253-2015",
+    "email": "sutton@nysenate.gov",
+    "chief": null,
+    "photo": "photos/senate-22.jpg",
+    "photo_hash": "9cf1f684a0f442ce",
+    "photo_source": "https://www.nysenate.gov/senators/sam-sutton"
+   },
+   "23": {
+    "name": "Jessica Scarcella-Spanton",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/jessica-scarcella-spanton",
+    "offices": [
+     {
+      "label": "Albany Office",
+      "address": "Legislative Office Building, Room 944 Albany, NY 12247",
+      "phone": "518-455-2437"
+     },
+     {
+      "label": "Staten Island Office",
+      "address": "36 Richmond Terrace, Suite 306 Staten Island, NY 10301",
+      "phone": "718-727-9406"
+     },
+     {
+      "label": "Brooklyn Office",
+      "address": "2875 West 8th Street, Unit #3 Brooklyn, NY 11224",
+      "phone": "718-484-3216"
+     }
+    ],
+    "phone": "718-727-9406",
+    "email": "spanton@nysenate.gov",
+    "chief": null,
+    "photo": "photos/senate-23.jpg",
+    "photo_hash": "012f7fd0c65030e5",
+    "photo_source": "https://www.nysenate.gov/senators/jessica-scarcella-spanton"
+   },
+   "24": {
+    "name": "Andrew J. Lanza",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/andrew-j-lanza",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "3845 Richmond Ave. Suite 2A Staten Island, NY 10312",
+      "phone": "718-984-4073"
+     }
+    ],
+    "phone": "718-984-4073",
+    "email": "lanza@nysenate.gov",
+    "chief": null,
+    "photo": "photos/senate-24.jpg",
+    "photo_hash": "4e014a86d041dfbf",
+    "photo_source": "https://www.nysenate.gov/senators/andrew-j-lanza"
+   },
+   "25": {
+    "name": "Jabari Brisport",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/jabari-brisport",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "365 Stockton Street 2nd Floor Brooklyn, NY 11206",
+      "phone": "718-643-6140"
+     },
+     {
+      "label": "Albany Office",
+      "address": "188 State Street 805 Legislative Office Building Albany, NY 12247",
+      "phone": "518-455-3451"
+     }
+    ],
+    "phone": "718-643-6140",
+    "email": "brisport@nysenate.gov",
+    "chief": null,
+    "photo": "photos/senate-25.jpg",
+    "photo_hash": "56e73db071307806",
+    "photo_source": "https://www.nysenate.gov/senators/jabari-brisport"
+   },
+   "26": {
+    "name": "Andrew Gounardes",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/andrew-gounardes",
+    "offices": [
+     {
+      "label": "Albany Office",
+      "address": "Legislative Office Bldg. Room 917 Albany, NY 12247",
+      "phone": "518-455-3270"
+     },
+     {
+      "label": "District Office",
+      "address": "497 Carroll St Suite 31 Brooklyn, NY 11215",
+      "phone": "718-238-6044"
+     }
+    ],
+    "phone": "718-238-6044",
+    "email": "gounardes@nysenate.gov",
+    "chief": null,
+    "photo": "photos/senate-26.jpg",
+    "photo_hash": "4ee6bc5b5fb4f25b",
+    "photo_source": "https://www.nysenate.gov/senators/andrew-gounardes"
+   },
+   "27": {
+    "name": "Brian Kavanagh",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/brian-kavanagh",
+    "offices": [
+     {
+      "label": "Manhattan Office",
+      "address": "250 Broadway Room 2011 New York, NY 10007",
+      "phone": "212-298-5565"
+     },
+     {
+      "label": "Albany Office",
+      "address": "Legislative Office Building Room 512 Albany, NY 12247",
+      "phone": "518-455-2625"
+     }
+    ],
+    "phone": "212-298-5565",
+    "email": "kavanagh@nysenate.gov",
+    "chief": null,
+    "photo": "photos/senate-27.jpg",
+    "photo_hash": "8589a252ce2e9338",
+    "photo_source": "https://www.nysenate.gov/senators/brian-kavanagh"
+   },
+   "28": {
+    "name": "Liz Krueger",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/liz-krueger",
+    "offices": [
+     {
+      "label": "Albany Office",
+      "address": "172 State Street, Capitol Building Room 416 CAP Albany, NY 12247",
+      "phone": "518-455-2297"
+     },
+     {
+      "label": "District Office",
+      "address": "211 E 43rd Street Suite 2000 New York, NY 10017",
+      "phone": "212-490-9535"
+     }
+    ],
+    "phone": "212-490-9535",
+    "email": "lkrueger@nysenate.gov",
+    "chief": null,
+    "photo": "photos/senate-28.jpg",
+    "photo_hash": "494a7f23413344b4",
+    "photo_source": "https://www.nysenate.gov/senators/liz-krueger"
+   },
+   "29": {
+    "name": "José M. Serrano",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/jose-m-serrano",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "335 E 100th Street New York, NY 10029",
+      "phone": "212-828-5829"
+     },
+     {
+      "label": "Albany Office",
+      "address": "172 State Street, Capitol Building Room 418 Albany, NY 12247",
+      "phone": "518-455-2795"
+     }
+    ],
+    "phone": "212-828-5829",
+    "email": "serrano@nysenate.gov",
+    "chief": null,
+    "photo": "photos/senate-29.jpg",
+    "photo_hash": "42fe9c79e56bc94f",
+    "photo_source": "https://www.nysenate.gov/senators/jose-m-serrano"
+   },
+   "30": {
+    "name": "Cordell Cleare",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/cordell-cleare",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "163 West 125th Street Adam Clayton Powell, Jr. State Office Building., Suite 912 New York, NY 10027",
+      "phone": "212-222-7315"
+     },
+     {
+      "label": "Albany Office",
+      "address": "Legislative Office Building Room 905 Abany, NY 12247",
+      "phone": "518-455-2441"
+     }
+    ],
+    "phone": "212-222-7315",
+    "email": "cleare@nysenate.gov",
+    "chief": null,
+    "photo": "photos/senate-30.jpg",
+    "photo_hash": "bf0f552955245fc5",
+    "photo_source": "https://www.nysenate.gov/senators/cordell-cleare"
+   },
+   "31": {
+    "name": "Robert Jackson",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/robert-jackson",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "5030 Broadway Suite 701 New York, NY 10034",
+      "phone": "212-544-0173"
+     },
+     {
+      "label": "Albany Office",
+      "address": "188 State Street, Room 306, Legislative Office Bldg., Albany, NY 12247",
+      "phone": "518-455-2041"
+     }
+    ],
+    "phone": "212-544-0173",
+    "email": "jackson@nysenate.gov",
+    "chief": {
+     "name": "Johanna Garcia",
+     "email": "johanna@senatorjackson.com",
+     "phone": null
+    },
+    "photo": "photos/senate-31.jpg",
+    "photo_hash": "233e8ade911a06b3",
+    "photo_source": "https://www.nysenate.gov/senators/robert-jackson"
+   },
+   "32": {
+    "name": "Luis R. Sepúlveda",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/luis-r-sepulveda",
+    "offices": [
+     {
+      "label": "Albany Office",
+      "address": "188 State Street Room 412 Legislative Office Building Albany, NY 12247",
+      "phone": "518-455-2511"
+     },
+     {
+      "label": "District Office",
+      "address": "975 Kelly Street Suite 203 Bronx, NY 10459",
+      "phone": "718-991-3161"
+     }
+    ],
+    "phone": "718-991-3161",
+    "email": "sepulveda@nysenate.gov",
+    "chief": null,
+    "photo": "photos/senate-32.jpg",
+    "photo_hash": "25ca49647814f0c8",
+    "photo_source": "https://www.nysenate.gov/senators/luis-r-sepulveda"
+   },
+   "33": {
+    "name": "Gustavo Rivera",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/gustavo-rivera",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "2432 Grand Concourse,Suite 506 Bronx, NY 10458",
+      "phone": "718-933-2034"
+     },
+     {
+      "label": "Albany Office",
+      "address": "172 State Street, Capitol Building 502C Albany, NY 12247",
+      "phone": "518-455-3395"
+     }
+    ],
+    "phone": "718-933-2034",
+    "email": "grivera@nysenate.gov",
+    "chief": null,
+    "photo": "photos/senate-33.jpg",
+    "photo_hash": "a7ac2ee5d7826e15",
+    "photo_source": "https://www.nysenate.gov/senators/gustavo-rivera"
+   },
+   "34": {
+    "name": "Nathalia Fernandez",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/nathalia-fernandez",
+    "offices": [
+     {
+      "label": "Albany Office",
+      "address": "188 State Street Legislative Office Building, Room 814 Albany, NY 12247",
+      "phone": "518-455-3595"
+     },
+     {
+      "label": "District Office",
+      "address": "3853 East Tremont Ave. Bronx, NY 10465",
+      "phone": "718-822-2049"
+     }
+    ],
+    "phone": "718-822-2049",
+    "email": "fernandez@nysenate.gov",
+    "chief": null,
+    "photo": "photos/senate-34.jpg",
+    "photo_hash": "13bdb1f9a430d1bd",
+    "photo_source": "https://www.nysenate.gov/senators/nathalia-fernandez"
+   },
+   "36": {
+    "name": "Jamaal T. Bailey",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/jamaal-t-bailey",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "959 East 233rd St. Bronx, NY 10466-3207",
+      "phone": "718-547-8854"
+     },
+     {
+      "label": "Albany Office",
+      "address": "Legislative Office Building Room 609 Albany, NY 12247",
+      "phone": "518-455-2061"
+     }
+    ],
+    "phone": "718-547-8854",
+    "email": "senatorjbailey@nysenate.gov",
+    "chief": null,
+    "photo": "photos/senate-36.jpg",
+    "photo_hash": "9d07ee4c639247ce",
+    "photo_source": "https://www.nysenate.gov/senators/jamaal-t-bailey"
+   },
+   "47": {
+    "name": "Erik Bottcher",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/erik-bottcher",
+    "offices": [
+     {
+      "label": "Albany Office",
+      "address": "188 State Street, Legislative Office Bldg Room 902 Albany, NY 12247",
+      "phone": "518-455-2451"
+     },
+     {
+      "label": "District Office",
+      "address": "322 Eighth Avenue Suite 1700 New York, NY 10001",
+      "phone": "212-633-8052"
+     }
+    ],
+    "phone": "212-633-8052",
+    "email": "bottcher@nysenate.gov",
+    "chief": null,
+    "photo": "photos/senate-47.jpg",
+    "photo_hash": "a5086a1ac874874a",
+    "photo_source": "https://www.nysenate.gov/senators/erik-bottcher"
+   },
+   "59": {
+    "name": "Kristen Gonzalez",
+    "title": "State Senator",
+    "url": "https://www.nysenate.gov/senators/kristen-gonzalez",
+    "offices": [
+     {
+      "label": "Albany Office",
+      "address": "Legislative Office Building, Room 817 198 State St Albany, NY 12247",
+      "phone": "518-455-3250"
+     },
+     {
+      "label": "District Office",
+      "address": "801 2nd Ave Suite #303 New York, NY 10017",
+      "phone": "718-765-6674"
+     }
+    ],
+    "phone": "718-765-6674",
+    "email": "gonzalez@nysenate.gov",
+    "chief": null,
+    "photo": "photos/senate-59.jpg",
+    "photo_hash": "c13e5e9553fc6fb0",
+    "photo_source": "https://www.nysenate.gov/senators/kristen-gonzalez"
+   }
+  },
+  "assembly": {
+   "23": {
+    "name": "Stacey Pheffer Amato",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Stacey-Pheffer-Amato",
+    "email": "amatos@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "9516 Rockaway Beach Boulevard, Rockaway Beach, NY 11693",
+      "phone": "718-945-9550"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 839, Albany, NY 12248",
+      "phone": "518-455-4292"
+     }
+    ],
+    "phone": "718-945-9550",
+    "chief": null,
+    "photo": "photos/assembly-23.jpg",
+    "photo_hash": "0f848d7c77b5cad2",
+    "photo_source": "https://nyassembly.gov/mem/Stacey-Pheffer-Amato"
+   },
+   "24": {
+    "name": "David I. Weprin",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/David-I-Weprin",
+    "email": "WeprinD@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "185-06 Union Turnpike, Fresh Meadows, NY 11366",
+      "phone": "718-454-3027"
+     },
+     {
+      "label": "District Office",
+      "address": "111-12 Atlantic Avenue, #5, Richmond Hill, NY 11419",
+      "phone": "718-805-2381"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 716, Albany, NY 12248",
+      "phone": "518-455-5806"
+     }
+    ],
+    "phone": "718-454-3027",
+    "chief": null,
+    "photo": "photos/assembly-24.jpg",
+    "photo_hash": "fdfadb6217810aa4",
+    "photo_source": "https://nyassembly.gov/mem/David-I-Weprin"
+   },
+   "25": {
+    "name": "Nily Rozic",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Nily-Rozic",
+    "email": "RozicN@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "159-16 Union Turnpike, Flushing, NY 11366",
+      "phone": "718-820-0241"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 941, Albany, NY 12248",
+      "phone": "518-455-5172"
+     }
+    ],
+    "phone": "718-820-0241",
+    "chief": null,
+    "photo": "photos/assembly-25.jpg",
+    "photo_hash": "65f4e248e9900d43",
+    "photo_source": "https://nyassembly.gov/mem/Nily-Rozic"
+   },
+   "26": {
+    "name": "Edward C. Braunstein",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Edward-C-Braunstein",
+    "email": "braunsteine@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "213-33 39th Avenue, Suite 238, Bayside, NY 11361",
+      "phone": "213-333-9238"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 422, Albany, NY 12248",
+      "phone": "518-455-5425"
+     }
+    ],
+    "phone": "213-333-9238",
+    "chief": null,
+    "photo": "photos/assembly-26.jpg",
+    "photo_hash": "1c9e8ce676ae02e0",
+    "photo_source": "https://nyassembly.gov/mem/Edward-C-Braunstein"
+   },
+   "27": {
+    "name": "Sam Berger",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Sam-Berger",
+    "email": "bergers@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "159-06 71st Avenue, Flushing, NY 11365",
+      "phone": "718-969-1508"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 818, Albany, NY 12248",
+      "phone": "518-455-4404"
+     }
+    ],
+    "phone": "718-969-1508",
+    "chief": null,
+    "photo": "photos/assembly-27.jpg",
+    "photo_hash": "d4ace0323cce43c7",
+    "photo_source": "https://nyassembly.gov/mem/Sam-Berger"
+   },
+   "28": {
+    "name": "Andrew Hevesi",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Andrew-Hevesi",
+    "email": "HevesiA@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "70-50 Austin Street, Suite 114, Forest Hills, NY 11375",
+      "phone": "718-263-5595"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 626, Albany, NY 12248",
+      "phone": "518-455-4926"
+     }
+    ],
+    "phone": "718-263-5595",
+    "chief": null,
+    "photo": "photos/assembly-28.jpg",
+    "photo_hash": "d00fadacb7caeeff",
+    "photo_source": "https://nyassembly.gov/mem/Andrew-Hevesi"
+   },
+   "29": {
+    "name": "Alicia Hyndman",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Alicia-Hyndman",
+    "email": "hyndmana@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "232-06A Merrick Blvd., Springfield Gardens, NY 11413",
+      "phone": "718-723-5412"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 717, Albany, NY 12248",
+      "phone": "518-455-4451"
+     }
+    ],
+    "phone": "718-723-5412",
+    "chief": null,
+    "photo": "photos/assembly-29.jpg",
+    "photo_hash": "b8a4b4b6a2104b42",
+    "photo_source": "https://nyassembly.gov/mem/Alicia-Hyndman"
+   },
+   "30": {
+    "name": "Steven Raga",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Steven-Raga",
+    "email": "ragas@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "60-14 Queens Blvd, Cellar, Woodside, NY 11377",
+      "phone": "718-651-3185"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 744, Albany, NY 12248",
+      "phone": "518-455-4755"
+     }
+    ],
+    "phone": "718-651-3185",
+    "chief": null,
+    "photo": "photos/assembly-30.jpg",
+    "photo_hash": "110980789570d209",
+    "photo_source": "https://nyassembly.gov/mem/Steven-Raga"
+   },
+   "31": {
+    "name": "Khaleel M. Anderson",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Khaleel-M-Anderson",
+    "email": "andersonk@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "19-31 Mott Avenue, Suite 301, Far Rockaway, NY 11691",
+      "phone": "718-327-1845"
+     },
+     {
+      "label": "District Office",
+      "address": "131-15 Rockaway Boulevard, 1st Floor, South Ozone Park, NY 11420",
+      "phone": "718-322-4958"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 742, Albany, NY 12248",
+      "phone": "518-455-5668"
+     }
+    ],
+    "phone": "718-327-1845",
+    "chief": null,
+    "photo": "photos/assembly-31.jpg",
+    "photo_hash": "0ca400b44cb15f5b",
+    "photo_source": "https://nyassembly.gov/mem/Khaleel-M-Anderson"
+   },
+   "32": {
+    "name": "Vivian E. Cook",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Vivian-E-Cook",
+    "email": "CookV@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "142-15 Rockaway Blvd, Jamaica, NY 11436",
+      "phone": "718-322-3975"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 939, Albany, NY 12248",
+      "phone": "518-455-4203"
+     }
+    ],
+    "phone": "718-322-3975",
+    "chief": null,
+    "photo": "photos/assembly-32.jpg",
+    "photo_hash": "62a845a2b35f1015",
+    "photo_source": "https://nyassembly.gov/mem/Vivian-E-Cook"
+   },
+   "33": {
+    "name": "Clyde Vanel",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Clyde-Vanel",
+    "email": "vanelc@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "97-01 Springfield Boulevard, Queens Village, NY 11429",
+      "phone": "718-479-2333"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 424, Albany, NY 12248",
+      "phone": "518-455-4711"
+     }
+    ],
+    "phone": "718-479-2333",
+    "chief": null,
+    "photo": "photos/assembly-33.jpg",
+    "photo_hash": "1c4eab198d586686",
+    "photo_source": "https://nyassembly.gov/mem/Clyde-Vanel"
+   },
+   "34": {
+    "name": "Jessica González-Rojas",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Jessica-Gonzalez-Rojas",
+    "email": "gonzalezrojasj@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "75-35 31st Ave., Suite 206B (2nd Floor), East Elmhurst, NY 11370",
+      "phone": "718-457-0384"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 654, Albany, NY 12248",
+      "phone": "518-455-4545"
+     }
+    ],
+    "phone": "718-457-0384",
+    "chief": null,
+    "photo": "photos/assembly-34.jpg",
+    "photo_hash": "bd10b0b2fdd27dd8",
+    "photo_source": "https://nyassembly.gov/mem/Jessica-Gonzalez-Rojas"
+   },
+   "35": {
+    "name": "Larinda C. Hooks",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Larinda-C-Hooks",
+    "email": "hooksl@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "104-20 Northern Boulevard, Store Front and Basement, Corona, NY 11368",
+      "phone": "718-457-3615"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 633, Albany, NY 12248",
+      "phone": "518-455-4561"
+     }
+    ],
+    "phone": "718-457-3615",
+    "chief": null,
+    "photo": "photos/assembly-35.jpg",
+    "photo_hash": "8a81a2ec2b861c1d",
+    "photo_source": "https://nyassembly.gov/mem/Larinda-C-Hooks"
+   },
+   "36": {
+    "name": "Diana C. Moreno",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Diana-C-Moreno",
+    "email": "morenod@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "24-08 32nd Street, Suite 1002A, Astoria, NY 11102",
+      "phone": "718-545-3889"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 827, Albany, NY 12248",
+      "phone": "518-455-5014"
+     }
+    ],
+    "phone": "718-545-3889",
+    "chief": null,
+    "photo": "photos/assembly-36.jpg",
+    "photo_hash": "06556cd2e404973c",
+    "photo_source": "https://nyassembly.gov/mem/Diana-C-Moreno"
+   },
+   "37": {
+    "name": "Claire Valdez",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Claire-Valdez",
+    "email": "valdezc@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "45-10 Skillman Avenue, First Floor, Sunnyside, NY 11104",
+      "phone": "718-784-3194"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 427, Albany, NY 12248",
+      "phone": "518-455-4851"
+     }
+    ],
+    "phone": "718-784-3194",
+    "chief": null,
+    "photo": "photos/assembly-37.jpg",
+    "photo_hash": "1421f25242015474",
+    "photo_source": "https://nyassembly.gov/mem/Claire-Valdez"
+   },
+   "38": {
+    "name": "Jenifer Rajkumar",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Jenifer-Rajkumar",
+    "email": "rajkumarj@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "83-91 Woodhaven Boulevard, Woodhaven, NY 11421",
+      "phone": "718-805-0950"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 637, Albany, NY 12248",
+      "phone": "518-455-4621"
+     }
+    ],
+    "phone": "718-805-0950",
+    "chief": null,
+    "photo": "photos/assembly-38.jpg",
+    "photo_hash": "3f6feafa47f07faa",
+    "photo_source": "https://nyassembly.gov/mem/Jenifer-Rajkumar"
+   },
+   "39": {
+    "name": "Catalina Cruz",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Catalina-Cruz",
+    "email": "cruzc@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "41-40 Junction Blvd, Corona, NY 11368",
+      "phone": "718-458-5367"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 652, Albany, NY 12248",
+      "phone": "518-455-4567"
+     }
+    ],
+    "phone": "718-458-5367",
+    "chief": null,
+    "photo": "photos/assembly-39.jpg",
+    "photo_hash": "9a7ef4a9581ffb0d",
+    "photo_source": "https://nyassembly.gov/mem/Catalina-Cruz"
+   },
+   "40": {
+    "name": "Ron Kim",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Ron-Kim",
+    "email": "KimR@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "136-20 38th Ave., Suite 10A, Flushing, NY 11354",
+      "phone": "718-939-0195"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 712, Albany, NY 12248",
+      "phone": "518-455-5411"
+     }
+    ],
+    "phone": "718-939-0195",
+    "chief": null,
+    "photo": "photos/assembly-40.jpg",
+    "photo_hash": "bdd4cb3efdcf8cca",
+    "photo_source": "https://nyassembly.gov/mem/Ron-Kim"
+   },
+   "41": {
+    "name": "Kalman Yeger",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Kalman-Yeger",
+    "email": "AskKalman@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "3520 Nostrand Avenue, Brooklyn, NY 11229",
+      "phone": "718-648-4700"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 324, Albany, NY 12248",
+      "phone": "518-455-5462"
+     }
+    ],
+    "phone": "718-648-4700",
+    "chief": null,
+    "photo": "photos/assembly-41.jpg",
+    "photo_hash": "090547d05170c893",
+    "photo_source": "https://nyassembly.gov/mem/Kalman-Yeger"
+   },
+   "42": {
+    "name": "Rodneyse Bichotte Hermelyn",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Rodneyse-Bichotte-Hermelyn",
+    "email": "bichotter@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "1312 Flatbush Avenue, Brooklyn, NY 11210",
+      "phone": "718-940-0428"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 727, Albany, NY 12248",
+      "phone": "518-455-5385"
+     }
+    ],
+    "phone": "718-940-0428",
+    "chief": null,
+    "photo": "photos/assembly-42.jpg",
+    "photo_hash": "1592ea3d15575591",
+    "photo_source": "https://nyassembly.gov/mem/Rodneyse-Bichotte-Hermelyn"
+   },
+   "43": {
+    "name": "Brian Cunningham",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Brian-Cunningham",
+    "email": "cunninghamba@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "249 Empire Blvd, Brooklyn, NY 11225",
+      "phone": "718-771-3105"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 555, Albany, NY 12248",
+      "phone": "518-455-5262"
+     }
+    ],
+    "phone": "718-771-3105",
+    "chief": null,
+    "photo": "photos/assembly-43.jpg",
+    "photo_hash": "c4f8e777af9babf1",
+    "photo_source": "https://nyassembly.gov/mem/Brian-Cunningham"
+   },
+   "44": {
+    "name": "Robert C. Carroll",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Robert-C-Carroll",
+    "email": "CarrollR@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "416 Seventh Avenue, Brooklyn, NY 11215",
+      "phone": "718-788-7221"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 557, Albany, NY 12248",
+      "phone": "518-455-5377"
+     }
+    ],
+    "phone": "718-788-7221",
+    "chief": null,
+    "photo": "photos/assembly-44.jpg",
+    "photo_hash": "0644ed20a8981a6b",
+    "photo_source": "https://nyassembly.gov/mem/Robert-C-Carroll"
+   },
+   "45": {
+    "name": "Michael Novakhov",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Michael-Novakhov",
+    "email": "novakhovm@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "1800 Sheepshead Bay Road, Brooklyn, NY 11235",
+      "phone": "718-743-4078"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 527, Albany, NY 12248",
+      "phone": "518-455-5403"
+     }
+    ],
+    "phone": "718-743-4078",
+    "chief": null,
+    "photo": "photos/assembly-45.jpg",
+    "photo_hash": "2e7439da70807957",
+    "photo_source": "https://nyassembly.gov/mem/Michael-Novakhov"
+   },
+   "46": {
+    "name": "Alec Brook-Krasny",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Alec-Brook-Krasny",
+    "email": "brook-krasnya@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "2002 Mermaid Ave., Brooklyn, NY 11224",
+      "phone": "718-266-0267"
+     },
+     {
+      "label": "District Office",
+      "address": "310 93rd Street, Brooklyn, NY 11209",
+      "phone": "347-560-6302"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 529, Albany, NY 12248",
+      "phone": "518-455-5434"
+     }
+    ],
+    "phone": "718-266-0267",
+    "chief": null,
+    "photo": "photos/assembly-46.jpg",
+    "photo_hash": "427b5b59bc19c0c7",
+    "photo_source": "https://nyassembly.gov/mem/Alec-Brook-Krasny"
+   },
+   "47": {
+    "name": "William Colton",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/William-Colton",
+    "email": "ColtonW@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "155 Kings Highway, Brooklyn, NY 11223",
+      "phone": "718-236-1598"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 733, Albany, NY 12248",
+      "phone": "518-455-5828"
+     }
+    ],
+    "phone": "718-236-1598",
+    "chief": null,
+    "photo": "photos/assembly-47.jpg",
+    "photo_hash": "06b40656dfe05abd",
+    "photo_source": "https://nyassembly.gov/mem/William-Colton"
+   },
+   "48": {
+    "name": "Simcha Eichenstein",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Simcha-Eichenstein",
+    "email": "EichensteinS@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "1310 48th St., Unit 204, Brooklyn, NY 11219",
+      "phone": "718-853-9616"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 519, Albany, NY 12248",
+      "phone": "518-455-5721"
+     }
+    ],
+    "phone": "718-853-9616",
+    "chief": null,
+    "photo": "photos/assembly-48.jpg",
+    "photo_hash": "e9e438d449009642",
+    "photo_source": "https://nyassembly.gov/mem/Simcha-Eichenstein"
+   },
+   "49": {
+    "name": "Lester Chang",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Lester-Chang",
+    "email": "changl@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "6904 Fort Hamilton Pkwy., Brooklyn, NY 11228",
+      "phone": "718-236-1764"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 523, Albany, NY 12248",
+      "phone": "518-455-3060"
+     }
+    ],
+    "phone": "718-236-1764",
+    "chief": null,
+    "photo": "photos/assembly-49.jpg",
+    "photo_hash": "35fe075e27f47a85",
+    "photo_source": "https://nyassembly.gov/mem/Lester-Chang"
+   },
+   "50": {
+    "name": "Emily Gallagher",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Emily-Gallagher",
+    "email": "gallaghere@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "61 Greenpoint Ave., #213, Brooklyn, NY 11222",
+      "phone": "718-383-7474"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 441, Albany, NY 12248",
+      "phone": "518-455-4477"
+     }
+    ],
+    "phone": "718-383-7474",
+    "chief": null,
+    "photo": "photos/assembly-50.jpg",
+    "photo_hash": "48572b42fffaa902",
+    "photo_source": "https://nyassembly.gov/mem/Emily-Gallagher"
+   },
+   "51": {
+    "name": "Marcela Mitaynes",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Marcela-Mitaynes",
+    "email": "mitaynesm@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "4907 4th Avenue, Suite, 1A, Brooklyn, NY 11220",
+      "phone": "718-492-6334"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 741, Albany, NY 12248",
+      "phone": "518-455-3821"
+     }
+    ],
+    "phone": "718-492-6334",
+    "chief": null,
+    "photo": "photos/assembly-51.jpg",
+    "photo_hash": "fe752f9a5aaa6acc",
+    "photo_source": "https://nyassembly.gov/mem/Marcela-Mitaynes"
+   },
+   "52": {
+    "name": "Jo Anne Simon",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Jo-Anne-Simon",
+    "email": "simonj@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "341 Smith Street, Brooklyn, NY 11231",
+      "phone": "718-246-4889"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 826, Albany, NY 12248",
+      "phone": "518-455-5426"
+     }
+    ],
+    "phone": "718-246-4889",
+    "chief": null,
+    "photo": "photos/assembly-52.jpg",
+    "photo_hash": "6e707c537b08a818",
+    "photo_source": "https://nyassembly.gov/mem/Jo-Anne-Simon"
+   },
+   "53": {
+    "name": "Maritza Davila",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Maritza-Davila",
+    "email": "DavilaM@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "673 Hart Street, Unit C2, Brooklyn, NY 11221",
+      "phone": "718-443-1205"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 844, Albany, NY 12248",
+      "phone": "518-455-5537"
+     }
+    ],
+    "phone": "718-443-1205",
+    "chief": null,
+    "photo": "photos/assembly-53.jpg",
+    "photo_hash": "4c91897212db4113",
+    "photo_source": "https://nyassembly.gov/mem/Maritza-Davila"
+   },
+   "54": {
+    "name": "Erik M. Dilan",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Erik-M-Dilan",
+    "email": "DilanE@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "366 Cornelia St, Brooklyn, NY 11237",
+      "phone": "718-386-4576"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 526, Albany, NY 12248",
+      "phone": "518-455-5821"
+     }
+    ],
+    "phone": "718-386-4576",
+    "chief": null,
+    "photo": "photos/assembly-54.jpg",
+    "photo_hash": "b2fd8edf7d68d1a6",
+    "photo_source": "https://nyassembly.gov/mem/Erik-M-Dilan"
+   },
+   "55": {
+    "name": "Latrice M. Walker",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Latrice-M-Walker",
+    "email": "WalkerL@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "400 Rockaway Avenue, 2nd floor, Brooklyn, NY 11212",
+      "phone": "718-342-1256"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 713, Albany, NY 12248",
+      "phone": "518-455-4466"
+     }
+    ],
+    "phone": "718-342-1256",
+    "chief": null,
+    "photo": "photos/assembly-55.jpg",
+    "photo_hash": "e7af4f8cdd27ea59",
+    "photo_source": "https://nyassembly.gov/mem/Latrice-M-Walker"
+   },
+   "56": {
+    "name": "Stefani Zinerman",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Stefani-Zinerman",
+    "email": "zinermans@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "1368 Fulton Street, 3rd Fl., NW, Brooklyn, NY 11216",
+      "phone": "718-399-7630"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 553, Albany, NY 12248",
+      "phone": "518-455-5474"
+     }
+    ],
+    "phone": "718-399-7630",
+    "chief": null,
+    "photo": "photos/assembly-56.jpg",
+    "photo_hash": "a7492dc0a271d66e",
+    "photo_source": "https://nyassembly.gov/mem/Stefani-Zinerman"
+   },
+   "57": {
+    "name": "Phara Souffrant Forrest",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Phara-Souffrant-Forrest",
+    "email": "souffrantforrestp@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "55 Hanson Place, Brooklyn, NY 11217",
+      "phone": "718-596-0100"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 731, Albany, NY 12248",
+      "phone": "518-455-5325"
+     }
+    ],
+    "phone": "718-596-0100",
+    "chief": null,
+    "photo": "photos/assembly-57.jpg",
+    "photo_hash": "675349f4cca02088",
+    "photo_source": "https://nyassembly.gov/mem/Phara-Souffrant-Forrest"
+   },
+   "58": {
+    "name": "Monique Chandler-Waterman",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Monique-Chandler-Waterman",
+    "email": "chandlerwatermanm@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "903 Utica Avenue, Brooklyn, NY 11203",
+      "phone": "718-385-3336"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 656, Albany, NY 12248",
+      "phone": "518-455-4166"
+     }
+    ],
+    "phone": "718-385-3336",
+    "chief": null,
+    "photo": "photos/assembly-58.jpg",
+    "photo_hash": "712f6010969831fb",
+    "photo_source": "https://nyassembly.gov/mem/Monique-Chandler-Waterman"
+   },
+   "59": {
+    "name": "Jaime R. Williams",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Jaime-R-Williams",
+    "email": "williamsja@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "5318 Avenue N, 1st Floor Store, Brooklyn, NY 11234",
+      "phone": "718-252-2124"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 641, Albany, NY 12248",
+      "phone": "518-455-5211"
+     }
+    ],
+    "phone": "718-252-2124",
+    "chief": null,
+    "photo": "photos/assembly-59.jpg",
+    "photo_hash": "fb1c433a82ef5f37",
+    "photo_source": "https://nyassembly.gov/mem/Jaime-R-Williams"
+   },
+   "60": {
+    "name": "Nikki Lucas",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Nikki-Lucas",
+    "email": "lucasn@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "425 New Lots Ave., 1st Floor, Brooklyn, NY 11207",
+      "phone": "718-257-5824"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 702, Albany, NY 12248",
+      "phone": "518-455-5912"
+     }
+    ],
+    "phone": "718-257-5824",
+    "chief": null,
+    "photo": "photos/assembly-60.jpg",
+    "photo_hash": "f8a2e5d9f63d3ed2",
+    "photo_source": "https://nyassembly.gov/mem/Nikki-Lucas"
+   },
+   "61": {
+    "name": "Charles D. Fall",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Charles-D-Fall",
+    "email": "fallc@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "853 Forest Avenue, Staten Island, NY 10310",
+      "phone": "718-442-9932"
+     },
+     {
+      "label": "District Office",
+      "address": "250 Broadway, 22nd Floor Suite 2203, New York, NY 10007",
+      "phone": "718-442-9932"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 729, Albany, NY 12248",
+      "phone": "518-455-4677"
+     }
+    ],
+    "phone": "718-442-9932",
+    "chief": null,
+    "photo": "photos/assembly-61.jpg",
+    "photo_hash": "33ad3a57288e0cb3",
+    "photo_source": "https://nyassembly.gov/mem/Charles-D-Fall"
+   },
+   "62": {
+    "name": "Michael Reilly",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Michael-Reilly",
+    "email": "reillym@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "7001 Amboy Road, Suite 202 E, Staten Island, NY 10307",
+      "phone": "718-967-5194"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 437, Albany, NY 12248",
+      "phone": "518-455-4495"
+     }
+    ],
+    "phone": "718-967-5194",
+    "chief": null,
+    "photo": "photos/assembly-62.jpg",
+    "photo_hash": "d195b89aaa52fd78",
+    "photo_source": "https://nyassembly.gov/mem/Michael-Reilly"
+   },
+   "63": {
+    "name": "Sam Pirozzolo",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Sam-Pirozzolo",
+    "email": "pirozzolos@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "2090 Victory Blvd., Staten Island, NY 10314",
+      "phone": "718-370-1384"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 531, Albany, NY 12248",
+      "phone": "518-455-5481"
+     }
+    ],
+    "phone": "718-370-1384",
+    "chief": null,
+    "photo": "photos/assembly-63.jpg",
+    "photo_hash": "77970dcb6370d530",
+    "photo_source": "https://nyassembly.gov/mem/Sam-Pirozzolo"
+   },
+   "64": {
+    "name": "Michael Tannousis",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Michael-Tannousis",
+    "email": "tannousism@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "7716 3rd Ave., Brooklyn, NY 11209",
+      "phone": "718-439-8090"
+     },
+     {
+      "label": "District Office",
+      "address": "11 Maplewood Place, Staten Island, NY 10306",
+      "phone": "718-987-0197"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 543, Albany, NY 12248",
+      "phone": "518-455-5716"
+     }
+    ],
+    "phone": "718-439-8090",
+    "chief": null,
+    "photo": "photos/assembly-64.jpg",
+    "photo_hash": "4344f7b9f6a2653a",
+    "photo_source": "https://nyassembly.gov/mem/Michael-Tannousis"
+   },
+   "65": {
+    "name": "Grace Lee",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Grace-Lee",
+    "email": "leeg@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "250 Broadway, Suite 2232, New York, NY 10007",
+      "phone": "212-312-1420"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 429, Albany, NY 12248",
+      "phone": "518-455-3640"
+     }
+    ],
+    "phone": "212-312-1420",
+    "chief": null,
+    "photo": "photos/assembly-65.jpg",
+    "photo_hash": "cf1ff74f67b53a7d",
+    "photo_source": "https://nyassembly.gov/mem/Grace-Lee"
+   },
+   "66": {
+    "name": "Deborah J. Glick",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Deborah-J-Glick",
+    "email": "GlickD@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "853 Broadway, Suite 2007, New York, NY 10003",
+      "phone": "212-674-5153"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 621, Albany, NY 12248",
+      "phone": "518-455-4841"
+     }
+    ],
+    "phone": "212-674-5153",
+    "chief": null,
+    "photo": "photos/assembly-66.jpg",
+    "photo_hash": "ba057893f37a350a",
+    "photo_source": "https://nyassembly.gov/mem/Deborah-J-Glick"
+   },
+   "67": {
+    "name": "Linda B. Rosenthal",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Linda-B-Rosenthal",
+    "email": "RosentL@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "230 West 72nd Street, Suite 2F, New York, NY 10023",
+      "phone": "212-873-6368"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 943, Albany, NY 12248",
+      "phone": "518-455-5802"
+     }
+    ],
+    "phone": "212-873-6368",
+    "chief": null,
+    "photo": "photos/assembly-67.jpg",
+    "photo_hash": "775c6197dee6767e",
+    "photo_source": "https://nyassembly.gov/mem/Linda-B-Rosenthal"
+   },
+   "68": {
+    "name": "Edward Gibbs",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Edward-Gibbs",
+    "email": "gibbse@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "55 East 115th St, Ground Level, New York, NY 10029",
+      "phone": "212-828-3953"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 734, Albany, NY 12248",
+      "phone": "518-455-4781"
+     }
+    ],
+    "phone": "212-828-3953",
+    "chief": null,
+    "photo": "photos/assembly-68.jpg",
+    "photo_hash": "d3b356c63c304809",
+    "photo_source": "https://nyassembly.gov/mem/Edward-Gibbs"
+   },
+   "69": {
+    "name": "Micah C. Lasher",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Micah-C-Lasher",
+    "email": "lasherm@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "245 West 104th Street, New York, NY 10025",
+      "phone": "212-866-3970"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 534, Albany, NY 12248",
+      "phone": "518-455-5603"
+     }
+    ],
+    "phone": "212-866-3970",
+    "chief": null,
+    "photo": "photos/assembly-69.jpg",
+    "photo_hash": "3eda85f395224509",
+    "photo_source": "https://nyassembly.gov/mem/Micah-C-Lasher"
+   },
+   "70": {
+    "name": "Jordan J.G. Wright",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Jordan-J.G-Wright",
+    "email": "ad70@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "163 West 125th Street, Suite 911, New York, NY 10027",
+      "phone": "212-866-5809"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 532, Albany, NY 12248",
+      "phone": "518-455-4793"
+     }
+    ],
+    "phone": "212-866-5809",
+    "chief": null,
+    "photo": "photos/assembly-70.jpg",
+    "photo_hash": "f787181f8e523681",
+    "photo_source": "https://nyassembly.gov/mem/Jordan-J.G-Wright"
+   },
+   "71": {
+    "name": "Al Taylor",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Al-Taylor",
+    "email": "taylora@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "2541-55 Adam Clayton, Powell Jr. Blvd., New York, NY 10039",
+      "phone": "212-234-1430"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 602, Albany, NY 12248",
+      "phone": "518-455-5491"
+     }
+    ],
+    "phone": "212-234-1430",
+    "chief": null,
+    "photo": "photos/assembly-71.jpg",
+    "photo_hash": "caafe482d445ef65",
+    "photo_source": "https://nyassembly.gov/mem/Al-Taylor"
+   },
+   "72": {
+    "name": "Manny De Los Santos",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Manny-De-Los-Santos",
+    "email": "delossm@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "210 Sherman Ave, Ste A&C, New York, NY 10034",
+      "phone": "212-544-2278"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 454, Albany, NY 12248",
+      "phone": "518-455-5807"
+     }
+    ],
+    "phone": "212-544-2278",
+    "chief": null,
+    "photo": "photos/assembly-72.jpg",
+    "photo_hash": "296e41e63a303c76",
+    "photo_source": "https://nyassembly.gov/mem/Manny-De-Los-Santos"
+   },
+   "73": {
+    "name": "Alex Bores",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Alex-Bores",
+    "email": "boresa@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "353 Lexington Avenue, Suite 704, New York, NY 10016",
+      "phone": "212-605-0937"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 431, Albany , NY 12248",
+      "phone": "518-455-4794"
+     }
+    ],
+    "phone": "212-605-0937",
+    "chief": null,
+    "photo": "photos/assembly-73.jpg",
+    "photo_hash": "207d8a7ddc4a46c3",
+    "photo_source": "https://nyassembly.gov/mem/Alex-Bores"
+   },
+   "74": {
+    "name": "Keith Powers",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Keith-Powers",
+    "email": "powersk@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "107 & 109 Avenue B, New York, NY 10009",
+      "phone": "212-979-9696"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 432, Albany, NY 12248",
+      "phone": "518-455-5506"
+     }
+    ],
+    "phone": "212-979-9696",
+    "chief": null,
+    "photo": "photos/assembly-74.jpg",
+    "photo_hash": "9f5a5dc555ec5206",
+    "photo_source": "https://nyassembly.gov/mem/Keith-Powers"
+   },
+   "75": {
+    "name": "Tony Simone",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Tony-Simone",
+    "email": "simonet@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "214 West 29th Street, Suite 1401, New York, NY 10001",
+      "phone": "212-807-7900"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 326, Albany, NY 12248",
+      "phone": "518-455-4941"
+     }
+    ],
+    "phone": "212-807-7900",
+    "chief": null,
+    "photo": "photos/assembly-75.jpg",
+    "photo_hash": "3ac2b78d90701c1d",
+    "photo_source": "https://nyassembly.gov/mem/Tony-Simone"
+   },
+   "76": {
+    "name": "Rebecca A. Seawright",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Rebecca-A-Seawright",
+    "email": "SeawrightR@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "1485 York Avenue, New York, NY 10075",
+      "phone": "212-288-4607"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 824, Albany, NY 12248",
+      "phone": "518-455-5676"
+     }
+    ],
+    "phone": "212-288-4607",
+    "chief": null,
+    "photo": "photos/assembly-76.jpg",
+    "photo_hash": "0633902fcb6c0ab1",
+    "photo_source": "https://nyassembly.gov/mem/Rebecca-A-Seawright"
+   },
+   "77": {
+    "name": "Landon C. Dais",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Landon-C-Dais",
+    "email": "daisl@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "910 Grand Concourse, Suite 1JK, Bronx, NY 10451",
+      "phone": "718-538-2000"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 834, Albany, NY 12248",
+      "phone": "518-455-5671"
+     }
+    ],
+    "phone": "718-538-2000",
+    "chief": null,
+    "photo": "photos/assembly-77.jpg",
+    "photo_hash": "82eb698b035074b6",
+    "photo_source": "https://nyassembly.gov/mem/Landon-C-Dais"
+   },
+   "78": {
+    "name": "George Alvarez",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/George-Alvarez",
+    "email": "alvarezg@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "2633 Webster Avenue, 1st Floor, Bronx, NY 10458",
+      "phone": "718-933-2204"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 456, Albany, NY 12248",
+      "phone": "518-455-5414"
+     }
+    ],
+    "phone": "718-933-2204",
+    "chief": null,
+    "photo": "photos/assembly-78.jpg",
+    "photo_hash": "f511cd76a6ee6ca9",
+    "photo_source": "https://nyassembly.gov/mem/George-Alvarez"
+   },
+   "79": {
+    "name": "Chantel Jackson",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Chantel-Jackson",
+    "email": "Jacksonc@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "780 Concourse Village West, Ground Fl. Professional, Bronx, NY 10451",
+      "phone": "718-538-3829"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 547, Albany, NY 12248",
+      "phone": "518-455-5272"
+     }
+    ],
+    "phone": "718-538-3829",
+    "chief": null,
+    "photo": "photos/assembly-79.jpg",
+    "photo_hash": "87beb1ce9f76ae18",
+    "photo_source": "https://nyassembly.gov/mem/Chantel-Jackson"
+   },
+   "80": {
+    "name": "John Zaccaro, Jr.",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/John-Zaccaro-Jr",
+    "email": "zaccaroj@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "2018 Williamsbridge Road, Bronx, NY 10461",
+      "phone": "718-409-0109"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 530, Albany, NY 12248",
+      "phone": "518-455-5844"
+     }
+    ],
+    "phone": "718-409-0109",
+    "chief": null,
+    "photo": "photos/assembly-80.jpg",
+    "photo_hash": "00bc18d7edbd071c",
+    "photo_source": "https://nyassembly.gov/mem/John-Zaccaro-Jr"
+   },
+   "81": {
+    "name": "Jeffrey Dinowitz",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Jeffrey-Dinowitz",
+    "email": "DinowitzJ@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "3107 Kingsbridge Avenue, Bronx, NY 10463",
+      "phone": "718-796-5345"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 632, Albany, NY 12248",
+      "phone": "518-455-5965"
+     }
+    ],
+    "phone": "718-796-5345",
+    "chief": null,
+    "photo": "photos/assembly-81.jpg",
+    "photo_hash": "cf3058792fb5da1d",
+    "photo_source": "https://nyassembly.gov/mem/Jeffrey-Dinowitz"
+   },
+   "82": {
+    "name": "Michael Benedetto",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Michael-Benedetto",
+    "email": "benedettom@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "3602 E. Tremont Ave., Suite 201, Bronx, NY 10465",
+      "phone": "718-892-2235"
+     },
+     {
+      "label": "District Office",
+      "address": "177 Dreiser Loop, Rm. 12, Bronx, NY 10475",
+      "phone": "718-320-2220"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 836, Albany, NY 12248",
+      "phone": "518-455-5296"
+     }
+    ],
+    "phone": "718-892-2235",
+    "chief": null,
+    "photo": "photos/assembly-82.jpg",
+    "photo_hash": "0e79e81238d983a9",
+    "photo_source": "https://nyassembly.gov/mem/Michael-Benedetto"
+   },
+   "83": {
+    "name": "Carl E. Heastie",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Carl-E-Heastie",
+    "email": "Speaker@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "1446 East Gun Hill Road, Bronx, NY 10469",
+      "phone": "718-654-6539"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 932, Albany, NY 12248",
+      "phone": "518-455-3791"
+     }
+    ],
+    "phone": "718-654-6539",
+    "chief": null,
+    "photo": "photos/assembly-83.jpg",
+    "photo_hash": "6f809680d009abd0",
+    "photo_source": "https://nyassembly.gov/mem/Carl-E-Heastie"
+   },
+   "84": {
+    "name": "Amanda Septimo",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Amanda-Septimo",
+    "email": "septimoa@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "505 Brook Ave., Bronx, NY 10455",
+      "phone": "718-292-2901"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 536, Albany, NY 12248",
+      "phone": "518-455-5402"
+     }
+    ],
+    "phone": "718-292-2901",
+    "chief": null,
+    "photo": "photos/assembly-84.jpg",
+    "photo_hash": "882e7046ee2dd096",
+    "photo_source": "https://nyassembly.gov/mem/Amanda-Septimo"
+   },
+   "85": {
+    "name": "Emérita Torres",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Emerita-Torres",
+    "email": "torrese@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "1231 Lafayette Ave, Suite L-620, Bronx, NY 10474",
+      "phone": "718-893-0202"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 833, Albany, NY 12248",
+      "phone": "518-455-5514"
+     }
+    ],
+    "phone": "718-893-0202",
+    "chief": null,
+    "photo": "photos/assembly-85.jpg",
+    "photo_hash": "3508efbcea228bbb",
+    "photo_source": "https://nyassembly.gov/mem/Emerita-Torres"
+   },
+   "86": {
+    "name": "Yudelka Tapia",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Yudelka-Tapia",
+    "email": "tapiay@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "2175C Jerome Ave, Bronx, NY 10453",
+      "phone": "718-933-6909"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 551, Albany, NY 12248",
+      "phone": "518-455-5511"
+     }
+    ],
+    "phone": "718-933-6909",
+    "chief": null,
+    "photo": "photos/assembly-86.jpg",
+    "photo_hash": "98c70312c492fdc2",
+    "photo_source": "https://nyassembly.gov/mem/Yudelka-Tapia"
+   },
+   "87": {
+    "name": "Karines Reyes",
+    "title": "Assembly Member",
+    "url": "https://nyassembly.gov/mem/Karines-Reyes",
+    "email": "reyesk@nyassembly.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "1973 Westchester Avenue, Bronx, NY 10462",
+      "phone": "718-931-2620"
+     },
+     {
+      "label": "Albany Office",
+      "address": "LOB 327, Albany, NY 12248",
+      "phone": "518-455-5102"
+     }
+    ],
+    "phone": "718-931-2620",
+    "chief": null,
+    "photo": "photos/assembly-87.jpg",
+    "photo_hash": "ef2caf0438e57fc6",
+    "photo_source": "https://nyassembly.gov/mem/Karines-Reyes"
+   }
+  },
+  "congress": {
+   "3": {
+    "name": "Thomas R. Suozzi",
+    "title": "U.S. Representative",
+    "url": "https://suozzi.house.gov",
+    "email": null,
+    "contact_form": "https://suozzi.house.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "242-09 Northern Boulevard, Douglaston, NY 11363",
+      "phone": "718-631-0400"
+     },
+     {
+      "label": "District Office",
+      "address": "51 Glen Street, Second Floor, Glen Cove, NY 11542",
+      "phone": "516-861-1070"
+     },
+     {
+      "label": "Washington Office",
+      "address": "203 Cannon House Office Building Washington DC 20515-3203",
+      "phone": "202-225-3335"
+     }
+    ],
+    "phone": "718-631-0400",
+    "term_end": "2027-01-03",
+    "chief": null,
+    "photo": "photos/congress-3.jpg",
+    "photo_hash": "fb90077fe29a57d0",
+    "photo_source": "https://suozzi.house.gov"
+   },
+   "5": {
+    "name": "Gregory W. Meeks",
+    "title": "U.S. Representative",
+    "url": "https://meeks.house.gov",
+    "email": null,
+    "contact_form": "https://meeks.house.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "67-12 Rockaway Beach Blvd., Arverne, NY 11692",
+      "phone": "347-230-4032"
+     },
+     {
+      "label": "District Office",
+      "address": "153-01 Jamaica Ave., 2nd floor, Jamaica, NY 11432",
+      "phone": "718-725-6000"
+     },
+     {
+      "label": "Washington Office",
+      "address": "2310 Rayburn House Office Building Washington DC 20515-3205",
+      "phone": "202-225-3461"
+     }
+    ],
+    "phone": "347-230-4032",
+    "term_end": "2027-01-03",
+    "chief": null,
+    "photo": "photos/congress-5.jpg",
+    "photo_hash": "dbfcd07fc0ee5502",
+    "photo_source": "https://meeks.house.gov"
+   },
+   "6": {
+    "name": "Grace Meng",
+    "title": "U.S. Representative",
+    "url": "https://meng.house.gov",
+    "email": null,
+    "contact_form": "https://meng.house.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "40-13 159th St., Suite A, Flushing, NY 11358",
+      "phone": "718-358-6364"
+     },
+     {
+      "label": "District Office",
+      "address": "118-35 Queens Blvd, Suite 900, Forest Hills, NY 11375",
+      "phone": null
+     },
+     {
+      "label": "Washington Office",
+      "address": "2468 Rayburn House Office Building Washington DC 20515-3206",
+      "phone": "202-225-2601"
+     }
+    ],
+    "phone": "718-358-6364",
+    "term_end": "2027-01-03",
+    "chief": null,
+    "photo": "photos/congress-6.jpg",
+    "photo_hash": "c60fc2ec70271c97",
+    "photo_source": "https://meng.house.gov"
+   },
+   "7": {
+    "name": "Nydia M. Velázquez",
+    "title": "U.S. Representative",
+    "url": "https://velazquez.house.gov",
+    "email": null,
+    "contact_form": "https://velazquez.house.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "266 Broadway, Suite 201, Brooklyn, NY 11211",
+      "phone": "718-599-3658"
+     },
+     {
+      "label": "District Office",
+      "address": "39-16 47th Avenue, Sunnyside, NY 11104",
+      "phone": "718-340-6244"
+     },
+     {
+      "label": "Washington Office",
+      "address": "2302 Rayburn House Office Building Washington DC 20515-3207",
+      "phone": "202-225-2361"
+     }
+    ],
+    "phone": "718-599-3658",
+    "term_end": "2027-01-03",
+    "chief": null,
+    "photo": "photos/congress-7.jpg",
+    "photo_hash": "c2538715c2d1f2a7",
+    "photo_source": "https://velazquez.house.gov"
+   },
+   "8": {
+    "name": "Hakeem S. Jeffries",
+    "title": "U.S. Representative",
+    "url": "https://jeffries.house.gov",
+    "email": null,
+    "contact_form": "https://jeffries.house.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "445 Neptune Ave, 1st Floor, Community Room 2C, Brooklyn, NY 11224",
+      "phone": "718-373-0033"
+     },
+     {
+      "label": "District Office",
+      "address": "55 Hanson Pl., Suite 603, Brooklyn, NY 11217",
+      "phone": "718-237-2211"
+     },
+     {
+      "label": "Washington Office",
+      "address": "2267 Rayburn House Office Building Washington DC 20515-3208",
+      "phone": "202-225-5936"
+     }
+    ],
+    "phone": "718-373-0033",
+    "term_end": "2027-01-03",
+    "chief": null,
+    "photo": "photos/congress-8.jpg",
+    "photo_hash": "0ec22f85fb19fa01",
+    "photo_source": "https://jeffries.house.gov"
+   },
+   "9": {
+    "name": "Yvette D. Clarke",
+    "title": "U.S. Representative",
+    "url": "https://clarke.house.gov",
+    "email": null,
+    "contact_form": "https://clarke.house.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "222 Lenox Rd., Suites 1 & 2, Brooklyn, NY 11226",
+      "phone": "718-287-1142"
+     },
+     {
+      "label": "Washington Office",
+      "address": "2058 Rayburn House Office Building Washington DC 20515-3209",
+      "phone": "202-225-6231"
+     }
+    ],
+    "phone": "718-287-1142",
+    "term_end": "2027-01-03",
+    "chief": null,
+    "photo": "photos/congress-9.jpg",
+    "photo_hash": "c30df52793e8743c",
+    "photo_source": "https://clarke.house.gov"
+   },
+   "10": {
+    "name": "Daniel S. Goldman",
+    "title": "U.S. Representative",
+    "url": "https://goldman.house.gov",
+    "email": null,
+    "contact_form": "https://goldman.house.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "290 Broadway, Suite 291, New York, NY 10007",
+      "phone": "212-822-7878"
+     },
+     {
+      "label": "District Office",
+      "address": "254 36 Street, B-329, Brooklyn, NY 11232",
+      "phone": "718-312-7575"
+     },
+     {
+      "label": "Washington Office",
+      "address": "245 Cannon House Office Building Washington DC 20515-3210",
+      "phone": "202-225-7944"
+     }
+    ],
+    "phone": "212-822-7878",
+    "term_end": "2027-01-03",
+    "chief": null,
+    "photo": "photos/congress-10.jpg",
+    "photo_hash": "f03222ec365bed31",
+    "photo_source": "https://goldman.house.gov"
+   },
+   "11": {
+    "name": "Nicole Malliotakis",
+    "title": "U.S. Representative",
+    "url": "https://malliotakis.house.gov",
+    "email": null,
+    "contact_form": "https://malliotakis.house.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "1698 Victory Blvd, Suite 2L, Staten Island, NY 10314",
+      "phone": "718-568-2870"
+     },
+     {
+      "label": "District Office",
+      "address": "7716 Third Avenue, Brooklyn, NY 11209",
+      "phone": "718-306-1620"
+     },
+     {
+      "label": "Washington Office",
+      "address": "1124 Longworth House Office Building Washington DC 20515-3211",
+      "phone": "202-225-3371"
+     }
+    ],
+    "phone": "718-568-2870",
+    "term_end": "2027-01-03",
+    "chief": null,
+    "photo": "photos/congress-11.jpg",
+    "photo_hash": "3b9ec760c02beb25",
+    "photo_source": "https://malliotakis.house.gov"
+   },
+   "12": {
+    "name": "Jerrold Nadler",
+    "title": "U.S. Representative",
+    "url": "https://nadler.house.gov",
+    "email": null,
+    "contact_form": "https://nadler.house.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "201 Varick St., Suite 669, New York, NY 10014",
+      "phone": "212-367-7350"
+     },
+     {
+      "label": "Washington Office",
+      "address": "2132 Rayburn House Office Building Washington DC 20515-3212",
+      "phone": "202-225-5635"
+     }
+    ],
+    "phone": "212-367-7350",
+    "term_end": "2027-01-03",
+    "chief": null,
+    "photo": "photos/congress-12.jpg",
+    "photo_hash": "6c5405f1deab6765",
+    "photo_source": "https://nadler.house.gov"
+   },
+   "13": {
+    "name": "Adriano Espaillat",
+    "title": "U.S. Representative",
+    "url": "https://espaillat.house.gov",
+    "email": null,
+    "contact_form": "https://espaillat.house.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "163 West 125th Street, #508, New York, NY 10027",
+      "phone": "212-663-3900"
+     },
+     {
+      "label": "District Office",
+      "address": "720 West 181st Street, Suite 2, New York, NY 10033",
+      "phone": "212-497-5959"
+     },
+     {
+      "label": "District Office",
+      "address": "3107 Kingsbridge Avenue, Bronx, NY 10463",
+      "phone": "646-740-3632"
+     },
+     {
+      "label": "Washington Office",
+      "address": "2332 Rayburn House Office Building Washington DC 20515-3213",
+      "phone": "202-225-4365"
+     }
+    ],
+    "phone": "212-663-3900",
+    "term_end": "2027-01-03",
+    "chief": null,
+    "photo": "photos/congress-13.jpg",
+    "photo_hash": "a61d88753a7f95c5",
+    "photo_source": "https://espaillat.house.gov"
+   },
+   "14": {
+    "name": "Alexandria Ocasio-Cortez",
+    "title": "U.S. Representative",
+    "url": "https://ocasio-cortez.house.gov",
+    "email": null,
+    "contact_form": "https://ocasio-cortez.house.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "1231 Lafayette Ave, Suite L-610, Bronx, NY 10474",
+      "phone": null
+     },
+     {
+      "label": "District Office",
+      "address": "30-83 31st Street, Queens, NY 11102",
+      "phone": null
+     },
+     {
+      "label": "Washington Office",
+      "address": "250 Cannon House Office Building Washington DC 20515-3214",
+      "phone": "202-225-3965"
+     }
+    ],
+    "phone": "202-225-3965",
+    "term_end": "2027-01-03",
+    "chief": null,
+    "photo": "photos/congress-14.jpg",
+    "photo_hash": "b698ec2ed44300b0",
+    "photo_source": "https://ocasio-cortez.house.gov"
+   },
+   "15": {
+    "name": "Ritchie Torres",
+    "title": "U.S. Representative",
+    "url": "https://ritchietorres.house.gov",
+    "email": null,
+    "contact_form": "https://ritchietorres.house.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "540 E Fordham Rd., Suite 2A, Bronx, NY 10458",
+      "phone": "718-503-9610"
+     },
+     {
+      "label": "Washington Office",
+      "address": "1414 Longworth House Office Building Washington DC 20515-3215",
+      "phone": "202-225-4361"
+     }
+    ],
+    "phone": "718-503-9610",
+    "term_end": "2027-01-03",
+    "chief": null,
+    "photo": "photos/congress-15.jpg",
+    "photo_hash": "a8ef8e09adbf4646",
+    "photo_source": "https://ritchietorres.house.gov"
+   },
+   "16": {
+    "name": "George Latimer",
+    "title": "U.S. Representative",
+    "url": "https://latimer.house.gov",
+    "email": null,
+    "contact_form": "https://latimer.house.gov",
+    "offices": [
+     {
+      "label": "District Office",
+      "address": "222 Mamaroneck Ave, Suite 312, White Plains, NY 10605",
+      "phone": "914-323-5550"
+     },
+     {
+      "label": "District Office",
+      "address": "177 Dreiser Loop, Room 3, Bronx, NY 10475",
+      "phone": "718-530-7888"
+     },
+     {
+      "label": "Washington Office",
+      "address": "1507 Longworth House Office Building Washington DC 20515-3216",
+      "phone": "202-225-2464"
+     }
+    ],
+    "phone": "914-323-5550",
+    "term_end": "2027-01-03",
+    "chief": null,
+    "photo": "photos/congress-16.jpg",
+    "photo_hash": "a4b589f1e27488d5",
+    "photo_source": "https://latimer.house.gov"
+   }
+  },
+  "community": {
+   "101": {
+    "name": "Zach Bohmer",
+    "title": "District Manager",
+    "board": "Manhattan Community Board 1",
+    "chair": "Tammy Meltzer",
+    "neighborhoods": "Tribeca, Seaport/Civic Center, Financial District, Battery Park City",
+    "phone": "212-602-6300",
+    "email": "man01@cb.nyc.gov",
+    "url": "http://www1.nyc.gov/site/manhattancb1/index.page",
+    "meeting": "Fourth Tuesday, 6:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "1 Centre Street New York, NY",
+      "phone": "212-602-6300"
+     }
+    ]
+   },
+   "102": {
+    "name": "Mark Diller",
+    "title": "District Manager",
+    "board": "Manhattan Community Board 2",
+    "chair": "Valerie De La Rosa",
+    "neighborhoods": "Greenwich Village, West Village, NoHo, SoHo, Lower East Side, Chinatown, Little Italy",
+    "phone": "212-979-2272",
+    "email": "madiller@cb.nyc.gov",
+    "url": "https://cbmanhattan.cityofnewyork.us/cb2/",
+    "meeting": "Fourth Tuesday, 6:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "3 Washington Square Village, #1A, New York, NY",
+      "phone": "212-979-2272"
+     }
+    ]
+   },
+   "103": {
+    "name": "Susan Stetzer",
+    "title": "District Manager",
+    "board": "Manhattan Community Board 3",
+    "chair": "Andrea Gordillo",
+    "neighborhoods": "Tompkins Square, East Village, Lower East Side, Chinatown, Two Bridges",
+    "phone": "212-533-5300",
+    "email": "mn03@cb.nyc.gov",
+    "url": "http://www.nyc.gov/manhattancb3",
+    "meeting": "Fourth Tuesday, 6:30pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "59 East 4th Street, New York, NY",
+      "phone": "212-533-5300"
+     }
+    ]
+   },
+   "104": {
+    "name": "Jesse Bodine",
+    "title": "District Manager",
+    "board": "Manhattan Community Board 4",
+    "chair": "Jessica Chait",
+    "neighborhoods": "Clinton, Chelsea",
+    "phone": "212-736-4536",
+    "email": "jbodine@cb.nyc.gov",
+    "url": "https://cbmanhattan.cityofnewyork.us/cb4/",
+    "meeting": "First Wednesday, 6:30pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "424 West 33rd Street New York, NY",
+      "phone": "212-736-4536"
+     }
+    ]
+   },
+   "105": {
+    "name": "Marisa Mack",
+    "title": "District Manager",
+    "board": "Manhattan Community Board 5",
+    "chair": "Bradley Sherburme",
+    "neighborhoods": "Midtown",
+    "phone": "212-465-0907",
+    "email": "office@cb5.org",
+    "url": "http://www.cb5.org/",
+    "meeting": "Second Thursday, 6:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "450 7th Avenue, New York, NY",
+      "phone": "212-465-0907"
+     }
+    ]
+   },
+   "106": {
+    "name": "JesÃºs PÃ©rez",
+    "title": "District Manager",
+    "board": "Manhattan Community Board 6",
+    "chair": "Sandra McKee",
+    "neighborhoods": "Stuyvesant Town, Tudor City, Turtle Bay, Peter Cooper Village, Murray Hill, Gramercy Park, Kips Bay, Sutton Place",
+    "phone": "212-319-3750",
+    "email": "info@cbsix.org",
+    "url": "http://cbsix.org/",
+    "meeting": "Second Wednesday, 7:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "211 East 43rd Street, New York, NY",
+      "phone": "212-319-3750"
+     }
+    ]
+   },
+   "107": {
+    "name": "Maxwell Vandervliet",
+    "title": "District Manager",
+    "board": "Manhattan Community Board 7",
+    "chair": "Alex Morgan Bell",
+    "neighborhoods": "Manhattan Valley, Upper West Side, and Lincoln Square",
+    "phone": "212-362-4008",
+    "email": "MN07@cb.nyc.gov",
+    "url": "http://www.nyc.gov/mcb7",
+    "meeting": "First Tuesday, 6:30pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "250 W. 87th Street, New York, NY",
+      "phone": "212-362-4008"
+     }
+    ]
+   },
+   "108": {
+    "name": "Ian Mcknight",
+    "title": "District Manager",
+    "board": "Manhattan Community Board 8",
+    "chair": "Valerie S. Mason",
+    "neighborhoods": "Upper East Side, LenoxHill, Yorkville, and Roosevelt Island",
+    "phone": "212-758-4340",
+    "email": "info@cb8m.com",
+    "url": "http://www.cb8m.com",
+    "meeting": "Third Wednesday, 6:30PM",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "505 Park Avenue New York, NY 10022",
+      "phone": "212-758-4340"
+     }
+    ]
+   },
+   "109": {
+    "name": "Eutha Prince",
+    "title": "District Manager",
+    "board": "Manhattan Community Board 9",
+    "chair": "Victor Edwards",
+    "neighborhoods": "Hamilton Heights, Manhattanville, Morningside Heights, and West Harlem",
+    "phone": "212-864-6200",
+    "email": "eprince@cb.nyc.gov",
+    "url": "https://www.cb9m.org",
+    "meeting": "Third Thursday, 6:30PM",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "16-18 Old Broadway New York, NY 10027",
+      "phone": "212-864-6200"
+     }
+    ]
+   },
+   "110": {
+    "name": "Vacant",
+    "title": "District Manager",
+    "board": "Manhattan Community Board 10",
+    "chair": "Marquis Harrison",
+    "neighborhoods": "Central Harlem",
+    "phone": "212-749-3105",
+    "email": "mn10@cb.nyc.gov",
+    "url": "https://cbmanhattan.cityofnewyork.us/cb10/",
+    "meeting": "First Wednesday, 6:00PM",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "215 West 125th Street",
+      "phone": "212-749-3105"
+     }
+    ]
+   },
+   "111": {
+    "name": "Angel D. Mescain",
+    "title": "District Manager",
+    "board": "Manhattan Community Board 11",
+    "chair": "Xavier A. Santiago",
+    "neighborhoods": "East Harlem",
+    "phone": "212-831-8929",
+    "email": "mn11@cb.nyc.gov",
+    "url": "http://www.cb11m.org",
+    "meeting": "Third Tuesday, 6:30PM",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "1664 Park Avenue New York, NY 10035",
+      "phone": "212-831-8929"
+     }
+    ]
+   },
+   "112": {
+    "name": "Ebenezer Smith",
+    "title": "District Manager",
+    "board": "Manhattan Community Board 12",
+    "chair": "Eleazar Bueno",
+    "neighborhoods": "Washington Heights",
+    "phone": "212-568-8500",
+    "email": "ebsmith@cb.nyc.gov",
+    "url": "https://cbmanhattan.cityofnewyork.us/cb12/",
+    "meeting": "Fourth Tuesday, 6:30PM",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "530 West 166th Street New York, NY 10032",
+      "phone": "212-568-8500"
+     }
+    ]
+   },
+   "201": {
+    "name": "Anthony R. Jordan",
+    "title": "District Manager",
+    "board": "Bronx Community Board 1",
+    "chair": "Paola M. Martinez",
+    "neighborhoods": "Mott Haven, Port Morris, and Melrose",
+    "phone": "718-585-7117",
+    "email": "BX01@cb.nyc.gov",
+    "url": "https://www1.nyc.gov/site/bronxcb1/index.page",
+    "meeting": "Last Thursday, 6:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "3024 3rd Ave. Bronx, NY 10455",
+      "phone": "718-585-7117"
+     }
+    ]
+   },
+   "202": {
+    "name": "Rafael Acevedo",
+    "title": "District Manager",
+    "board": "Bronx Community Board 2",
+    "chair": "Roberto Crespo",
+    "neighborhoods": "Hunts Point, Longwood, and Morrisania",
+    "phone": "718-328-9125",
+    "email": "brxcb2@optonline.net",
+    "url": null,
+    "meeting": "Last Wednesday, 6:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "1029 E 163rd St. Bronx, NY 10459",
+      "phone": "718-328-9125"
+     }
+    ]
+   },
+   "203": {
+    "name": "Etta F. Ritter",
+    "title": "District Manager",
+    "board": "Bronx Community Board 3",
+    "chair": "Joetta Brown",
+    "neighborhoods": "Crotona Park, Claremont Village, Concourse Village, Woodstock, and Morrisania",
+    "phone": "718-378-8054",
+    "email": "eritter@cb.nyc.gov",
+    "url": "https://www1.nyc.gov/site/bronxcb3/index.page",
+    "meeting": "Second Tuesday, 6:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "1426 Boston Rd Bronx, NY 10456",
+      "phone": "718-378-8054"
+     }
+    ]
+   },
+   "204": {
+    "name": "Leonardo Coello",
+    "title": "District Manager",
+    "board": "Bronx Community Board 4",
+    "chair": "Beverly Bond",
+    "neighborhoods": "HighBridge, Concourse, Mt. Eden, and Concourse Village",
+    "phone": "718-299-0800",
+    "email": "bx04@cb.nyc.gov",
+    "url": "https://www1.nyc.gov/site/bronxcb4/index.page",
+    "meeting": "Fourth Tuesday, 6:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "1650 Selwyn Ave. Suite #11A Bronx, NY 10457",
+      "phone": "718-299-0800"
+     }
+    ]
+   },
+   "205": {
+    "name": "Ken Brown",
+    "title": "District Manager",
+    "board": "Bronx Community Board 5",
+    "chair": "Angel Caballero",
+    "neighborhoods": "Fordham, University Heights, Morris Heights, Bathgate, and Mount Hope",
+    "phone": "718-364-2030",
+    "email": "bx05@cb.nyc.gov",
+    "url": "http://www.nyc.gov/html/bxcb5/html/home/home.shtml",
+    "meeting": "Fourth Wednesday, 6:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "2155 University Avenue,BCC Campus Gould Hall - Room 200",
+      "phone": "718-364-2030"
+     }
+    ]
+   },
+   "206": {
+    "name": "Rafael Moure-Punnett",
+    "title": "District Manager",
+    "board": "Bronx Community Board 6",
+    "chair": "Evonne Capers",
+    "neighborhoods": "Belmont, Bathgate, West Farms, and E Tremont",
+    "phone": "718-579-6990",
+    "email": "bronxcb6@bronxcb6.org",
+    "url": "https://cbbronx.cityofnewyork.us/cb6/",
+    "meeting": "Second Wednesday, 6:30pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "1932 Arthur Avenue, Rm. 403-A Bronx, NY 10457",
+      "phone": "718-579-6990"
+     }
+    ]
+   },
+   "207": {
+    "name": "Karla Cabrera Carrera",
+    "title": "District Manager",
+    "board": "Bronx Community Board 7",
+    "chair": "Leurys Acosta",
+    "neighborhoods": "Bedford Park, Fordham, Jerome Park, Kingsbridge Heights, Mosholu Parkway, Norwood, University Heights",
+    "phone": "718-933-5650",
+    "email": "kcabreracarrera@cb.nyc.gov",
+    "url": "https://www1.nyc.gov/site/bronxcb7/index.page",
+    "meeting": "4th Tuesday of the month, 7:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "229A E. 204th St. Bronx, NY 10458",
+      "phone": "718-933-5650"
+     }
+    ]
+   },
+   "208": {
+    "name": "Farrah Kule Rubin",
+    "title": "District Manager",
+    "board": "Bronx Community Board 8",
+    "chair": "Julie Reyes",
+    "neighborhoods": "Fieldston, Kingsbridge, Kingsbridge Heights, Marble Hill, Riverdale, Spuyten Duyvil, and Van Cortlandt Village",
+    "phone": "718-884-3959",
+    "email": "bx08@cb.nyc.gov",
+    "url": "https://www1.nyc.gov/site/bronxcb8/index.page",
+    "meeting": "Second Tuesday, 7:30pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "5676 Riverdale Ave, Suite 100 Bronx, NY 10471",
+      "phone": "718-884-3959"
+     }
+    ]
+   },
+   "209": {
+    "name": "William Rivera",
+    "title": "District Manager",
+    "board": "Bronx Community Board 9",
+    "chair": "Mohammed Mujumder",
+    "neighborhoods": "Parkchester, Westchester Square, Unionport, Soundview, Castle Hill, Bruckner, Harding Park, and Clason Point",
+    "phone": "718-823-3034",
+    "email": "bxbrd09@optonline.net",
+    "url": "http://www.nyc.gov/html/bxcb9/html/home/home.shtml",
+    "meeting": "Third Thursday, 7:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "1967 Turnbull Ave, Rm 7 Bronx, NY 10473",
+      "phone": "718-823-3034"
+     }
+    ]
+   },
+   "210": {
+    "name": "Matthew Cruz",
+    "title": "District Manager",
+    "board": "Bronx Community Board 10",
+    "chair": "Joseph Russo",
+    "neighborhoods": "Co-op City, City Island, Spencer Estates, Throgs Neck, Country Club, Zerega, Westchester Square, Pelham Bay Park, Eastchester Bay, Schuylerville, Edgewater, Locust Point, and Silver Beach",
+    "phone": "718-892-1161",
+    "email": "bx10@cb.nyc.gov",
+    "url": "https://www1.nyc.gov/site/bronxcb10/index.page",
+    "meeting": "Third Thursday, 7:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "3165 E Tremont Ave Bronx, NY 10461",
+      "phone": "718-892-1161"
+     }
+    ]
+   },
+   "211": {
+    "name": "Jeremy Warneke",
+    "title": "District Manager",
+    "board": "Bronx Community Board 11",
+    "chair": "Cynthia Rodriguez",
+    "neighborhoods": "Morris Park, Pelham Parkway, Pelham Gardens, Allerton, Bronxdale, Laconia and Van Nest",
+    "phone": "718-892-6262",
+    "email": null,
+    "url": "https://www1.nyc.gov/site/bronxcb11/index.page",
+    "meeting": "Fourth Thursday, 7:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "1741 Colden Ave Bronx, NY 10462",
+      "phone": "718-892-6262"
+     }
+    ]
+   },
+   "212": {
+    "name": "George Torres",
+    "title": "District Manager",
+    "board": "Bronx Community Board 12",
+    "chair": "Beatriz Coronel",
+    "neighborhoods": "Edenwald, Wakefield, Williamsbridge, Woodlawn, Norwood, Fish Bay, Eastchester, Olinville, and Baychester",
+    "phone": "718-944-3300",
+    "email": "gtorres@cb.nyc.gov",
+    "url": "https://www1.nyc.gov/site/bronxcb12/index.page",
+    "meeting": "Fourth Thursday, 7:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "4101 White Plains Rd Bronx, NY 10466",
+      "phone": "718-944-3300"
+     }
+    ]
+   },
+   "301": {
+    "name": "Johana Pulgarin",
+    "title": "District Manager",
+    "board": "Brooklyn Community Board 1",
+    "chair": "Dealice Fuller",
+    "neighborhoods": "Flushing Avenue, Williamsburg, Greenpoint, Northside, and Southside",
+    "phone": "718-389-0009",
+    "email": "bk01@cb.nyc.gov",
+    "url": "https://www1.nyc.gov/site/brooklyncb1/index.page",
+    "meeting": "Second Tuesday, 6:30pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "435 Graham Avenue, Brooklyn, NY 11211",
+      "phone": "718-389-0009"
+     }
+    ]
+   },
+   "302": {
+    "name": "Taya Mueller",
+    "title": "District Manager",
+    "board": "Brooklyn Community Board 2",
+    "chair": "Lenny H. Singletary III",
+    "neighborhoods": "Brooklyn Heights, Fulton Mall, Boerum Hill, Fort Greene, Brooklyn Navy Yard, Fulton Ferry, and Clinton Hill",
+    "phone": "718-596-5410",
+    "email": "bk02@cb.nyc.gov",
+    "url": "https://www1.nyc.gov/site/brooklyncb2/index.page",
+    "meeting": "Second Wednesday, 6:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "350 Jay Street Brooklyn, NY 11201",
+      "phone": "718-596-5410"
+     }
+    ]
+   },
+   "303": {
+    "name": "Nadeen Gayle",
+    "title": "District Manager",
+    "board": "Brooklyn Community Board 3",
+    "chair": "Anthony Buissereth",
+    "neighborhoods": "Bedford-Stuyvesant, Stuyvesant Heights, and Ocean Hill",
+    "phone": "718-622-6601",
+    "email": "bk03@cb.nyc.gov",
+    "url": "https://www1.nyc.gov/site/brooklyncb3/index.page",
+    "meeting": "First Monday, 7:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "1360 Fulton Street, Brooklyn NY11216",
+      "phone": "718-622-6601"
+     }
+    ]
+   },
+   "304": {
+    "name": "Celestina Leon",
+    "title": "District Manager",
+    "board": "Brooklyn Community Board 4",
+    "chair": "Robert Camacho",
+    "neighborhoods": "Bushwick",
+    "phone": "718-628-8400",
+    "email": "bk04@cb.nyc.gov",
+    "url": "https://www1.nyc.gov/site/brooklyncb4/index.page",
+    "meeting": "Third Wednesday, 6:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "1420 Bushwick Avenue Brooklyn, NY 11207-1422",
+      "phone": "718-628-8400"
+     }
+    ]
+   },
+   "305": {
+    "name": "Melinda Perkins",
+    "title": "District Manager",
+    "board": "Brooklyn Community Board 5",
+    "chair": "Alice Lowman",
+    "neighborhoods": "East New York, Cypress Hills, Highland Park, New Lots, City Line, Starrett City, and Ridgewood",
+    "phone": "718-819-5487",
+    "email": "mperkins@cb.nyc.gov",
+    "url": "https://www.brooklyncb5.org/",
+    "meeting": "Fourth Wednesday, 6:30pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "127 Pennsylvania Avenue, 2nd Floor Brooklyn, New York 11207",
+      "phone": "718-819-5487"
+     }
+    ]
+   },
+   "306": {
+    "name": "Mike Racioppo",
+    "title": "District Manager",
+    "board": "Brooklyn Community Board 6",
+    "chair": "Eric McClure",
+    "neighborhoods": "Red Hook, Carroll Gardens, Park Slope, Gowanus, and Cobble Hill",
+    "phone": "718-643-3027",
+    "email": "info@brooklyncb6.org",
+    "url": "http://www1.nyc.gov/site/brooklyncb6/index.page",
+    "meeting": "Second Wednesday, 6:30pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "250 Baltic Street, Brooklyn, NY 11201",
+      "phone": "718-643-3027"
+     }
+    ]
+   },
+   "307": {
+    "name": "Jeremy Laufer",
+    "title": "District Manager",
+    "board": "Brooklyn Community Board 7",
+    "chair": "Julio PeÃ±a III",
+    "neighborhoods": "Sunset Park and Windsor Terrace",
+    "phone": "718-854-0003",
+    "email": "bk07@cb.nyc.gov",
+    "url": "http://www1.nyc.gov/site/brooklyncb7/index.page",
+    "meeting": "Third Wednesday, 6:30pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "4201 4th Ave, Brooklyn, NY 11232",
+      "phone": "718-854-0003"
+     }
+    ]
+   },
+   "308": {
+    "name": "Michelle George",
+    "title": "District Manager",
+    "board": "Brooklyn Community Board 8",
+    "chair": "Irsa Weatherspoon",
+    "neighborhoods": "Crown Heights, Prospect Heights, and Weeksville",
+    "phone": "718-467-5574",
+    "email": "brooklyncb8@gmail.com",
+    "url": "https://www.brooklyncb8.org/",
+    "meeting": "Second Thursday, 7:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "1291 St. Marks Avenue, Brooklyn, NY 11213",
+      "phone": "718-467-5574"
+     }
+    ]
+   },
+   "309": {
+    "name": "Dante Arnwine",
+    "title": "District Manager",
+    "board": "Brooklyn Community Board 9",
+    "chair": "Fred P. Baptiste",
+    "neighborhoods": "Crown Heights, Prospect Lefferts Gardens, and Wingate",
+    "phone": "718-778-9279",
+    "email": "bk09@cb.nyc.gov",
+    "url": "https://cbbrooklyn.cityofnewyork.us/cb9/",
+    "meeting": "Fourth Tuesday, 7:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "890 Nostrand Avenue, Brooklyn, NY 11225",
+      "phone": "718-778-9279"
+     }
+    ]
+   },
+   "310": {
+    "name": "Josephine Beckmann",
+    "title": "District Manager",
+    "board": "Brooklyn Community Board 10",
+    "chair": "Sandy Vallas",
+    "neighborhoods": "Bay Ridge, Dyker Heights, and Fort Hamilton",
+    "phone": "718-745-6827",
+    "email": "bk10@cb.nyc.gov",
+    "url": "https://cbbrooklyn.cityofnewyork.us/cb10/",
+    "meeting": "Third Monday (fourth Monday in January and February), 7:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "8119 5th Ave, Brooklyn, NY 11209",
+      "phone": "718-745-6827"
+     }
+    ]
+   },
+   "311": {
+    "name": "Marnee Elias-Pavia",
+    "title": "District Manager",
+    "board": "Brooklyn Community Board 11",
+    "chair": "Laurie Windsor",
+    "neighborhoods": "Bath Beach, Gravesend, Mapleton, and Bensonhurst",
+    "phone": "718-266-8800",
+    "email": "info@brooklyncb11.org",
+    "url": "http://www.brooklyncb11.org/",
+    "meeting": "Second Thursday, 7:30pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "2214 Bath Ave, Brooklyn, NY 11214",
+      "phone": "718-266-8800"
+     }
+    ]
+   },
+   "312": {
+    "name": "Barry Spitzer",
+    "title": "District Manager",
+    "board": "Brooklyn Community Board 12",
+    "chair": "Yidel Perlstein",
+    "neighborhoods": "Boro Park, Kensington, Ocean Parkway, and Midwood",
+    "phone": "718-851-0800",
+    "email": "bk12@cb.nyc.gov",
+    "url": "http://www.brooklyncb12.org/",
+    "meeting": "Fourth Tuesday, 7:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "5910 13th Ave, Brooklyn, NY 11219",
+      "phone": "718-851-0800"
+     }
+    ]
+   },
+   "313": {
+    "name": "Eddie Mark",
+    "title": "District Manager",
+    "board": "Brooklyn Community Board 13",
+    "chair": "Jeffrey Sanoff",
+    "neighborhoods": "Coney Island, Brighton Beach, Bensonhurst, Gravesend, and Seagate",
+    "phone": "718-266-3001",
+    "email": "Edmark@cb.nyc.gov",
+    "url": "http://www1.nyc.gov/site/brooklyncb13/index.page",
+    "meeting": "Fourth Wednesday, 7:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "1201 Surf Ave, Brookyn, 3rd Floor NY 11224",
+      "phone": "718-266-3001"
+     }
+    ]
+   },
+   "314": {
+    "name": "Shawn Alyse Campbell",
+    "title": "District Manager",
+    "board": "Brooklyn Community Board 14",
+    "chair": "Karl-Henry Cesar",
+    "neighborhoods": "Flatbush, Midwood, Kensington, and Ocean Parkway",
+    "phone": "718-859-6357",
+    "email": "info@cb14brooklyn.com",
+    "url": "http://www.cb14brooklyn.com/",
+    "meeting": "Second Monday, 7:30pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "810 East 16th St, Brooklyn, NY 11230",
+      "phone": "718-859-6357"
+     }
+    ]
+   },
+   "315": {
+    "name": "Laura Singer",
+    "title": "District Manager",
+    "board": "Brooklyn Community Board 15",
+    "chair": "Theresa Scavo",
+    "neighborhoods": "Sheepshead Bay, Manhattan Beach, Kings Bay, Gerritsen Beach, Kings Highway, East Gravesend, Madison, Homecrest, and Plum Beach",
+    "phone": "718-332-3008",
+    "email": "bklcb15@verizon.net",
+    "url": "http://www1.nyc.gov/site/brooklyncb15/index.page",
+    "meeting": "Last Tuesday, 7:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "Kingsboro Community College, 2001 Oriental Boulevard, Room C124 Brooklyn, NY 11235",
+      "phone": "718-332-3008"
+     }
+    ]
+   },
+   "316": {
+    "name": "Sydone Thompson",
+    "title": "District Manager",
+    "board": "Brooklyn Community Board 16",
+    "chair": "Margaret Brewer",
+    "neighborhoods": "Brownsville and Ocean Hill",
+    "phone": "718-385-0323",
+    "email": "bk16@cb.nyc.gov",
+    "url": "https://www1.nyc.gov/site/brooklyncb16/index.page",
+    "meeting": "Fourth Tuesday, 7:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "444 Thomas Boyland Street, Rm. 103 Brooklyn, NY 11212",
+      "phone": "718-385-0323"
+     }
+    ]
+   },
+   "317": {
+    "name": "Sherif Fraser",
+    "title": "District Manager",
+    "board": "Brooklyn Community Board 17",
+    "chair": "Rodrick F. Daley",
+    "neighborhoods": "East Flatbush, Remsen Village, Farragut, Rugby, Erasmus and Ditmas Village",
+    "phone": "718-434-3461",
+    "email": "bk17@cb.nyc.gov",
+    "url": "https://cbbrooklyn.cityofnewyork.us/cb17/",
+    "meeting": "Third Wednesday, 7:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "4112 Farragut Road Brooklyn, New York 11210",
+      "phone": "718-434-3461"
+     }
+    ]
+   },
+   "318": {
+    "name": "Sue Ann Partnow",
+    "title": "District Manager",
+    "board": "Brooklyn Community Board 18",
+    "chair": "Naomi Hopkins",
+    "neighborhoods": "Canarsie, Bergen Beach, Mill Basin, Flatlands, Marine Park, Georgetown, and Mill Island",
+    "phone": "718-241-0422",
+    "email": "bk18@cb.nyc.gov",
+    "url": "https://www1.nyc.gov/site/brooklyncb18/index.page",
+    "meeting": "Third Wednesday, 8:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "1097 Bergen Ave, Brooklyn, NY 11234",
+      "phone": "718-241-0422"
+     }
+    ]
+   },
+   "401": {
+    "name": "Florence Koulouris",
+    "title": "District Manager",
+    "board": "Queens Community Board 1",
+    "chair": "Evie Hantzopoulos",
+    "neighborhoods": "Astoria, Old Astoria, Long Island City, Queensbridge, Ditmars, Ravenswood, Steinway, Garden Bay, and Woodside",
+    "phone": "718-626-1021",
+    "email": "qn01@cb.nyc.gov",
+    "url": "https://www1.nyc.gov/site/queenscb1/index.page",
+    "meeting": "Third Tuesday, 6:30 PM",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "45-02 Ditmars Blvd., Astoria",
+      "phone": "718-626-1021"
+     }
+    ]
+   },
+   "402": {
+    "name": "Debra Markell Kleinert",
+    "title": "District Manager",
+    "board": "Queens Community Board 2",
+    "chair": "Anatole Ashraf",
+    "neighborhoods": "Long Island City, Woodside, and Sunnyside",
+    "phone": "718-533-8773",
+    "email": "qn02@cb.nyc.gov",
+    "url": "https://www1.nyc.gov/site/queenscb2/index.page",
+    "meeting": "First Thursday, 6:30 PM",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "43-22 50th Ave., Woodside",
+      "phone": "718-533-8773"
+     }
+    ]
+   },
+   "403": {
+    "name": "Giovanna A. Reid",
+    "title": "District Manager",
+    "board": "Queens Community Board 3",
+    "chair": "Edmund Rosenbaum",
+    "neighborhoods": "Jackson Heights, East Elmhurst, North Corona, and La Guardia Airport",
+    "phone": "718-458-2707",
+    "email": "communityboard@queenscb3.cityofnewyork.us",
+    "url": "https://queenscb3.cityofnewyork.us/",
+    "meeting": "Third Thursday, 7:30 PM",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "82-11 37th Ave., Jackson Heights",
+      "phone": "718-458-2707"
+     }
+    ]
+   },
+   "404": {
+    "name": "Christian Cassagnol",
+    "title": "District Manager",
+    "board": "Queens Community Board 4",
+    "chair": "Marialena Giampino",
+    "neighborhoods": "Corona, Corona Heights, Elmhurst, and Newtown",
+    "phone": "718-760-3141",
+    "email": "qn04@cb.nyc.gov",
+    "url": "https://www1.nyc.gov/site/queenscb4/index.page",
+    "meeting": "Second Tuesday, 7:30 PM",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "46-11 104th Street., Elmhurst",
+      "phone": "718-760-3141"
+     }
+    ]
+   },
+   "405": {
+    "name": "Gary Giordano",
+    "title": "District Manager",
+    "board": "Queens Community Board 5",
+    "chair": "Vincent Arcuri, Jr.",
+    "neighborhoods": "Ridgewood, Glendale, Middle Village, Maspeth, and Liberty Park",
+    "phone": "718-366-1834",
+    "email": "qn05@cb.nyc.gov",
+    "url": "https://www1.nyc.gov/site/queenscb5/index.page",
+    "meeting": "Second Wednesday, 7:30 PM",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "61-23 Myrtle Ave., Middle Village",
+      "phone": "718-366-1834"
+     }
+    ]
+   },
+   "406": {
+    "name": "Christine Nolan",
+    "title": "District Manager",
+    "board": "Queens Community Board 6",
+    "chair": "Heather Beers-Dimitriadis",
+    "neighborhoods": "Forest Hills and Rego Park",
+    "phone": "718-263-9250",
+    "email": "qn06@cb.nyc.gov",
+    "url": "https://www1.nyc.gov/site/queenscb6/index.page",
+    "meeting": "Second Wednesday, 7:45 PM",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "104-01 Metropolitan Ave., Forest Hills/Rego Park",
+      "phone": "718-263-9250"
+     }
+    ]
+   },
+   "407": {
+    "name": "Marilyn McAndrews",
+    "title": "District Manager",
+    "board": "Queens Community Board 7",
+    "chair": "Chuck Apelian",
+    "neighborhoods": "Flushing, Bay Terrace, College Point, Whitestone, Malba, Beechhurst, Queensboro Hill, and Willets Point",
+    "phone": "718-359-2800",
+    "email": "qn07@cb.nyc.gov",
+    "url": "https://www1.nyc.gov/site/queenscb7/index.page",
+    "meeting": "Second Monday, 7:00 PM",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "30-50 Whitestone Expressway Flushing/Whitestone",
+      "phone": "718-359-2800"
+     }
+    ]
+   },
+   "408": {
+    "name": "Marie Adam-Ovide",
+    "title": "District Manager",
+    "board": "Queens Community Board 8",
+    "chair": "Martha Taylor",
+    "neighborhoods": "Fresh Meadows, Cunningham Heights, Hilltop Village, Pomonak Houses, Fresh Meadows, Jamaica Estates, Holliswood, Flushing South, Utopia, Kew Gardens Hills, and Briarwood",
+    "phone": "718-264-7895",
+    "email": "qn08@cb.nyc.gov",
+    "url": "https://www1.nyc.gov/site/queenscb8/index.page",
+    "meeting": "Second Wednesday, 7:30pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "197-15 Hillside Avenue, Hollis, NY 11423",
+      "phone": "718-264-7895"
+     }
+    ]
+   },
+   "409": {
+    "name": "James McClleland",
+    "title": "District Manager",
+    "board": "Queens Community Board 9",
+    "chair": "Sherry Algredo",
+    "neighborhoods": "Richmond Hill, Woodhaven, Ozone Park, and Kew Gardens",
+    "phone": "718-286-2686",
+    "email": "qn09@cb.nyc.gov",
+    "url": "https://www1.nyc.gov/site/queenscb9/index.page",
+    "meeting": "Second Tuesday, 7:45pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "Queens Borough Hall, 120-55 Queens Blvd, Kew Gardens, NY 11424",
+      "phone": "718-286-2686"
+     }
+    ]
+   },
+   "410": {
+    "name": "Karyn Petersen",
+    "title": "District Manager",
+    "board": "Queens Community Board 10",
+    "chair": "Betty Braton",
+    "neighborhoods": "Howard Beach, Ozone Park, South Ozone Park, Richmond Hill, Tudor Village, and Lindenwood",
+    "phone": "718-843-4488",
+    "email": "qn10@cb.nyc.gov",
+    "url": "https://www1.nyc.gov/site/queenscb10/index.page",
+    "meeting": "First Thursday, 7:45pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "115-01 Lefferts Blvd, South Ozone Park, NY 11420",
+      "phone": "718-843-4488"
+     }
+    ]
+   },
+   "411": {
+    "name": "Joseph Marziliano",
+    "title": "District Manager",
+    "board": "Queens Community Board 11",
+    "chair": "Paul DiBenedett",
+    "neighborhoods": "Bayside, Douglaston, Little Neck, Auburndale, East Flushing, Oakland Gardens, and Hollis Hills",
+    "phone": "718-225-1054",
+    "email": "cb11q@nyc.rr.com",
+    "url": "https://www1.nyc.gov/site/queenscb11/index.page",
+    "meeting": "First Monday, 7:30pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "46-21 Little Neck Parkway, Little Neck, NY 11362",
+      "phone": "718-225-1054"
+     }
+    ]
+   },
+   "412": {
+    "name": "Yvonne Reddick",
+    "title": "District Manager",
+    "board": "Queens Community Board 12",
+    "chair": "Rev. Carlene Thorbs",
+    "neighborhoods": "Jamaica, Hollis, St. Albans, Springfield Gardens, Baisley Park, Rochdale Village, and South Jamaica",
+    "phone": "718-658-3308",
+    "email": "qn12@cb.nyc.gov",
+    "url": "https://www1.nyc.gov/site/queenscb12/index.page",
+    "meeting": "Third Wednesday (December; Second Wednesday), 7:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "90-28 161st Street, Jamaica, NY 11432",
+      "phone": "718-658-3308"
+     }
+    ]
+   },
+   "413": {
+    "name": "Mark McMillan",
+    "title": "District Manager",
+    "board": "Queens Community Board 13",
+    "chair": "Bryan Block",
+    "neighborhoods": "Queens Village, Glen Oaks, New Hyde Park, Bellerose, Cambria Heights, Laurelton, Rosedale, Floral Park, and Brookville",
+    "phone": "718-464-9700",
+    "email": "mmcmillan@qcb13.org",
+    "url": "https://www1.nyc.gov/site/queenscb13/index.page",
+    "meeting": "Fourth Monday, 7:30pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "219-41 Jamaica Avenue, Queens Village, NY 11428",
+      "phone": "718-464-9700"
+     }
+    ]
+   },
+   "414": {
+    "name": "Felicia Johnson",
+    "title": "District Manager",
+    "board": "Queens Community Board 14",
+    "chair": "Dolores Orr",
+    "neighborhoods": "Breezy Point, Belle Harbor, Broad Channel, Neponsit, Arverne, Bayswater, Edgemere, Rockaway Park, Rockaway and Far Rockaway",
+    "phone": "718-471-7300",
+    "email": "qn14@cb.nyc.gov",
+    "url": "https://www1.nyc.gov/site/queenscb14/index.page",
+    "meeting": "Second Tuesday, 7:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "1931 Mott Avenue, Far Rockaway, NY 11691",
+      "phone": "718-471-7300"
+     }
+    ]
+   },
+   "501": {
+    "name": "Joan Cusack",
+    "title": "District Manager",
+    "board": "Staten Island Community Board 1",
+    "chair": "Nicholas Siclari",
+    "neighborhoods": "Arlington, Castleton Corners, Clifton, Concord, Elm Park, Fort Wadsworth, Graniteville, Grymes Hill, Livingston, Mariners Harbor, Meiers Corners, New Brighton, Port Ivory, Port Richmond, Randall Manor, Rosebank, St. George, Shore Acres, Silver Lake, Stapleton, Sunnyside, Tompkinsville, West Brighton, Westerleigh",
+    "phone": "718-981-6900",
+    "email": "jcusack@cb.nyc.gov",
+    "url": "http://www.nyc.gov/sicb1",
+    "meeting": "Second Tuesday, 8:00pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "1 Edgewater Plaza Staten Island, NY 10305",
+      "phone": "718-981-6900"
+     }
+    ]
+   },
+   "502": {
+    "name": "Debra Derrico",
+    "title": "District Manager",
+    "board": "Staten Island Community Board 2",
+    "chair": "Fred R. Guinta",
+    "neighborhoods": "Arrochar, Bloomfield, Bulls Heads, Chelsea, Dongan Hills, Egbertville, Emerson Hill, Grant City, Grasmere, High Rock, Lighthouse Hill, Midland Beach, New Dorp, New Springville, Oakwood, Ocean Breeze, Old Town, Richmondtown, South Beach, Todt Hill, and Travis",
+    "phone": "718-568-3581",
+    "email": "dderrico@cb.nyc.gov",
+    "url": "https://www1.nyc.gov/site/statenislandcb2/index.page",
+    "meeting": "Third Tuesday, 7:30pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "900 South Ave Staten Island, NY 10314",
+      "phone": "718-568-3581"
+     }
+    ]
+   },
+   "503": {
+    "name": "Charlene Wagner",
+    "title": "District Manager",
+    "board": "Staten Island Community Board 3",
+    "chair": "Frank Morano",
+    "neighborhoods": "Annadale, Arden Heights, Bay Terrace, Charleston, Eltingville, Great Kills, Greenridge, Huguenot, Pleasant Plains, Prince's Bay, Richmondtown, Richmond Valley, Rossville, Tottenville, and Woodrow",
+    "phone": "718-356-7900",
+    "email": "sicb3@cb.nyc.gov",
+    "url": "http://www.nyc.gov/sicb3",
+    "meeting": "Fourth Tuesday, 7:30pm",
+    "offices": [
+     {
+      "label": "Board Office",
+      "address": "1243 Woodrow Road Staten Island, N. Y. 10309",
+      "phone": "718-356-7900"
+     }
+    ]
+   }
+  }
+ },
+ "boroughs": {
+  "1": {
+   "name": "Manhattan",
+   "president": {
+    "name": "Brad Hoylman-Sigal",
+    "title": "Borough President",
+    "agency": "Borough President - Manhattan",
+    "url": "https://www.manhattanbp.nyc.gov/",
+    "phone": "212-669-8300",
+    "address": "1 Centre St., New York, NY 10007",
+    "key": "bp-1",
+    "chief": {
+     "name": "Chris Carroll; Elaine Cheung",
+     "phone": "212-669-8157",
+     "email": null
+    },
+    "photo": "photos/bp-1.jpg",
+    "photo_hash": "b917e2bba9bcaf16",
+    "photo_source": "https://www.manhattanbp.nyc.gov/about-mbpo/"
+   },
+   "attorney": {
+    "name": "Alvin Bragg Jr.",
+    "title": "District Attorney, New York County",
+    "agency": "District Attorney",
+    "url": "https://manhattanda.org/",
+    "phone": "212-335-9000",
+    "address": "1 Hogan Pl., New York, NY 10013",
+    "key": "da-1",
+    "chief": {
+     "name": "Jordan Stockdale",
+     "phone": "212-335-9668",
+     "email": null
+    },
+    "photo": "photos/da-1.jpg",
+    "photo_hash": "fa8a1c7c6ccd34fd",
+    "photo_source": "https://manhattanda.org/meet-alvin-bragg/"
+   }
+  },
+  "2": {
+   "name": "Bronx",
+   "president": {
+    "name": "Vanessa L. Gibson",
+    "title": "Borough President",
+    "agency": "Borough President - Bronx",
+    "url": "https://bronxboropres.nyc.gov/",
+    "phone": "718-590-3500",
+    "address": "851 Grand Concourse, Bronx, NY 10451",
+    "key": "bp-2",
+    "chief": {
+     "name": "Justin B. Cortes",
+     "phone": "718-590-3500",
+     "email": null
+    }
+   },
+   "attorney": {
+    "name": "Darcel D. Clark",
+    "title": "District Attorney, Bronx County",
+    "agency": "District Attorney",
+    "url": "https://www.bronxda.nyc.gov/",
+    "phone": "718-590-2000",
+    "address": "198 E. 161st St., Bronx, NY 10451",
+    "key": "da-2",
+    "chief": {
+     "name": "Odalys Alonso",
+     "phone": "718-590-2177",
+     "email": null
+    },
+    "photo": "photos/da-2.jpg",
+    "photo_hash": "a7c023e4acc86a0a",
+    "photo_source": "https://www.bronxda.nyc.gov/html/home/home.shtml"
+   }
+  },
+  "3": {
+   "name": "Brooklyn",
+   "president": {
+    "name": "Antonio Reynoso",
+    "title": "Borough President",
+    "agency": "Borough President - Brooklyn",
+    "url": "https://www.brooklynbp.nyc.gov/",
+    "phone": "718-802-3900",
+    "address": "209 Joralemon St., Brooklyn, NY 11201",
+    "key": "bp-3",
+    "chief": {
+     "name": "Laura Imperiale",
+     "phone": "718-802-3757",
+     "email": null
+    },
+    "photo": "photos/bp-3.jpg",
+    "photo_hash": "bc35bc6c901d1e5b",
+    "photo_source": "https://www.brooklynbp.nyc.gov/about-bkbpreynoso/"
+   },
+   "attorney": {
+    "name": "Eric Gonzalez",
+    "title": "District Attorney, Kings County",
+    "agency": "District Attorney",
+    "url": "https://www.brooklynda.org/",
+    "phone": "718-250-2000",
+    "address": "350 Jay St., Brooklyn, NY 11201",
+    "key": "da-3",
+    "chief": {
+     "name": "Nicole Chavis",
+     "phone": null,
+     "email": null
+    }
+   }
+  },
+  "4": {
+   "name": "Queens",
+   "president": {
+    "name": "Donovan Richards Jr.",
+    "title": "Borough President",
+    "agency": "Borough President - Queens",
+    "url": "https://www.queensbp.nyc.gov/",
+    "phone": "718-286-3000",
+    "address": "120-55 Queens Blvd., Kew Gardens, NY 11424",
+    "key": "bp-4",
+    "chief": {
+     "name": "Tariqua Mensah",
+     "phone": "718-286-3000",
+     "email": null
+    },
+    "photo": "photos/bp-4.jpg",
+    "photo_hash": "9b5726c043d93b99",
+    "photo_source": "https://www.queensbp.nyc.gov/about/"
+   },
+   "attorney": {
+    "name": "Melinda Katz",
+    "title": "District Attorney, Queens County",
+    "agency": "District Attorney",
+    "url": "https://queensda.org/",
+    "phone": "718-286-6000",
+    "address": "125-01 Queens Blvd., Kew Gardens, NY 11415",
+    "key": "da-4",
+    "chief": {
+     "name": "Wendy Erdly",
+     "phone": "718-286-6330",
+     "email": null
+    },
+    "photo": "photos/da-4.jpg",
+    "photo_hash": "d0e1faf694fd23e7",
+    "photo_source": "https://queensda.org/"
+   }
+  },
+  "5": {
+   "name": "Staten Island",
+   "president": {
+    "name": "Vito J. Fossella",
+    "title": "Borough President",
+    "agency": "Borough President - Staten Island",
+    "url": "https://www.statenislandusa.com/",
+    "phone": "718-816-2200",
+    "address": "Borough Hall, Staten Island, NY 10301",
+    "key": "bp-5",
+    "chief": null
+   },
+   "attorney": {
+    "name": "Michael E. McMahon",
+    "title": "District Attorney, Richmond County",
+    "agency": "District Attorney",
+    "url": "https://www.statenislandda.org/",
+    "phone": "718-876-6300",
+    "address": "130 Stuyvesant Pl., Staten Island, NY 10301",
+    "key": "da-5",
+    "chief": {
+     "name": "Ashleigh J. Owens",
+     "phone": "718-556-4065",
+     "email": null
+    },
+    "photo": "photos/da-5.jpg",
+    "photo_hash": "66ba828c4a30d956",
+    "photo_source": "https://www.statenislandda.org/about-michael-mcmahon/"
+   }
+  }
+ },
+ "citywide": [
+  {
+   "name": "Zohran K. Mamdani",
+   "title": "Mayor",
+   "agency": "Mayor, Office of the",
+   "url": "https://www.nyc.gov/mayors-office",
+   "phone": "212-788-3000",
+   "address": "City Hall, New York, NY 10007",
+   "key": "mayor",
+   "chief": {
+    "name": "Elle Bisgaard-Church",
+    "phone": null,
+    "email": null
+   },
+   "photo": "photos/mayor.jpg",
+   "photo_hash": "4e1593e24bf8b9c4",
+   "photo_source": "https://www.nyc.gov/mayors-office"
+  },
+  {
+   "name": "Jumaane D. Williams",
+   "title": "Public Advocate",
+   "agency": "Public Advocate for the City of New York",
+   "url": "https://advocate.nyc.gov/about/the-public-advocate",
+   "phone": "212-669-7250",
+   "address": "1 Centre St., New York, NY 10007",
+   "key": "advocate",
+   "chief": {
+    "name": "Dynishal Smith",
+    "phone": "212-669-4258",
+    "email": null
+   }
+  },
+  {
+   "name": "Mark Levine",
+   "title": "Comptroller",
+   "agency": "Comptroller",
+   "url": "https://comptroller.nyc.gov/about/about-mark-levine/",
+   "phone": "212-669-3500",
+   "address": "1 Centre St., New York, NY 10007",
+   "key": "comptroller",
+   "chief": {
+    "name": "Rachel Goodman",
+    "phone": "212-669-2054",
+    "email": null
+   },
+   "photo": "photos/comptroller.jpg",
+   "photo_hash": "9d452c3421cb9db8",
+   "photo_source": "https://comptroller.nyc.gov/about/about-mark-levine/"
+  }
+ ],
+ "deputies": [
+  {
+   "name": "Renita Francois",
+   "title": "Deputy Mayor for Community Safety",
+   "agency": "Mayor, Office of the",
+   "url": "http://www.nyc.gov/opendata",
+   "phone": "212-788-3000",
+   "address": "City Hall, New York, NY 10007"
+  },
+  {
+   "name": "Julia Kerson",
+   "title": "Deputy Mayor for Operations",
+   "agency": "Mayor, Office of the",
+   "url": "http://www.nyc.gov/opendata",
+   "phone": "212-788-3000",
+   "address": "City Hall, New York, NY 10007"
+  },
+  {
+   "name": "Dean Fuleihan",
+   "title": "First Deputy Mayor",
+   "agency": "Mayor, Office of the",
+   "url": "http://www.nyc.gov/opendata",
+   "phone": "212-788-3000",
+   "address": "City Hall, New York, NY 10007"
+  },
+  {
+   "name": "Helen Arteaga",
+   "title": "Deputy Mayor Health & Human Services",
+   "agency": "Mayor, Office of the",
+   "url": "http://www.nyc.gov/opendata",
+   "phone": "212-788-3000",
+   "address": "City Hall, New York, NY 10007"
+  },
+  {
+   "name": "Leila Bozorg",
+   "title": "Deputy Mayor for Housing & Planning",
+   "agency": "Mayor, Office of the",
+   "url": "http://www.nyc.gov/opendata",
+   "phone": "212-788-3000",
+   "address": "City Hall, New York, NY 10007"
+  },
+  {
+   "name": "Julie Su",
+   "title": "Deputy Mayor for Economic Justice",
+   "agency": "Mayor, Office of the",
+   "url": "http://www.nyc.gov/opendata",
+   "phone": "212-788-3000",
+   "address": "City Hall, New York, NY 10007"
+  }
+ ],
+ "agencies": [
+  {
+   "name": "Marek Tyszkiewicz ASA, MAAA",
+   "title": "Chief Actuary",
+   "agency": "Actuary, Office of",
+   "url": null,
+   "phone": "212-312-0110",
+   "address": "255 Greenwich St., New York, NY 10007"
+  },
+  {
+   "name": "Vilda Vera Mayuga",
+   "title": "Commissioner / Chief Administrative Law Judge",
+   "agency": "Administrative Trials And Hearings, Office of",
+   "url": "http://NYC.gov/oath",
+   "phone": "212-933-3001",
+   "address": "100 Church St., New York, NY 10007"
+  },
+  {
+   "name": "Lisa Scott-McKenzie",
+   "title": "Commissioner",
+   "agency": "Aging, Department for the",
+   "url": "http://twitter.com/NYCAging",
+   "phone": "212-602-4100",
+   "address": "2 Lafayette St., New York, NY 10007"
+  },
+  {
+   "name": "Eric Landau",
+   "title": "President",
+   "agency": "Brooklyn Bridge Park Corporation",
+   "url": "https://brooklynbridgepark.org/",
+   "phone": "718-650-5925",
+   "address": "334 Furman St., Brooklyn, NY 11201"
+  },
+  {
+   "name": "Lindsay Greene",
+   "title": "President & Chief Executive Officer",
+   "agency": "Brooklyn Navy Yard Development Corporation",
+   "url": null,
+   "phone": "718-907-5908",
+   "address": "141 Flushing Avenue, Suite 801, Brooklyn, NY 11205"
+  },
+  {
+   "name": "Linda E. Johnson",
+   "title": "President & CEO",
+   "agency": "Brooklyn Public Library",
+   "url": null,
+   "phone": "718-230-2162",
+   "address": "10 Grand Army Plaza, Brooklyn, NY 11238"
+  },
+  {
+   "name": "Ahmed Tigani",
+   "title": "Commissioner",
+   "agency": "Buildings",
+   "url": "https://www.nyc.gov/site/buildings/dob/office-locations.page",
+   "phone": "212-393-2001",
+   "address": "280 Broadway, New York, NY 10007"
+  },
+  {
+   "name": "Asim Rehman",
+   "title": "Commissioner/Chair",
+   "agency": "Business Integrity Commission",
+   "url": null,
+   "phone": "212-437-0500",
+   "address": "100 Church St., New York, NY 10007"
+  },
+  {
+   "name": "Paul Seamus Ryan",
+   "title": "Executive Director",
+   "agency": "Campaign Finance Board",
+   "url": null,
+   "phone": "212-409-1810",
+   "address": "100 Church St., New York, NY 10007"
+  },
+  {
+   "name": "Rebecca Jones Gaston",
+   "title": "Commissioner",
+   "agency": "Children's Services, Administration for",
+   "url": "https://NYC.gov/html/acs",
+   "phone": "212-341-0903",
+   "address": "110 William St., New York, NY 10038"
+  },
+  {
+   "name": "Michael McSweeney",
+   "title": "City Clerk and Clerk of the Council",
+   "agency": "City Clerk & Clerk of the Council",
+   "url": "https://www.cityclerk.nyc.gov",
+   "phone": "212-669-2400",
+   "address": "141 Worth Street, New York, NY 10013"
+  },
+  {
+   "name": "Sideya Sherman",
+   "title": "Director",
+   "agency": "City Planning",
+   "url": "https://www1.nyc.gov/site/planning/about/contact-us.page",
+   "phone": "212-720-3200",
+   "address": "120 Broadway, New York, NY 10271"
+  },
+  {
+   "name": "Mohamed Attalla",
+   "title": "Executive Director",
+   "agency": "City University Construction Fund",
+   "url": null,
+   "phone": "646-664-2609",
+   "address": "555 W. 57th St., New York, NY 10019"
+  },
+  {
+   "name": "Félix V. Matos Rodríguez",
+   "title": "Chancellor",
+   "agency": "City University of New York",
+   "url": "https://www.cuny.edu",
+   "phone": "646-664-9100",
+   "address": "205 E. 42nd St., New York, NY 10017"
+  },
+  {
+   "name": "Yume Kitasei",
+   "title": "Commissioner",
+   "agency": "Citywide Administrative Services",
+   "url": "https://www1.nyc.gov/site/dcas/index.page",
+   "phone": "212-386-0201",
+   "address": "1 Centre St., New York, NY 10007"
+  },
+  {
+   "name": "Jonathan Darche",
+   "title": "Executive Director",
+   "agency": "Civilian Complaint Review Board",
+   "url": "https://NYC.gov/ccrb",
+   "phone": "212-912-2097",
+   "address": "100 Church St., New York, NY 10007"
+  },
+  {
+   "name": "Carolyn Lisa Miller",
+   "title": "Executive Director/Counsel",
+   "agency": "Conflicts of Interest Board",
+   "url": "http://nyc.gov/ethics",
+   "phone": "212-437-0710",
+   "address": "2 Lafayette St., New York, NY 10007"
+  },
+  {
+   "name": "Samuel A. Levine",
+   "title": "Commissioner",
+   "agency": "Consumer and Worker Protection",
+   "url": "https://nyc.gov/DCWP",
+   "phone": null,
+   "address": "42 Broadway, New York, NY 10004"
+  },
+  {
+   "name": "Kim L. Yu",
+   "title": "Chief Procurement Officer & Director",
+   "agency": "Contract Services, Mayor's Office of",
+   "url": "http://NYC.gov/mocs",
+   "phone": "212-298-0800",
+   "address": "255 Greenwich St., New York, NY 10007"
+  },
+  {
+   "name": "Melissa Cintron Hernandez",
+   "title": "Interim Executive Director",
+   "agency": "Correction, Board of",
+   "url": null,
+   "phone": "212-669-7900",
+   "address": "2 Lafayette St., New York, NY 10007"
+  },
+  {
+   "name": "Stanley Richards",
+   "title": "Commissioner",
+   "agency": "Correction, Department of",
+   "url": "https://www1.nyc.gov/site/doc/about/facilities-locations.page",
+   "phone": "718-546-0890",
+   "address": "75-20 Astoria Blvd., East Elmhurst, NY 11370"
+  },
+  {
+   "name": "Laurie Cumbo",
+   "title": "Commissioner",
+   "agency": "Cultural Affairs",
+   "url": "https://www.nyc.gov/site/dcla/index.page",
+   "phone": "212-298-8768",
+   "address": "31 Chambers St., New York, NY 10007"
+  },
+  {
+   "name": "Paul Ochoa P.E.",
+   "title": "Acting Commissioner",
+   "agency": "Design and Construction",
+   "url": "https://NYC.gov/ddc",
+   "phone": "718-391-1636",
+   "address": "30-30 Thomson Ave., Long Island City, NY 11101"
+  },
+  {
+   "name": "Anthony Shorris",
+   "title": "President & CEO",
+   "agency": "Economic Development Corporation, NYC",
+   "url": "https://www.nycedc.com",
+   "phone": "212-312-3500",
+   "address": "One Liberty Plaza, New York, NY 10006"
+  },
+  {
+   "name": "Kamar Samuels",
+   "title": "Chancellor",
+   "agency": "Education",
+   "url": "http://www.NYC.gov/schools",
+   "phone": "212-374-0200",
+   "address": "52 Chambers St., New York, NY 10007"
+  },
+  {
+   "name": "Sanford Rich",
+   "title": "Executive Director",
+   "agency": "Education Retirement System, Board of",
+   "url": "https://www.bers.nyc.gov/site/bers/about/board-of-trustees.page",
+   "phone": "929-305-3939",
+   "address": "55 Water St., New York, NY 10041"
+  },
+  {
+   "name": "Jennifer Maldonado",
+   "title": "Chief Executive Officer",
+   "agency": "Educational Construction Fund",
+   "url": null,
+   "phone": "212-374-5026",
+   "address": "25-01 Jackson Ave., Long Island City, NY 11101"
+  },
+  {
+   "name": "Michael J. Ryan",
+   "title": "Executive Director",
+   "agency": "Elections, Board of",
+   "url": "https://vote.nyc/",
+   "phone": "212-487-5403",
+   "address": "32 Broadway, New York, NY 10004"
+  },
+  {
+   "name": "Christina Farrell",
+   "title": "Acting Commissioner",
+   "agency": "Emergency Management, NYC",
+   "url": "https://nyc.gov/emergencymanagement",
+   "phone": "718-422-4895",
+   "address": "165 Cadman Plaza East, Brooklyn, NY 11201"
+  },
+  {
+   "name": "Elizabeth Reyes",
+   "title": "Executive Director",
+   "agency": "Employees Retirement System Board of Trustees, NYC",
+   "url": "https://NYC.gov/html/nycers",
+   "phone": "347-643-3377",
+   "address": "335 Adams St., Brooklyn, NY 11201"
+  },
+  {
+   "name": "Lisa F. Garcia",
+   "title": "Commissioner & Chief Climate Officer",
+   "agency": "Environmental Protection",
+   "url": "https://NYC.gov/dep",
+   "phone": null,
+   "address": "59-17 Junction Blvd., Flushing, NY 11373"
+  },
+  {
+   "name": "Jimmy Pan",
+   "title": "Executive Director",
+   "agency": "Equal Employment Practices Commission",
+   "url": "https://nyc.gov/eepc",
+   "phone": "212-615-8933",
+   "address": "253 Broadway, New York, NY 10007"
+  },
+  {
+   "name": "Richard Lee",
+   "title": "Commissioner",
+   "agency": "Finance",
+   "url": "https://nyc.gov/finance",
+   "phone": "212-602-7005",
+   "address": "1 Centre St., New York, NY 10007"
+  },
+  {
+   "name": "Neil Matthew",
+   "title": "Executive Director",
+   "agency": "Financial Information Services Agency",
+   "url": null,
+   "phone": "212-857-7301",
+   "address": "5 Manhattan West, New York, NY 10001"
+  },
+  {
+   "name": "Lillian Bonsignore",
+   "title": "Commissioner",
+   "agency": "Fire Department",
+   "url": "https://www.nyc.gov/site/fdny/index.page",
+   "phone": "718-999-2004",
+   "address": "9 MetroTech Center, Brooklyn, NY 11201"
+  },
+  {
+   "name": "Clare Newman",
+   "title": "President & Chief Executive Officer",
+   "agency": "Governors Island, Trust for",
+   "url": "https://www.govisland.com",
+   "phone": "212-440-2200",
+   "address": "10 South St., New York, NY 10004"
+  },
+  {
+   "name": "Alister F. Martin MD, MPP",
+   "title": "Commissioner",
+   "agency": "Health & Mental Hygiene, Department of",
+   "url": "https://NYC.gov/health",
+   "phone": "347-396-4133",
+   "address": "42-09 28th St., Long Island City, NY 11101"
+  },
+  {
+   "name": "Mitchell Katz",
+   "title": "President & CEO",
+   "agency": "Health + Hospitals NYC, (NYC H+H)",
+   "url": "https://www.nychealthandhospitals.org/health_care/",
+   "phone": "212-788-3321",
+   "address": "50 Water St., New York, NY 10004"
+  },
+  {
+   "name": "Erin Dalton",
+   "title": "DSS/HRA Commissioner",
+   "agency": "Homeless Services, Department of",
+   "url": "https://www1.nyc.gov/site/dhs/index.page",
+   "phone": "929-221-7315",
+   "address": "33 Beaver St., New York, NY 10004"
+  },
+  {
+   "name": "Lisa Bova-Hiatt",
+   "title": "Chief Executive Officer",
+   "agency": "Housing Authority, NYC",
+   "url": "https://www1.nyc.gov/site/nycha/index.page",
+   "phone": "212-306-3420",
+   "address": "90 Church St., New York, NY 10007"
+  },
+  {
+   "name": "Eric Enderlin",
+   "title": "President",
+   "agency": "Housing Development Corporation, NYC",
+   "url": null,
+   "phone": "212-227-6865",
+   "address": "120 Broadway, New York, NY 10271"
+  },
+  {
+   "name": "Dina Levy",
+   "title": "Commissioner",
+   "agency": "Housing Preservation & Development",
+   "url": "https://NYC.gov/hpd",
+   "phone": null,
+   "address": "100 Gold St., New York, NY 10038"
+  },
+  {
+   "name": "Erin Dalton",
+   "title": "DSS Commissioner",
+   "agency": "Human Resources Administration / Department of Social Services",
+   "url": "https://www1.nyc.gov/site/hra/index.page",
+   "phone": "929-221-7315",
+   "address": "150 Greenwich St., New York, NY 10007"
+  },
+  {
+   "name": "Christine Clarke",
+   "title": "Commissioner/Chair",
+   "agency": "Human Rights, City Commission on",
+   "url": "http://NYC.gov/humanrights",
+   "phone": "212-416-0120",
+   "address": "22 Reade St., New York, NY 10007"
+  },
+  {
+   "name": "Louisa Chafee",
+   "title": "Director",
+   "agency": "Independent Budget Office, NYC",
+   "url": "https://www.ibo.nyc.gov/",
+   "phone": "212-442-0632",
+   "address": "110 William St., New York, NY 10038"
+  },
+  {
+   "name": "Christopher Ryan",
+   "title": "Acting Commissioner",
+   "agency": "Investigation",
+   "url": "https://www.nyc.gov/site/doi/index.page",
+   "phone": "212-825-2403",
+   "address": "180 Maiden Lane, New York, NY 10038"
+  },
+  {
+   "name": "Anastasia Coleman",
+   "title": "Special Commissioner of Investigation",
+   "agency": "Investigation for the NYC School District, Special Commissioner of",
+   "url": "https://nycsci.org/",
+   "phone": "212-510-1400",
+   "address": "80 Maiden Lane, New York, NY 10038"
+  },
+  {
+   "name": "Renee Campion",
+   "title": "Commissioner",
+   "agency": "Labor Relations, Office of",
+   "url": "https://NYC.gov/html/olr",
+   "phone": "212-306-7760",
+   "address": "22 Cortlandt St., New York, NY 10007"
+  },
+  {
+   "name": "Lisa Kersavage",
+   "title": "Chair",
+   "agency": "Landmarks Preservation Commission",
+   "url": "https://NYC.gov/landmarks",
+   "phone": "212-602-6385",
+   "address": "253 Broadway, New York, NY 10007"
+  },
+  {
+   "name": "Steven Banks",
+   "title": "Corporation Counsel",
+   "agency": "Law Department, Office of the Corporation Counsel",
+   "url": "https://www1.nyc.gov/site/law/contact/office-locations.page",
+   "phone": "212-356-1000",
+   "address": "100 Church St., New York, NY 10007"
+  },
+  {
+   "name": "Daniel A. Ciniello",
+   "title": "President",
+   "agency": "Lower Manhattan Development Corporation",
+   "url": "https://www.renewnyc.com",
+   "phone": "212-962-2300",
+   "address": "22 Cortlandt St., New York, NY 10007"
+  },
+  {
+   "name": "Sherif Soliman",
+   "title": "Director",
+   "agency": "Management & Budget, Office of",
+   "url": "https://www.nyc.gov/omb",
+   "phone": "212-788-5800",
+   "address": "255 Greenwich St., New York, NY 10007"
+  },
+  {
+   "name": "Afua Atta-Mensah",
+   "title": "NYC Chief Equity Officer and Commissioner",
+   "agency": "Mayor's Office of Equity & Racial Justice",
+   "url": "https://www.nyc.gov/site/equity",
+   "phone": "212-748-0395",
+   "address": "59 Maiden Ln., New York, NY 10038"
+  },
+  {
+   "name": "Rafael Espinal",
+   "title": "Commissioner",
+   "agency": "Media and Entertainment, Mayor's Office of",
+   "url": "http://NYC.gov/mome",
+   "phone": "212-602-7400",
+   "address": "1 Centre St., New York, NY 10007"
+  },
+  {
+   "name": "Jason K. Graham MD",
+   "title": "Chief Medical Examiner",
+   "agency": "Medical Examiner, Office of Chief",
+   "url": "https://www1.nyc.gov/site/ocme/locations/family-services-centers.page",
+   "phone": "212-447-2321",
+   "address": "421 E. 26th St., New York, NY 10016"
+  },
+  {
+   "name": "LeRoy C. McGinnis",
+   "title": "Executive Director",
+   "agency": "NYC Fire Pension Fund",
+   "url": null,
+   "phone": "929-436-0099",
+   "address": "1 Battery Park Plaza, New York, NY 10004"
+  },
+  {
+   "name": "Julie Coker",
+   "title": "President & Chief Executive Officer",
+   "agency": "New York City Tourism (previously NYC & Company)",
+   "url": "https://www.nyctourism.com/",
+   "phone": "212-484-1200",
+   "address": "810 Seventh Ave., New York, NY 10019"
+  },
+  {
+   "name": "Anthony W. Marx",
+   "title": "President & Chief Executive Officer",
+   "agency": "New York Public Library",
+   "url": "https://www.nypl.org",
+   "phone": "917-275-6975",
+   "address": "Fifth Ave. & 42nd St., New York, NY 10018"
+  },
+  {
+   "name": "Lisa Gelobter",
+   "title": "Chief Technology Officer & Commissioner",
+   "agency": "Office of Technology & Innovation",
+   "url": "https://www1.nyc.gov/content/oti/pages/",
+   "phone": "212-788-5700",
+   "address": "375 Pearl St., New York, NY 10038"
+  },
+  {
+   "name": "Tricia Shimamura",
+   "title": "Commissioner",
+   "agency": "Parks, NYC",
+   "url": "https://www.nycgovparks.org/",
+   "phone": "212-360-1305",
+   "address": "The Arsenal, Central Park, 830 5th Ave. Room 203, New York, NY 10065"
+  },
+  {
+   "name": "Neil Matthew",
+   "title": "Executive Director",
+   "agency": "Payroll Administration, Office of",
+   "url": null,
+   "phone": "212-857-7301",
+   "address": "5 Manhattan West, New York, NY 10001"
+  },
+  {
+   "name": "Marnie L. Blit",
+   "title": "Executive Director",
+   "agency": "Police Corruption, Commission To Combat",
+   "url": "https://NYC.gov/html/ccpc/home.html",
+   "phone": "212-806-5370",
+   "address": "17 Battery Pl., New York, NY 10004"
+  },
+  {
+   "name": "Jessica S. Tisch",
+   "title": "Police Commissioner",
+   "agency": "Police Department",
+   "url": "http://NYC.gov/nypd",
+   "phone": null,
+   "address": "1 Police Plaza, New York, NY 10038"
+  },
+  {
+   "name": "Kevin Holloran",
+   "title": "Executive Director",
+   "agency": "Police Pension Fund",
+   "url": null,
+   "phone": "212-693-6880",
+   "address": "233 Broadway, New York, NY 10007"
+  },
+  {
+   "name": "Sharun Goodwin",
+   "title": "Commissioner",
+   "agency": "Probation",
+   "url": "https://www1.nyc.gov/site/probation/about/locations.page",
+   "phone": "212-510-3710",
+   "address": "33 Beaver St., New York, NY 10004"
+  },
+  {
+   "name": "Dennis M. Walcott",
+   "title": "President & Chief Executive Officer",
+   "agency": "Queens Public Library",
+   "url": "https://www.queenslibrary.org",
+   "phone": "718-990-0796",
+   "address": "89-11 Merrick Blvd., Jamaica, NY 11432"
+  },
+  {
+   "name": "Linda Tigani",
+   "title": "Chair and Executive Director",
+   "agency": "Racial Equity, Commission on",
+   "url": "https://www.nyc.gov/content/core/pages/",
+   "phone": "212-676-3173",
+   "address": ""
+  },
+  {
+   "name": "Shawn(ta) Smith-Cruz",
+   "title": "Commissioner",
+   "agency": "Records & Information Services",
+   "url": "http://NYC.gov/records",
+   "phone": "212-788-8607",
+   "address": "31 Chambers St., New York, NY 10007"
+  },
+  {
+   "name": "Andrew McLaughlin",
+   "title": "Executive Director",
+   "agency": "Rent Guidelines Board",
+   "url": "http://www.nyc.gov/rgb",
+   "phone": "212-669-7482",
+   "address": "1 Centre St., New York, NY 10007"
+  },
+  {
+   "name": "Gregory P. Anderson",
+   "title": "Commissioner",
+   "agency": "Sanitation",
+   "url": "https://NYC.gov/sanitation",
+   "phone": null,
+   "address": "125 Worth St., New York, NY 10013"
+  },
+  {
+   "name": "Celeste A. Ramirez",
+   "title": "President/Chief Executive Officer",
+   "agency": "School Construction Authority, NYC",
+   "url": "http://www.nycsca.org",
+   "phone": "718-472-8001",
+   "address": "30-30 Thomson Ave., Long Island City, NY 11101"
+  },
+  {
+   "name": "Kenny Minaya",
+   "title": "Commissioner",
+   "agency": "Small Business Services",
+   "url": "https://nyc.gov/sbs",
+   "phone": "212-513-6350",
+   "address": "One Liberty Plaza, New York, NY 10006"
+  },
+  {
+   "name": "Carlo Costanza",
+   "title": "Executive Director",
+   "agency": "Standards And Appeals, Board of",
+   "url": "https://www.NYC.gov/html/bsa",
+   "phone": "212-386-0068",
+   "address": "22 Reade St., New York, NY 10007"
+  },
+  {
+   "name": "Midori Valdivia",
+   "title": "Commissioner/Chair",
+   "agency": "Taxi & Limousine Commission",
+   "url": "https://NYC.gov/taxi",
+   "phone": "212-676-1003",
+   "address": "33 Beaver St., New York, NY 10004"
+  },
+  {
+   "name": "Patricia Reilly",
+   "title": "Executive Director",
+   "agency": "Teachers' Retirement System",
+   "url": "https://www.trsnyc.org/memberportal/login",
+   "phone": "212-612-5402",
+   "address": "55 Water St., New York, NY 10041"
+  },
+  {
+   "name": "David Womack",
+   "title": "Chief Executive Officer",
+   "agency": "Transitional Finance Authority, NYC",
+   "url": "https://NYC.gov/tfa",
+   "phone": "212-788-5872",
+   "address": "255 Greenwich St., New York, NY 10007"
+  },
+  {
+   "name": "Mike Flynn",
+   "title": "Commissioner",
+   "agency": "Transportation",
+   "url": "https://NYC.gov/dot",
+   "phone": "212-839-6400",
+   "address": "55 Water St., New York, NY 10041"
+  },
+  {
+   "name": "Yesenia Mata",
+   "title": "Commissioner",
+   "agency": "Veterans' Services, Department of",
+   "url": "https://NYC.gov/veterans",
+   "phone": "212-416-5250",
+   "address": "1 Centre St., New York, NY 10007"
+  },
+  {
+   "name": "David Womack",
+   "title": "Chief Executive Officer",
+   "agency": "Water Finance Authority, NYC Municipal",
+   "url": "https://NYC.gov/nyw",
+   "phone": "212-788-5872",
+   "address": "255 Greenwich St., New York, NY 10007"
+  },
+  {
+   "name": "Sandra Escamilla-Davies",
+   "title": "Commissioner",
+   "agency": "Youth and Community Development",
+   "url": "https://NYC.gov/dycd",
+   "phone": "646-343-6710",
+   "address": "2 Lafayette St., New York, NY 10007"
+  }
+ ]
+}

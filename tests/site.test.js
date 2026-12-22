@@ -1,0 +1,87 @@
+// Browser checks of the finished page. Run: node tests/site.test.js [folder]   (needs Playwright with Chromium)
+// The address service and the street map are replaced by fixed replies, so the result does not depend on them.
+const {chromium, devices} = require("playwright");
+const http = require("http"), fs = require("fs"), path = require("path"), assert = require("assert");
+const root = path.resolve(process.argv[2] || path.join(__dirname, "../site"));
+const types = {html: "text/html", js: "text/javascript", css: "text/css", json: "application/json", geojson: "application/json", svg: "image/svg+xml", jpg: "image/jpeg", png: "image/png", woff2: "font/woff2", webmanifest: "application/manifest+json"};
+const server = http.createServer((q, r) => {
+  const f = path.join(root, path.normalize(decodeURIComponent(q.url.split("?")[0])).replace(/\/$/, "/index.html"));
+  if (!f.startsWith(root) || !fs.existsSync(f)) { r.writeHead(404); return r.end(); }
+  r.writeHead(200, {"content-type": types[f.split(".").pop()] || "application/octet-stream"}); fs.createReadStream(f).pipe(r);
+});
+const book = JSON.parse(fs.readFileSync(path.join(root, "data/officials.json")));
+const place = {features: [{geometry: {coordinates: [-74.010542, 40.708233]}, properties: {label: "120 B'WAY, New York, NY, USA", borough: "Manhattan"}}]};
+
+(async () => {
+  await new Promise(r => server.listen(0, r));
+  const base = `http://localhost:${server.address().port}/`, browser = await chromium.launch();
+  let failed = 0;
+  const running = [];
+  async function test(...args) { // four at a time
+    while (running.length >= 4) await Promise.race(running);
+    const t = run(...args).finally(() => running.splice(running.indexOf(t), 1)); running.push(t);
+  }
+  async function run(name, opts, url, fn) {
+    const {search = place, ...ctxOpts} = opts;
+    const ctx = await browser.newContext({viewport: {width: 1280, height: 800}, ...ctxOpts}), page = await ctx.newPage(), errors = [];
+    page.on("pageerror", e => errors.push(String(e)));
+    page.on("response", r => { if (r.url().startsWith(base) && r.status() >= 400) errors.push(r.status() + " " + r.url()); });
+    await page.route("https://geosearch.planninglabs.nyc/**", r => search ? r.fulfill({json: search, headers: {"access-control-allow-origin": "*"}}) : r.abort());
+    await page.route("https://tiles.openfreemap.org/**", r => r.abort());
+    try {
+      await page.goto(base + url); await page.waitForSelector("html[data-ready]", {timeout: 20000});
+      await fn(page); assert.deepStrictEqual(errors, []); console.log("pass  " + name);
+    } catch (e) { failed++; console.log("FAIL  " + name + "\n      " + String(e.message).split("\n").slice(0, 6).join("\n      ")); }
+    await ctx.close();
+  }
+  const has = async (page, sel, text) => page.locator(sel, {hasText: text}).first().waitFor({timeout: 8000});
+  const D = book.districts;
+
+  await test("the year is shown at the top", {}, "", async p => assert.strictEqual((await p.textContent("#year")).trim(), String(book.year)));
+  await test("an address lists every representative", {}, "", async p => {
+    await p.fill("#address", "120 Broadway"); await p.press("#address", "Enter");
+    await has(p, "#here h2", "120 Broadway, Manhattan");
+    for (const n of [D.council[1], D.community[101], D.assembly[65], D.senate[27], D.congress[10], book.boroughs[1].president, book.boroughs[1].attorney]) await has(p, "#here .name", n.name);
+  });
+  await test("a suggestion can be chosen with the keyboard", {}, "", async p => {
+    await p.type("#address", "120 Broad"); await p.waitForSelector("#suggestions li"); await p.press("#address", "ArrowDown"); await p.press("#address", "Enter");
+    await has(p, "#here .name", D.council[1].name); assert(await p.isHidden("#suggestions"));
+  });
+  await test("an unknown address gives a message", {search: {features: []}}, "", async p => { await p.fill("#address", "zzzz"); await p.press("#address", "Enter"); await has(p, "#status", "No New York City address"); });
+  await test("a failed address service gives a message", {search: null}, "", async p => { await p.fill("#address", "120 Broadway"); await p.press("#address", "Enter"); await has(p, "#status", "did not respond"); });
+  await test("a link with an address opens that place", {}, "?address=120%20Broadway", async p => has(p, "#here .name", D.council[1].name));
+  await test("a link with a point and a layer opens both", {}, "?layer=community&lat=40.708233&lng=-74.010542", async p => { await has(p, "#here .name", D.community[101].name); assert.strictEqual(await p.inputValue("#layer"), "community"); await has(p, ".maplibregl-popup .name", D.community[101].name); });
+  await test("the pointer shows a pop-up and a click keeps it", {}, "", async p => {
+    const b = await p.locator("#map canvas").boundingBox(), x = b.x + b.width / 2, y = b.y + b.height / 2;
+    let seen = false;
+    for (let i = 0; i < 12 && !seen; i++) { await p.mouse.move(x + i * 6, y - i * 4); await p.waitForTimeout(150); seen = await p.locator(".maplibregl-popup.hover .name").count() > 0; if (seen) await p.mouse.click(x + i * 6, y - i * 4); }
+    assert(seen, "no pop-up"); await p.waitForSelector(".maplibregl-popup:not(.hover) .name"); await p.waitForSelector("#here .name");
+  });
+  await test("every layer and district can be selected", {}, "", async p => {
+    for (const k of ["council", "community", "assembly", "senate", "congress", "borough"]) {
+      await p.selectOption("#layer", k);
+      const ids = (await p.$$eval("#district option", o => o.map(x => x.value))).filter(Boolean);
+      assert.strictEqual(ids.length, {council: 51, community: 59, assembly: 65, senate: 28, congress: 13, borough: 5}[k]);
+      for (const id of ids) {
+        await p.selectOption("#district", id);
+        const want = k === "borough" ? book.boroughs[id].president.name : D[k][id].name;
+        assert((await p.$$eval("#here .name", a => a.map(x => x.textContent))).includes(want), `${k} ${id}: ${want}`);
+      }
+    }
+  });
+  await test("outlines of other layers can be added", {}, "", async p => { for (const c of await p.locator("#outlines input").all()) { await c.scrollIntoViewIfNeeded().catch(() => {}); if (await c.isVisible()) await c.check(); else await c.evaluate(n => n.click()); assert(await c.isChecked()); } });
+  await test("the officials list can be searched", {}, "", async p => {
+    await p.click("#tab-city"); const all = await p.locator("#directory article:visible").count(); assert(all > 60, String(all));
+    await p.fill("#filter", "comptroller"); await has(p, "#directory article:visible .name", book.citywide.find(r => /comptroller/i.test(r.title)).name);
+    assert(await p.locator("#directory article:visible").count() < 6); await p.fill("#filter", "zzzz"); assert(await p.isVisible("#none"));
+  });
+  const pixel = {...devices["Pixel 7"], geolocation: {latitude: 40.6782, longitude: -73.9442}, permissions: ["geolocation"]};
+  await test("on an Android phone, the location link lists its representatives", pixel, "?locate=1", async p => {
+    await has(p, "#here h2", "Your location"); assert((await p.locator("#here .name").count()) >= 7);
+    assert(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), "the page is wider than the phone");
+  });
+  await test("on a phone outside the city, a message says so", {...pixel, geolocation: {latitude: 42.65, longitude: -73.75}}, "?locate=1", async p => has(p, "#status", "outside New York City"));
+  await test("a refused location gives a message", {...pixel, permissions: []}, "?locate=1", async p => has(p, "#status", "Location permission was not granted"));
+  await Promise.all(running); await browser.close(); server.close();
+  console.log(failed ? `${failed} failed` : "all passed"); process.exit(failed ? 1 : 0);
+})();
