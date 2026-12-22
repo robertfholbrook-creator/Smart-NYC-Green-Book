@@ -40,7 +40,7 @@ The map can also be placed on the home screen as an app. Open the website in Chr
 
 ### Call an official
 
-Select the telephone number or the phone icon beside an official. Claude widgets can open web addresses only, so the button opens a call page on the website. That page opens the phone app with the number entered, or shows a "Call" button if the browser requires a tap. No call is placed until the caller confirms it in the phone app.
+Select the telephone number or the phone icon beside an official. Claude widgets can open web addresses only, so the button opens a call page on the website. The Claude app asks for approval before it opens the page. A widget that accepts typed addresses cannot turn this request off. That page opens the phone app with the number entered, or shows a "Call" button if the browser requires a tap. No call is placed until the caller confirms it in the phone app.
 
 The smallest widget sizes have no room for the phone icon. Select the official's name there to open the map, where the telephone number is a call link.
 
