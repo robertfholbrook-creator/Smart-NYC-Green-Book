@@ -166,14 +166,14 @@ function show(layer) {
 }
 
 /* ---------- selecting a place ---------- */
-/** On Android, passes the place to the home screen widget through the share menu. The widget reads the point in brackets. */
+/** On Android, copies the place in the form that the home screen widget reads: a name, then the point in brackets. */
 function sendButton(pt, label) {
-  if (!/Android/i.test(navigator.userAgent) || !navigator.share) return "";
-  const name = label === "Your location" ? "My location" : label ? label.split(",")[0] : "Selected point";
+  if (!/Android/i.test(navigator.userAgent)) return "";
+  const name = label === "Your location" ? "My location" : label ? label.split(",")[0] : "Selected point", text = `${name} (${pt[1].toFixed(5)}, ${pt[0].toFixed(5)})`;
   return el("button", {type: "button", className: "send", onclick: async () => {
-    try { await navigator.share({text: `${name} (${pt[1].toFixed(5)}, ${pt[0].toFixed(5)})`}); $("status").textContent = ""; }
-    catch (e) { if (e.name !== "AbortError") $("status").textContent = "The share menu did not open. Enter the address in the widget instead."; }
-  }}, "Send to widget");
+    try { await navigator.clipboard.writeText(text); $("status").textContent = "Copied. On the home screen, tap the widget's orange search button, paste, and send."; }
+    catch { $("status").textContent = `Copy this line into the widget's orange search button: ${text}`; }
+  }}, "Copy location for widget");
 }
 function choose(pt, label, opts = {}) {
   const found = Object.fromEntries(Object.keys(LAYERS).map(k => [k, at(k, pt)]));

@@ -43,7 +43,7 @@ widget = {
   },
   actions: {
     async find(ctx, a) {
-      // The map's "Send to widget" button shares a name and a point: "My location (40.67820, -73.94420)".
+      // The map's "Copy location for widget" button copies a name and a point: "My location (40.67820, -73.94420)".
       const text = String(a.text), sent = text.match(/^(.*?)\s*\(?(4\d\.\d+),\s*(-7\d\.\d+)\)?/s);
       const r = sent ? { features: [{ geometry: { coordinates: [+sent[3], +sent[2]] }, properties: { name: sent[1].slice(0, 60) || "Sent location" } }] } : await json("https://geosearch.planninglabs.nyc/v2/search?size=1&text=" + encodeURIComponent(text.slice(0, 120)));
       const hit = r.features?.[0], pt = hit?.geometry?.coordinates;
