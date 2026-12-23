@@ -6,9 +6,11 @@ const geo = JSON.parse(fs.readFileSync(path.join(site, "data/council.geojson")))
 const mark = fs.readFileSync(path.join(site, "assets/mark-palladian.svg"), "utf8");
 const ink = fs.readFileSync(path.join(site, "assets/mark-ink.svg"), "utf8");
 const font = fs.readFileSync(path.join(site, "fonts/InstrumentSans-Variable.woff2")).toString("base64");
+// The Android widget, cropped from a phone screenshot.
+const widget = fs.readFileSync(path.join(__dirname, "widget.png")).toString("base64");
 const k = Math.cos(40.7 * Math.PI / 180), X = lon => (lon + 74.26) * k * 1700, Y = lat => (40.92 - lat) * 1700;
 // Boroughs are filled and City Council districts are drawn over them. One district is picked out, as the map does with a selected address.
-const boroughs = JSON.parse(fs.readFileSync(path.join(site, "data/borough.geojson"))), picked = 36;
+const boroughs = JSON.parse(fs.readFileSync(path.join(site, "data/borough.geojson"))), picked = 1; // the district of 253 Broadway, shown in the widget
 const tone = {1: "#2c3b4d", 2: "#8a929a", 3: "#2c3b4d", 4: "#5b6877", 5: "#b3b4af"};
 const d = g => (g.type === "Polygon" ? [g.coordinates] : g.coordinates).map(p => p.map(r => "M" + r.map(([x, y]) => X(x).toFixed(1) + " " + Y(y).toFixed(1)).join("L") + "Z").join("")).join("");
 const map = `<svg class="map" viewBox="0 0 735 730">${boroughs.features.map(f => `<path d="${d(f.geometry)}" fill="${tone[f.id]}"/>`).join("")}<g stroke="#ede9e0" stroke-width="1.3" stroke-linejoin="round">${geo.features.map(f => `<path d="${d(f.geometry)}" fill="${+f.id === picked ? "#ffb162" : "none"}"/>`).join("")}</g></svg>`;
@@ -22,7 +24,7 @@ p{position:absolute;line-height:1.24;color:#4a5664}.map{position:absolute}.go{po
 ${map}<h1>Smart NYC<br><mark>Green Book</mark></h1><p>Find who represents any<br>New York City address</p><div class="go">EXPLORE THE MAP <svg width="1em" height=".6em" viewBox="0 0 26 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 7h24M18 1l6 6-6 6"/></svg></div>${logo}`;
 const icon = n => `<style>body{margin:0;background:#1b2632;width:${n}px;height:${n}px;display:grid;place-items:center}svg{width:70%;height:70%}</style>${mark}`;
 const jobs = [
-  ["linkedin-banner.png", 1200, 627, 2, page(1200, 627, "h1{left:64px;top:62px;font-size:98px}p{left:64px;top:278px;font-size:32px}.go{left:64px;top:388px;height:68px;padding:0 30px;font-size:24px}.go svg{width:28px;height:15px}.logo{left:64px;bottom:50px;font-size:15px}.logo svg{width:58px;height:58px}.map{right:30px;top:24px;height:580px;width:584px}", `<div class="logo">${ink}BUILD UPSTREAM SOLUTIONS</div>`)],
+  ["linkedin-banner.png", 1200, 627, 2, page(1200, 627, "h1{left:56px;top:66px;font-size:86px}p{left:56px;top:262px;font-size:30px}.widget{position:absolute;left:532px;top:76px;width:282px}.go{left:56px;top:372px;height:68px;padding:0 30px;font-size:24px}.go svg{width:28px;height:15px}.logo{left:56px;bottom:50px;font-size:15px}.logo svg{width:58px;height:58px}.map{right:16px;top:24px;height:580px;width:584px}", `<img class="widget" src="data:image/png;base64,${widget}" alt=""><div class="logo">${ink}BUILD UPSTREAM SOLUTIONS</div>`)],
   ["landing-square.png", 1200, 1200, 2, page(1200, 1200, "h1{left:75px;top:82px;font-size:98px}p{left:75px;top:304px;font-size:35px}.go{left:74px;top:1050px;height:75px;padding:0 32px;font-size:27px}.go svg{width:28px;height:15px}.map{right:38px;top:250px;height:775px;width:780px}")],
   ["icon-512.png", 512, 512, 1, icon(512)], ["icon-192.png", 192, 192, 1, icon(192)]];
 (async () => {
