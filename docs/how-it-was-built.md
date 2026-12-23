@@ -37,6 +37,6 @@ The page uses the Build Upstream Solutions design system: its color palette, the
 
 ## Tests completed
 
-As of December 22, 2026, 16 browser tests and 5 data tests pass. The browser tests select all 221 districts and boroughs and confirm the official shown for each. They also test address search, location, refused permission, failed services and an Android-size screen.
+As of December 23, 2026, 22 browser tests and 5 data tests pass. The browser tests select all 221 districts and boroughs and confirm the official shown for each. They also test address search, location, refused permission, failed services and an Android-size screen.
 
 The Android widget passed the platform's automated checks. It has been installed on an Android phone. Calling an official from the widget was tested there and reached the phone app. Pasting a copied location has not yet been tested there.

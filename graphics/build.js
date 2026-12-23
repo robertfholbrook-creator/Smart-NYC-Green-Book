@@ -13,10 +13,10 @@ const k = Math.cos(40.7 * Math.PI / 180), X = lon => (lon + 74.26) * k * 1700, Y
 const boroughs = JSON.parse(fs.readFileSync(path.join(site, "data/borough.geojson"))), picked = 1; // the district of 253 Broadway, shown in the widget
 const tone = {1: "#2c3b4d", 2: "#8a929a", 3: "#2c3b4d", 4: "#5b6877", 5: "#b3b4af"};
 const d = g => (g.type === "Polygon" ? [g.coordinates] : g.coordinates).map(p => p.map(r => "M" + r.map(([x, y]) => X(x).toFixed(1) + " " + Y(y).toFixed(1)).join("L") + "Z").join("")).join("");
-const map = `<svg class="map" viewBox="0 0 735 730">${boroughs.features.map(f => `<path d="${d(f.geometry)}" fill="${tone[f.id]}"/>`).join("")}<g stroke="#ede9e0" stroke-width="1.3" stroke-linejoin="round">${geo.features.map(f => `<path d="${d(f.geometry)}" fill="${+f.id === picked ? "#ffb162" : "none"}"/>`).join("")}</g></svg>`;
+const map = `<svg class="map" viewBox="0 0 735 730">${boroughs.features.map(f => `<path d="${d(f.geometry)}" fill="${tone[f.id]}"/>`).join("")}<g stroke="#eee9df" stroke-width="1.3" stroke-linejoin="round">${geo.features.map(f => `<path d="${d(f.geometry)}" fill="${+f.id === picked ? "#ffb162" : "none"}"/>`).join("")}</g></svg>`;
 // The layout follows the other tool squares on the Build Upstream Solutions website.
 const page = (w, h, css, logo = "") => `<!DOCTYPE html><meta charset="utf-8"><style>@font-face{font-family:IS;src:url(data:font/woff2;base64,${font});font-weight:400 700}
-*{box-sizing:border-box;margin:0}body{width:${w}px;height:${h}px;background:#ede9e0;color:#1b2632;font-family:IS;position:relative;overflow:hidden}
+*{box-sizing:border-box;margin:0}body{width:${w}px;height:${h}px;background:#eee9df;color:#1b2632;font-family:IS;position:relative;overflow:hidden}
 h1{font-weight:500;letter-spacing:-.03em;line-height:1;position:absolute;white-space:nowrap}
 mark{color:inherit;padding:0 .07em;margin-left:-.07em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 24' preserveAspectRatio='none'%3E%3Cpath d='M1 4 C40 1 90 3 140 2 S190 1 199 3 L200 20 C160 21 110 20 70 23 S15 23 0 21 Z' fill='%23F7B26A'/%3E%3C/svg%3E") 0 77%/100% 43% no-repeat}
 p{position:absolute;line-height:1.24;color:#4a5664}.map{position:absolute}.go{position:absolute;display:flex;align-items:center;gap:.8em;background:#1b2632;color:#eee9df;font-weight:600;letter-spacing:.13em;white-space:nowrap}

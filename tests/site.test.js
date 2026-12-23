@@ -98,6 +98,9 @@ const place = {features: [{geometry: {coordinates: [-74.010542, 40.708233]}, pro
     const [end, page, main] = await p.evaluate(() => [document.getElementById("disclosure").getBoundingClientRect().bottom + scrollY, document.documentElement.scrollHeight, document.getElementById("map").getBoundingClientRect().height]);
     assert(Math.abs(end - page) <= 1, `${end} of ${page}`); assert(main > 350, "the map is too small: " + main);
   });
+  await test("links to other websites leave an embedding page intact", {}, "", async p => {
+    const bad = await p.$$eval('a[href^="http"]', a => a.filter(x => !/^_(top|blank)$/.test(x.target)).map(x => x.href)); assert.deepStrictEqual(bad, []);
+  });
   const called = /^tel:\+1(\d{10})$/, digits = n => n.replace(/\D/g, "");
   await test("the call page offers the official's number", {...pixel, ready: "#dial:not([hidden])"}, "call.html?office=council&district=36&dial=1", async p => {
     assert.strictEqual((await p.getAttribute("#dial", "href")).match(called)[1], digits(D.council[36].phone)); await has(p, "#name", D.council[36].name); assert(!p.url().includes("dial="), p.url());
