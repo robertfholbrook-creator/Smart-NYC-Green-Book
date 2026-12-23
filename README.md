@@ -82,7 +82,7 @@ The update runs automatically on January 1 and on the first of every other month
 
 ## AI disclosure
 
-Build Upstream Solutions built this website with Claude, an artificial intelligence (AI) system from Anthropic. Software collects the information from official sources and updates it automatically on January 1 each year, with a further check on the first of each month. The information may not be up to date, and no person has reviewed it for accuracy. Confirm details with the official's office before relying on them. The same statement appears at the bottom of the website.
+Build Upstream Solutions built this website with an artificial intelligence (AI) system. Software collects the information from official sources and updates it automatically on January 1 each year, with a further check on the first of each month. The information may not be up to date, and no person has reviewed it for accuracy. Confirm details with the official's office before relying on them. The same statement appears at the bottom of the website.
 
 ## License
 
