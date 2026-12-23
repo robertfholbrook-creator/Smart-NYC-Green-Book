@@ -91,6 +91,11 @@ const place = {features: [{geometry: {coordinates: [-74.010542, 40.708233]}, pro
       for (let n; (n = w.nextNode());) if (/\d{3}-\d{3}-\d{4}/.test(n.data) && !/^tel:\+1\d{10}$/.test(n.parentElement.closest("a")?.getAttribute("href") || "")) out.push(n.data); return out; });
     assert.deepStrictEqual(bad, []); assert((await p.locator('#panel a[href^="tel:"]').count()) > 60);
   });
+  for (const [device, opts] of [["a computer", {}], ["a phone", pixel]]) await test("the AI disclosure is the last thing on the page on " + device, opts, "", async p => {
+    const text = await p.innerText("#disclosure"); for (const w of ["AI disclosure", "January 1", "may not be up to date", "no person has reviewed it"]) assert(text.includes(w), w);
+    const [end, page, main] = await p.evaluate(() => [document.getElementById("disclosure").getBoundingClientRect().bottom + scrollY, document.documentElement.scrollHeight, document.getElementById("map").getBoundingClientRect().height]);
+    assert(Math.abs(end - page) <= 1, `${end} of ${page}`); assert(main > 350, "the map is too small: " + main);
+  });
   const called = /^tel:\+1(\d{10})$/, digits = n => n.replace(/\D/g, "");
   await test("the call page offers the official's number", {...pixel, ready: "#dial:not([hidden])"}, "call.html?office=council&district=36&dial=1", async p => {
     assert.strictEqual((await p.getAttribute("#dial", "href")).match(called)[1], digits(D.council[36].phone)); await has(p, "#name", D.council[36].name); assert(!p.url().includes("dial="), p.url());

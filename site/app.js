@@ -316,7 +316,7 @@ async function start() {
   } catch { $("status").textContent = "The map data did not load. Reload the page to try again."; return; }
   const day = s => new Date(s + "T12:00:00").toLocaleDateString("en-US", {year: "numeric", month: "long", day: "numeric"});
   $("year").textContent = data.year;
-  $("dates").textContent = `Checked against official sources on ${day(data.checked)}. Green Book data dated ${day(data.source_dates.greenbook)}. Community board data dated ${day(data.source_dates.community_boards)}.`
+  $("dates").textContent = `Collected from official sources on ${day(data.checked)}. Green Book data dated ${day(data.source_dates.greenbook)}. Community board data dated ${day(data.source_dates.community_boards)}.`
     + (data.pending?.length ? ` Newly elected members may not appear yet for: ${data.pending.join(", ")}.` : "");
   $("here").replaceChildren(el("p", {className: "intro"}, "Enter an address, use your location, or select a point on the map to list its City, State and federal representatives and its community board."));
   directory(); controls(); show(active);
